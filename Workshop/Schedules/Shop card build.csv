@@ -1,0 +1,182 @@
+﻿Checked,Step,Section,ID,Method,Start,End or destination,All physical holes in order,Diagram,Jacket or strap,Details
+,1,Station and enable resistors,RP1,Part,K06,K10,K06 K10,RP,,3.3 kΩ / Input pull-up
+,1,Station and enable resistors,RP2,Part,L06,L10,L06 L10,RP,,3.3 kΩ / Input pull-up
+,1,Station and enable resistors,RP3,Part,M06,M10,M06 M10,RP,,3.3 kΩ / Input pull-up
+,1,Station and enable resistors,RP4,Part,K12,K16,K12 K16,RP,,3.3 kΩ / Input pull-up
+,1,Station and enable resistors,RP5,Part,L12,L16,L12 L16,RP,,3.3 kΩ / Input pull-up
+,1,Station and enable resistors,RP6,Part,M12,M16,M12 M16,RP,,3.3 kΩ / Input pull-up
+,1,Station and enable resistors,RE1,Part,L24,L28,L24 L28,RE,,10 kΩ / Enable pull-up
+,1,Station and enable resistors,RE2,Part,N24,N28,N24 N28,RE,,10 kΩ / Enable pull-up
+,2,Four IC sockets,X3,Socket,F06,I15,F06 F07 F08 F09 F10 F11 F12 F13 F14 F15 I15 I14 I13 I12 I11 I10 I09 I08 I07 I06,IC,,Notch up. Tack pins 1 and 11 then finish all 20.
+,2,Four IC sockets,X4,Socket,P06,S15,P06 P07 P08 P09 P10 P11 P12 P13 P14 P15 S15 S14 S13 S12 S11 S10 S09 S08 S07 S06,IC,,Notch up. Tack pins 1 and 11 then finish all 20.
+,2,Four IC sockets,X1,Socket,F21,I30,F21 F22 F23 F24 F25 F26 F27 F28 F29 F30 I30 I29 I28 I27 I26 I25 I24 I23 I22 I21,IC,,Notch up. Tack pins 1 and 11 then finish all 20.
+,2,Four IC sockets,X2,Socket,P21,S30,P21 P22 P23 P24 P25 P26 P27 P28 P29 P30 S30 S29 S28 S27 S26 S25 S24 S23 S22 S21,IC,,Notch up. Tack pins 1 and 11 then finish all 20.
+,3,Bypass capacitors,C1,Part,F19,H19,F19 H19,C,,100 nF ceramic / Across U1 supply
+,3,Bypass capacitors,C2,Part,P19,R19,P19 R19,C,,100 nF ceramic / Across U2 supply
+,3,Bypass capacitors,C3,Part,F04,H04,F04 H04,C,,100 nF ceramic / Across U3 supply
+,3,Bypass capacitors,C4,Part,P04,R04,P04 R04,C,,100 nF ceramic / Across U4 supply
+,4,Logic supply straps,T01,Strap,B09,B05,B09 B08 B07 B06 B05,OG,tinned solid,B.V / bare underside. Wet all 5 pads.
+,4,Logic supply straps,T02,Strap,B05,C05,B05 C05,OG,tinned solid,B.V / bare underside. Wet all 2 pads.
+,4,Logic supply straps,T03,Strap,C05,C08,C05 C06 C07 C08,OG,tinned solid,B.V / bare underside. Wet all 4 pads.
+,4,Logic supply straps,T04,Strap,E04,G04,E04 F04 G04,OG,tinned solid,B.V / bare underside. Wet all 3 pads.
+,4,Logic supply straps,T05,Strap,D07,F07,D07 E07 F07,OG,tinned solid,B.V / bare underside. Wet all 3 pads.
+,4,Logic supply straps,T06,Strap,E13,F13,E13 F13,OG,tinned solid,B.V / bare underside. Wet all 2 pads.
+,4,Logic supply straps,T07,Strap,O04,Q04,O04 P04 Q04,OG,tinned solid,B.V / bare underside. Wet all 3 pads.
+,4,Logic supply straps,T08,Strap,N07,P07,N07 O07 P07,OG,tinned solid,B.V / bare underside. Wet all 3 pads.
+,4,Logic supply straps,T09,Strap,O13,P13,O13 P13,OG,tinned solid,B.V / bare underside. Wet all 2 pads.
+,4,Logic supply straps,T10,Strap,E19,G19,E19 F19 G19,OG,tinned solid,B.V / bare underside. Wet all 3 pads.
+,4,Logic supply straps,T11,Strap,D22,F22,D22 E22 F22,OG,tinned solid,B.V / bare underside. Wet all 3 pads.
+,4,Logic supply straps,T12,Strap,E28,F28,E28 F28,OG,tinned solid,B.V / bare underside. Wet all 2 pads.
+,4,Logic supply straps,T13,Strap,O19,Q19,O19 P19 Q19,OG,tinned solid,B.V / bare underside. Wet all 3 pads.
+,4,Logic supply straps,T14,Strap,N22,P22,N22 O22 P22,OG,tinned solid,B.V / bare underside. Wet all 3 pads.
+,4,Logic supply straps,T15,Strap,O28,P28,O28 P28,OG,tinned solid,B.V / bare underside. Wet all 2 pads.
+,4,Logic supply straps,T16,Strap,K06,N06,K06 L06 M06 N06,OG,tinned solid,B.V / bare underside. Wet all 4 pads.
+,4,Logic supply straps,T17,Strap,K12,N12,K12 L12 M12 N12,OG,tinned solid,B.V / bare underside. Wet all 4 pads.
+,4,Logic supply straps,T18,Strap,K24,N24,K24 L24 M24 N24,OG,tinned solid,B.V / bare underside. Wet all 4 pads.
+,5,Supply jumpers,W01,Top,C05,E04,C05 E04,OG,OG,B.V / through both holes
+,5,Supply jumpers,W02,Top,G04,E07,G04 E07,OG,OG,B.V / through both holes
+,5,Supply jumpers,W03,Top,D07,E13,D07 E13,OG,OG,B.V / through both holes
+,5,Supply jumpers,W04,Top,C06,O04,C06 O04,OG,OG,B.V / through both holes
+,5,Supply jumpers,W05,Top,Q04,O07,Q04 O07,OG,OG,B.V / through both holes
+,5,Supply jumpers,W06,Top,N07,O13,N07 O13,OG,OG,B.V / through both holes
+,5,Supply jumpers,W07,Top,C07,E19,C07 E19,OG,OG,B.V / through both holes
+,5,Supply jumpers,W08,Top,G19,E22,G19 E22,OG,OG,B.V / through both holes
+,5,Supply jumpers,W09,Top,D22,E28,D22 E28,OG,OG,B.V / through both holes
+,5,Supply jumpers,W10,Top,C08,O19,C08 O19,OG,OG,B.V / through both holes
+,5,Supply jumpers,W11,Top,Q19,O22,Q19 O22,OG,OG,B.V / through both holes
+,5,Supply jumpers,W12,Top,N22,O28,N22 O28,OG,OG,B.V / through both holes
+,5,Supply jumpers,W13,Top,B07,N06,B07 N06,OG,OG,B.V / through both holes
+,5,Supply jumpers,W14,Top,B08,N12,B08 N12,OG,OG,B.V / through both holes
+,5,Supply jumpers,W15,Top,B09,K24,B09 K24,OG,OG,B.V / through both holes
+,6,Return straps,T19,Strap,B12,B10,B12 B11 B10,BK,tinned solid,B.G / bare underside. Wet all 3 pads.
+,6,Return straps,T20,Strap,B10,C10,B10 C10,BK,tinned solid,B.G / bare underside. Wet all 2 pads.
+,6,Return straps,T21,Strap,C10,C11,C10 C11,BK,tinned solid,B.G / bare underside. Wet all 2 pads.
+,6,Return straps,T22,Strap,E15,J15,E15 F15 G15 H15 I15 J15,BK,tinned solid,B.G / bare underside. Wet all 6 pads.
+,6,Return straps,T23,Strap,I07,J07,I07 J07,BK,tinned solid,B.G / bare underside. Wet all 2 pads.
+,6,Return straps,T24,Strap,J07,J06,J07 J06,BK,tinned solid,B.G / bare underside. Wet all 2 pads.
+,6,Return straps,T25,Strap,H04,I04,H04 I04,BK,tinned solid,B.G / bare underside. Wet all 2 pads.
+,6,Return straps,T26,Strap,O15,T15,O15 P15 Q15 R15 S15 T15,BK,tinned solid,B.G / bare underside. Wet all 6 pads.
+,6,Return straps,T27,Strap,S07,U07,S07 T07 U07,BK,tinned solid,B.G / bare underside. Wet all 3 pads.
+,6,Return straps,T28,Strap,R04,S04,R04 S04,BK,tinned solid,B.G / bare underside. Wet all 2 pads.
+,6,Return straps,T29,Strap,E30,J30,E30 F30 G30 H30 I30 J30,BK,tinned solid,B.G / bare underside. Wet all 6 pads.
+,6,Return straps,T30,Strap,I22,J22,I22 J22,BK,tinned solid,B.G / bare underside. Wet all 2 pads.
+,6,Return straps,T31,Strap,J22,J21,J22 J21,BK,tinned solid,B.G / bare underside. Wet all 2 pads.
+,6,Return straps,T32,Strap,H19,I19,H19 I19,BK,tinned solid,B.G / bare underside. Wet all 2 pads.
+,6,Return straps,T33,Strap,O30,T30,O30 P30 Q30 R30 S30 T30,BK,tinned solid,B.G / bare underside. Wet all 6 pads.
+,6,Return straps,T34,Strap,S22,U22,S22 T22 U22,BK,tinned solid,B.G / bare underside. Wet all 3 pads.
+,6,Return straps,T35,Strap,R19,S19,R19 S19,BK,tinned solid,B.G / bare underside. Wet all 2 pads.
+,7,Return jumpers,W16,Top,B11,E15,B11 E15,BK,BK,B.G / through both holes
+,7,Return jumpers,W17,Top,J15,J07,J15 J07,BK,BK,B.G / through both holes
+,7,Return jumpers,W18,Top,J06,I04,J06 I04,BK,BK,B.G / through both holes
+,7,Return jumpers,W19,Top,C10,O15,C10 O15,BK,BK,B.G / through both holes
+,7,Return jumpers,W20,Top,T15,T07,T15 T07,BK,BK,B.G / through both holes
+,7,Return jumpers,W21,Top,U07,S04,U07 S04,BK,BK,B.G / through both holes
+,7,Return jumpers,W22,Top,B12,E30,B12 E30,BK,BK,B.G / through both holes
+,7,Return jumpers,W23,Top,J30,J22,J30 J22,BK,BK,B.G / through both holes
+,7,Return jumpers,W24,Top,J21,I19,J21 I19,BK,BK,B.G / through both holes
+,7,Return jumpers,W25,Top,C11,O30,C11 O30,BK,BK,B.G / through both holes
+,7,Return jumpers,W26,Top,T30,T22,T30 T22,BK,BK,B.G / through both holes
+,7,Return jumpers,W27,Top,U22,S19,U22 S19,BK,BK,B.G / through both holes
+,8,Control straps,T36,Strap,H13,I13,H13 I13,GY,tinned solid,CLK / bare underside. Wet all 2 pads.
+,8,Control straps,T37,Strap,R13,S13,R13 S13,GY,tinned solid,CLK / bare underside. Wet all 2 pads.
+,8,Control straps,T38,Strap,R28,S28,R28 S28,GY,tinned solid,CLK / bare underside. Wet all 2 pads.
+,8,Control straps,T39,Strap,H14,I14,H14 I14,BN,tinned solid,LAT / bare underside. Wet all 2 pads.
+,8,Control straps,T40,Strap,R14,S14,R14 S14,BN,tinned solid,LAT / bare underside. Wet all 2 pads.
+,8,Control straps,T41,Strap,R29,S29,R29 S29,BN,tinned solid,LAT / bare underside. Wet all 2 pads.
+,8,Control straps,T42,Strap,K28,L28,K28 L28,PK,tinned solid,ES / bare underside. Wet all 2 pads.
+,8,Control straps,T43,Strap,F29,G29,F29 G29,PK,tinned solid,ES / bare underside. Wet all 2 pads.
+,8,Control straps,T44,Strap,N27,N28,N27 N28,PK,tinned solid,EB / bare underside. Wet all 2 pads.
+,8,Control straps,T45,Strap,F14,G14,F14 G14,PK,tinned solid,EB / bare underside. Wet all 2 pads.
+,9,Data and control links,W28,Back,B14,H13,B14 H13,GY,GY,CLK / insulated lap link below
+,9,Data and control links,W29,Back,I13,R13,I13 R13,GY,GY,CLK / insulated lap link below
+,9,Data and control links,W30,Back,S13,R28,S13 R28,GY,GY,CLK / insulated lap link below
+,9,Data and control links,W31,Back,S28,I28,S28 I28,GY,GY,CLK / insulated lap link below
+,9,Data and control links,W32,Back,B18,H14,B18 H14,BN,BN,LAT / insulated lap link below
+,9,Data and control links,W33,Back,I14,R14,I14 R14,BN,BN,LAT / insulated lap link below
+,9,Data and control links,W34,Back,S14,R29,S14 R29,BN,BN,LAT / insulated lap link below
+,9,Data and control links,W35,Back,S29,I29,S29 I29,BN,BN,LAT / insulated lap link below
+,9,Data and control links,W36,Back,B22,K28,B22 K28,PK,BN,ES / insulated lap link below
+,9,Data and control links,W37,Back,L28,F29,L28 F29,PK,BN,ES / insulated lap link below
+,9,Data and control links,W38,Back,G29,P29,G29 P29,PK,BN,ES / insulated lap link below
+,9,Data and control links,W39,Back,B26,N27,B26 N27,PK,BN,EB / insulated lap link below
+,9,Data and control links,W40,Back,N28,F14,N28 F14,PK,BN,EB / insulated lap link below
+,9,Data and control links,W41,Back,G14,P14,G14 P14,PK,BN,EB / insulated lap link below
+,9,Data and control links,W42,Back,I23,P23,I23 P23,TQ,GY,S1 / insulated lap link below
+,9,Data and control links,W43,Back,S23,F08,S23 F08,TQ,GY,S2 / insulated lap link below
+,9,Data and control links,W44,Back,I08,P08,I08 P08,TQ,GY,S3 / insulated lap link below
+,10,Lead landing straps,T46,Strap,K10,K11,K10 K11,WH,tinned solid,K1 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T47,Strap,K16,K18,K16 K17 K18,WH,tinned solid,K4 / bare underside. Wet all 3 pads.
+,10,Lead landing straps,T48,Strap,L10,L11,L10 L11,WH,tinned solid,K2 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T49,Strap,L16,L18,L16 L17 L18,WH,tinned solid,K5 / bare underside. Wet all 3 pads.
+,10,Lead landing straps,T50,Strap,M10,M11,M10 M11,WH,tinned solid,K3 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T51,Strap,M16,M18,M16 M17 M18,WH,tinned solid,K6 / bare underside. Wet all 3 pads.
+,10,Lead landing straps,T52,Strap,E23,F23,E23 F23,TQ,tinned solid,L013 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T53,Strap,E24,F24,E24 F24,GN,tinned solid,J09.01 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T54,Strap,E25,F25,E25 F25,GN,tinned solid,J09.02 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T55,Strap,E26,F26,E26 F26,GN,tinned solid,J09.03 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T56,Strap,E27,F27,E27 F27,GN,tinned solid,J09.04 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T57,Strap,J27,I27,J27 I27,GN,tinned solid,J09.05 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T58,Strap,J26,I26,J26 I26,GN,tinned solid,J09.06 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T59,Strap,O24,P24,O24 P24,YE,tinned solid,J10.01 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T60,Strap,O25,P25,O25 P25,YE,tinned solid,J10.02 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T61,Strap,O26,P26,O26 P26,YE,tinned solid,J10.03 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T62,Strap,O27,P27,O27 P27,YE,tinned solid,J10.04 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T63,Strap,T27,S27,T27 S27,YE,tinned solid,J10.05 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T64,Strap,T26,S26,T26 S26,YE,tinned solid,J10.06 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T65,Strap,E09,F09,E09 F09,BU,tinned solid,J11.01 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T66,Strap,E10,F10,E10 F10,BU,tinned solid,J11.02 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T67,Strap,E11,F11,E11 F11,BU,tinned solid,J11.03 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T68,Strap,E12,F12,E12 F12,BU,tinned solid,J11.04 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T69,Strap,J12,I12,J12 I12,BU,tinned solid,J11.05 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T70,Strap,J11,I11,J11 I11,BU,tinned solid,J11.06 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T71,Strap,J10,I10,J10 I10,BU,tinned solid,J11.07 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T72,Strap,J09,I09,J09 I09,BU,tinned solid,J11.08 / bare underside. Wet all 2 pads.
+,10,Lead landing straps,T73,Strap,O09,P09,O09 P09,BU,tinned solid,J11.09 / bare underside. Wet all 2 pads.
+,11,Key extensions,W45,Back,K04,K10,K04 K10,WH,WH,K1 / insulated lap link below
+,11,Key extensions,W46,Back,L04,L10,L04 L10,WH,WH,K2 / insulated lap link below
+,11,Key extensions,W47,Back,M04,M10,M04 M10,WH,WH,K3 / insulated lap link below
+,12,Controller and trim feed,L003,Tail,B06,Mega 5V,B06,OG,OG,POWER.5. USB logic rail to driver card.  /  original node B06
+,12,Controller and trim feed,L005,Tail,B10,E.G,B10,BK,BK,Direct driver return. Keep lamp current off the Mega lead.  /  original node B10
+,12,Controller and trim feed,L011,Tail,B22,Mega D2,B22,PK,BN,Station enable  /  original node B22
+,12,Controller and trim feed,L012,Tail,B26,Mega D3,B26,PK,BN,Blue enable  /  original node B26
+,12,Controller and trim feed,L013,Tail,E23,Mega D4,E23,TQ,GY,Serial data  /  original node F23
+,12,Controller and trim feed,L014,Tail,B14,Mega D5,B14,GY,GY,SRCK shift clock  /  original node B14
+,12,Controller and trim feed,L015,Tail,B18,Mega D6,B18,BN,BN,RCK latch  /  original node B18
+,12,Controller and trim feed,J06.04,Tail,B05,J06.04,B05,OG,OG,Split to all three CW ends  /  original node B06
+,13,Station inputs,L019,Tail,K04,Mega D7,K04,WH,WH,GUN input junction on B  /  original node K10
+,13,Station inputs,L021,Tail,L04,Mega D8,L04,WH,WH,LO input junction on B  /  original node L10
+,13,Station inputs,L023,Tail,M04,Mega D9,M04,WH,WH,LI input junction on B  /  original node M10
+,13,Station inputs,L025,Tail,K18,Mega D10,K18,WH,WH,CTR input junction on B  /  original node K16
+,13,Station inputs,L027,Tail,L18,Mega D11,L18,WH,WH,RI input junction on B  /  original node L16
+,13,Station inputs,L029,Tail,M18,Mega D12,M18,WH,WH,RO input junction on B  /  original node M16
+,13,Station inputs,J08.01,Tail,K11,J08.01,K11,WH,WH,D7 • press to ground  /  original node K10
+,13,Station inputs,J08.02,Tail,L11,J08.02,L11,WH,WH,D8 • press to ground  /  original node L10
+,13,Station inputs,J08.03,Tail,M11,J08.03,M11,WH,WH,D9 • press to ground  /  original node M10
+,13,Station inputs,J08.04,Tail,K17,J08.04,K17,WH,WH,D10 • press to ground  /  original node K16
+,13,Station inputs,J08.05,Tail,L17,J08.05,L17,WH,WH,D11 • press to ground  /  original node L16
+,13,Station inputs,J08.06,Tail,M17,J08.06,M17,WH,WH,D12 • press to ground  /  original node M16
+,14,Green and yellow leads,J09.01,Tail,E24,J09.01,E24,GN,GN,GUN upper  /  original node F24
+,14,Green and yellow leads,J09.02,Tail,E25,J09.02,E25,GN,GN,LO upper  /  original node F25
+,14,Green and yellow leads,J09.03,Tail,E26,J09.03,E26,GN,GN,LI upper  /  original node F26
+,14,Green and yellow leads,J09.04,Tail,E27,J09.04,E27,GN,GN,CTR upper  /  original node F27
+,14,Green and yellow leads,J09.05,Tail,J27,J09.05,J27,GN,GN,RI upper  /  original node I27
+,14,Green and yellow leads,J09.06,Tail,J26,J09.06,J26,GN,GN,RO upper  /  original node I26
+,14,Green and yellow leads,J10.01,Tail,O24,J10.01,O24,YE,YE,GUN lower  /  original node P24
+,14,Green and yellow leads,J10.02,Tail,O25,J10.02,O25,YE,YE,LO lower  /  original node P25
+,14,Green and yellow leads,J10.03,Tail,O26,J10.03,O26,YE,YE,LI lower  /  original node P26
+,14,Green and yellow leads,J10.04,Tail,O27,J10.04,O27,YE,YE,CTR lower  /  original node P27
+,14,Green and yellow leads,J10.05,Tail,T27,J10.05,T27,YE,YE,RI lower  /  original node S27
+,14,Green and yellow leads,J10.06,Tail,T26,J10.06,T26,YE,YE,RO lower  /  original node S26
+,15,Blue leads,J11.01,Tail,E09,J11.01,E09,BU,BU,HEAT L left  /  original node F09
+,15,Blue leads,J11.02,Tail,E10,J11.02,E10,BU,BU,HEAT L right  /  original node F10
+,15,Blue leads,J11.03,Tail,E11,J11.03,E11,BU,BU,RDR L upper  /  original node F11
+,15,Blue leads,J11.04,Tail,E12,J11.04,E12,BU,BU,RDR L lower  /  original node F12
+,15,Blue leads,J11.05,Tail,J12,J11.05,J12,BU,BU,RDR R upper  /  original node I12
+,15,Blue leads,J11.06,Tail,J11,J11.06,J11,BU,BU,RDR R lower  /  original node I11
+,15,Blue leads,J11.07,Tail,J10,J11.07,J10,BU,BU,HEAT R left  /  original node I10
+,15,Blue leads,J11.08,Tail,J09,J11.08,J09,BU,BU,HEAT R right  /  original node I09
+,15,Blue leads,J11.09,Tail,O09,J11.09,O09,BU,BU,CL TK both lines  /  original node P09
+,16,Seat the drivers,U3,Chip,F06,I15,F06 F07 F08 F09 F10 F11 F12 F13 F14 F15 I15 I14 I13 I12 I11 I10 I09 I08 I07 I06,IC,,Notch up. Power off. Seat all 20 legs after meter checks.
+,16,Seat the drivers,U4,Chip,P06,S15,P06 P07 P08 P09 P10 P11 P12 P13 P14 P15 S15 S14 S13 S12 S11 S10 S09 S08 S07 S06,IC,,Notch up. Power off. Seat all 20 legs after meter checks.
+,16,Seat the drivers,U1,Chip,F21,I30,F21 F22 F23 F24 F25 F26 F27 F28 F29 F30 I30 I29 I28 I27 I26 I25 I24 I23 I22 I21,IC,,Notch up. Power off. Seat all 20 legs after meter checks.
+,16,Seat the drivers,U2,Chip,P21,S30,P21 P22 P23 P24 P25 P26 P27 P28 P29 P30 S30 S29 S28 S27 S26 S25 S24 S23 S22 S21,IC,,Notch up. Power off. Seat all 20 legs after meter checks.

@@ -1,0 +1,1 @@
+{"name":"f4e-pilot-panel-viewers","private":true,"version":"0.4.0","scripts":{"build":"node build.cjs"},"dependencies":{"three":"0.188.0"},"devDependencies":{"esbuild":"0.28.2"}}

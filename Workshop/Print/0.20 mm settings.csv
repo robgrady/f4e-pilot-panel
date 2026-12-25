@@ -1,0 +1,7 @@
+PETG starting point,Nozzle mm,Initial mm,Layer mm,Width mm,Walls,Top,Bottom,Infill %,Pattern,Notes
+E0 / E1 / C / J / R / V / feet,0.4,0.2,0.2,0.42,5,6,6,35,Gyroid,Tray floor down. Feet on side as supplied.
+E2 / D or S shell,0.4,0.2,0.2,0.42,4,5,5,25,Gyroid,Use rear web or broad face on bed.
+U S M B L faces and face tests,0.4,0.2,0.2,0.42,4,6,6,100,Solid,Keep merged colour bodies aligned. Check all lettering.
+Knobs / CK brackets,0.4,0.2,0.2,0.42,5,5,5,40,Gyroid,Inspect side bores and bridges. Tap side pilots M3 after testing.
+K1 K2 K3 K5 / moving pin / stop / ring,0.4,0.2,0.2,0.42,4,5,5,100,Solid,Keep guide holes free. Small brim on upright pin.
+K4 and diffusers,0.4,0.2,0.2,0.42,3,5,5,100,Solid,Compatible translucent material. Inspect under a single LED.

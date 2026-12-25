@@ -1,0 +1,45 @@
+section,feature,segment,direction,behavior,positions,dcs_bios_id,min_value,max_value,value_meaning,interfaces,step_wrap,lamp_color,address_hex,mask_hex,shift_by,draw_argument,device_id,command_id,stable_lua_line,note
+U,FLT INST,knob,input,potentiometer,,PLT_INT_LIGHT_INSTRUMENT_BRIGHTNESS,0,65535,Absolute dial position,set_state|variable_step,,,0x2D5C,0xFFFF,0,979,72,3001,1844,Heatblur warns lighting can follow the right console control. Check both response and light level.
+U,ARM,selector,input,maintained selector,4,PLT_WPN_FUZE_ARM,0,3,Unlabelled index,fixed_step|set_state,yes,,0x2B58,0x0600,9,1221,27,3047,855,Four-way control. Verify the four index values by readback.
+S,GUN,button,input,momentary,2,PLT_WPN_GUN_ARM,0,1,0 released | 1 pressed,fixed_step|set_state|TOGGLE,,,0x2B58,0x0800,11,249,27,3004,857,Use both edges. Read the two lamp fields independently.
+S,LO,button,input,momentary,2,PLT_WPN_LO_ARM,0,1,0 released | 1 pressed,fixed_step|set_state|TOGGLE,,,0x2B58,0x1000,12,250,27,3005,859,Use both edges. Read the two lamp fields independently.
+S,LI,button,input,momentary,2,PLT_WPN_LI_ARM,0,1,0 released | 1 pressed,fixed_step|set_state|TOGGLE,,,0x2B58,0x2000,13,251,27,3006,860,Use both edges. Read the two lamp fields independently.
+S,CTR,button,input,momentary,2,PLT_WPN_CENTER_ARM,0,1,0 released | 1 pressed,fixed_step|set_state|TOGGLE,,,0x2B58,0x4000,14,252,27,3007,861,Use both edges. Read the two lamp fields independently.
+S,RI,button,input,momentary,2,PLT_WPN_RI_ARM,0,1,0 released | 1 pressed,fixed_step|set_state|TOGGLE,,,0x2B58,0x8000,15,253,27,3008,862,Use both edges. Read the two lamp fields independently.
+S,RO,button,input,momentary,2,PLT_WPN_RO_ARM,0,1,0 released | 1 pressed,fixed_step|set_state|TOGGLE,,,0x2B5C,0x0100,8,254,27,3009,863,Use both edges. Read the two lamp fields independently.
+S,DIM,knob,input,potentiometer,,PLT_WPN_PANEL_DIM,0,65535,Absolute dial position,set_state|variable_step,,,0x2B62,0xFFFF,0,980,27,3037,858,Button brightness. The flight instrument knob can override this control.
+M,MASTER ARM,toggle,input,maintained switch,2,PLT_WPN_MASTER_ARM,0,1,Unlabelled index,fixed_step|set_state|TOGGLE,no,,0x2B5C,0x0200,9,247,27,3003,865,Separate from the upper left four-way selector.
+M,DELIVERY,grip,input,maintained selector,13,PLT_WPN_DELIVERY_MODE,0,12,Unlabelled index,fixed_step|set_state,no,,0x2B5C,0x3C00,10,272,27,3010,867,13 indices with end stops. First label follows Heatblur text.
+M,DELIVERY,black center,none,unsupported,,,,,,,,,,,,,,,868,DCS-BIOS reserves a bit here. No simulator binding exists for this press.
+M,SELECTOR,grip,input,maintained selector,8,PLT_WPN_WEAPON_SELECT,0,7,Unlabelled index,fixed_step|set_state,yes,,0x2B60,0x0700,8,273,27,3011,870,Eight indices. Check the index under the painted mark.
+M,RDR MSL,toggle,input,maintained switch,3,PLT_WPN_RADAR_MISSILE_CW,0,2,Unlabelled index,fixed_step|set_state,no,,0x2B60,0x1800,11,347,27,3031,872,"BIOS 0, 1, 2 correspond to draw values -1, 0, +1."
+M,INTLK,toggle,input,maintained switch,2,PLT_WPN_INTERLOCK,0,1,Unlabelled index,fixed_step|set_state|TOGGLE,no,,0x2B5C,0x8000,15,348,27,3032,873,Check direction in the cockpit.
+M,JETT,grip,input,maintained selector,8,PLT_WEAPON_JETTISON_SELECT,0,7,Unlabelled index,fixed_step|set_state,yes,,0x2B66,0x0070,4,1254,27,3048,879,PLT_WEAPON prefix applies only to this selector.
+M,JETT,red center,input,momentary,2,PLT_WPN_JETTISON_PUSH,0,1,0 released | 1 pressed,fixed_step|set_state|TOGGLE,,,0x2B60,0x4000,14,1253,27,3049,880,Use both edges. Independent of selector rotation.
+B,INTERVAL,knob,input,potentiometer,,PLT_WPN_BOMB_INTERVAL,0,65535,Absolute dial position,set_state|variable_step,,,0x2B64,0xFFFF,0,307,27,3022,875,14 printed marks. Read the dial position for each mark. Seconds are not the input unit.
+B,INTRVL,toggle,input,maintained switch,2,PLT_WPN_BOMB_INTERVAL_MULTIPLIER,0,1,Unlabelled index,fixed_step|set_state|TOGGLE,no,,0x2B60,0x2000,13,306,27,3023,876,Two positions.
+B,QTY,knob,input,maintained selector,12,PLT_WPN_BOMB_QUANTITY,0,11,Unlabelled index,fixed_step|set_state,yes,,0x2B66,0x000F,0,305,27,3021,877,12 printed positions. Read which label moves to the fixed pointer.
+S,GUN,upper,output,lamp,,PLT_WPN_GUN_SELECTED,0,1,0 dark | 1 lit,,,green,0x2B66,0x4000,14,255,,,902,Station selected.
+S,GUN,lower,output,lamp,,PLT_WPN_GUN_ARMED,0,1,0 dark | 1 lit,,,amber,0x2B70,0x1000,12,261,,,909,Station armed. May differ from selection.
+S,LO,upper,output,lamp,,PLT_WPN_LO_SELECTED,0,1,0 dark | 1 lit,,,green,0x2B66,0x8000,15,256,,,903,Station selected.
+S,LO,lower,output,lamp,,PLT_WPN_LO_ARMED,0,1,0 dark | 1 lit,,,amber,0x2B70,0x2000,13,262,,,910,Station armed. May differ from selection.
+S,LI,upper,output,lamp,,PLT_WPN_LI_SELECTED,0,1,0 dark | 1 lit,,,green,0x2B70,0x0100,8,257,,,904,Station selected.
+S,LI,lower,output,lamp,,PLT_WPN_LI_ARMED,0,1,0 dark | 1 lit,,,amber,0x2B70,0x4000,14,263,,,911,Station armed. May differ from selection.
+S,CTR,upper,output,lamp,,PLT_WPN_CENTER_SELECTED,0,1,0 dark | 1 lit,,,green,0x2B70,0x0200,9,258,,,905,Station selected.
+S,CTR,lower,output,lamp,,PLT_WPN_CENTER_ARMED,0,1,0 dark | 1 lit,,,amber,0x2B70,0x8000,15,264,,,912,Station armed. May differ from selection.
+S,RI,upper,output,lamp,,PLT_WPN_RI_SELECTED,0,1,0 dark | 1 lit,,,green,0x2B70,0x0400,10,259,,,906,Station selected.
+S,RI,lower,output,lamp,,PLT_WPN_RI_ARMED,0,1,0 dark | 1 lit,,,amber,0x2B72,0x0001,0,265,,,913,Station armed. May differ from selection.
+S,RO,upper,output,lamp,,PLT_WPN_RO_SELECTED,0,1,0 dark | 1 lit,,,green,0x2B70,0x0800,11,260,,,907,Station selected.
+S,RO,lower,output,lamp,,PLT_WPN_RO_ARMED,0,1,0 dark | 1 lit,,,amber,0x2B72,0x0002,1,266,,,914,Station armed. May differ from selection.
+L,HEAT L,left,output,lamp,,PLT_WPN_HEAT_LO,0,1,0 dark | 1 lit,,,blue,0x2B72,0x0040,6,284,,,923,Station 2L from pilot view.
+L,HEAT L,right,output,lamp,,PLT_WPN_HEAT_LI,0,1,0 dark | 1 lit,,,blue,0x2B72,0x0080,7,285,,,924,Station 2R from pilot view.
+L,RDR L,upper,output,lamp,,PLT_WPN_RADAR_TL,0,1,0 dark | 1 lit,,,blue,0x2B72,0x0400,10,288,,,928,Station 4 from pilot view.
+L,RDR L,lower,output,lamp,,PLT_WPN_RADAR_BL,0,1,0 dark | 1 lit,,,blue,0x2B72,0x0800,11,289,,,929,Station 3 from pilot view.
+L,RDR R,upper,output,lamp,,PLT_WPN_RADAR_TR,0,1,0 dark | 1 lit,,,blue,0x2B72,0x1000,12,290,,,930,Station 6 from pilot view.
+L,RDR R,lower,output,lamp,,PLT_WPN_RADAR_BR,0,1,0 dark | 1 lit,,,blue,0x2B72,0x2000,13,291,,,931,Station 7 from pilot view.
+L,HEAT R,left,output,lamp,,PLT_WPN_HEAT_RI,0,1,0 dark | 1 lit,,,blue,0x2B72,0x0100,8,286,,,925,Station 8L from pilot view.
+L,HEAT R,right,output,lamp,,PLT_WPN_HEAT_RO,0,1,0 dark | 1 lit,,,blue,0x2B72,0x0200,9,287,,,926,Station 8R from pilot view.
+M,CL TK,whole lens,output,lamp,,PLT_WPN_CL_TANK_ABOARD,0,1,0 dark | 1 lit,,,blue,0x2B72,0x4000,14,349,,,934,One bit drives both lines of text. Separate from CTR.
+ALL,Legend backlight,optional,output,brightness,,PLT_INT_LIGHT_WEAPON_SELECTOR,0,65535,Relative light level,,,,0x2D8C,0xFFFF,0,2846,,,1877,Optional D13 PWM reference. Check intensity and direction.
+ALL,Instrument panel,optional,output,brightness,,PLT_INT_LIGHT_INSTRUMENT_PANEL,0,65535,Relative light level,,,,0x2D88,0xFFFF,0,2710,,,1874,Reference only. Draw argument also assigned to PLT_CB_FLOODLIGHTS.
+ALL,Indicators,optional,output,brightness,,PLT_INT_LIGHT_INDICATORS,0,65535,Relative light level,,,,0x2D74,0xFFFF,0,2889,,,1862,Blue group PWM reference. Draw argument also assigned to PLT_CB_WARNING_LIGHTS.

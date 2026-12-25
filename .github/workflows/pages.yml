@@ -1,0 +1,42 @@
+name: Verify and publish pilot panel
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions: {}
+concurrency:
+  group: pilot-panel-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify card and breadboard schedules
+        run: python3 Source/test/check.py
+      - name: Check simulated Mega outputs
+        run: |
+          g++ -std=c++17 -ISource/test -IWorkshop/Bench/DriverCheck Source/test/qa.cpp -o "$RUNNER_TEMP/testfirm"
+          "$RUNNER_TEMP/testfirm"
+      - name: Check links and print files, then assemble workshop downloads
+        run: python3 tools/site.py
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
+        with:
+          path: dist
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Publish interactive workshops
+        id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346

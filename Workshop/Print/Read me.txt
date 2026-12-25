@@ -1,0 +1,5 @@
+Use Print checklist.csv as the quantity list. The 00 folder contains five trial files. Print them and check fit with the exact purchased hardware. Refer to Reference / Mechanical reference.pdf for the original mechanical stages. Folders 01 to 06 contain the primary parts. Do not scale the assembly to compensate for one tight bore.
+
+Start with the PETG settings in 0.20 mm settings.csv, 0.40 mm nozzle and 0.20 mm initial and normal layers. Apply the wall, skin and infill settings on each checklist row. Import multipart 3MFs as a single object with multiple parts in their original alignment. Review the first layer, small text and bridges. Use your material's tested temperature and cooling profile.
+
+Single color STL files replace the matching primary parts if you prefer paint or decals. The Alternate grips folder is for shaft-fit adjustments only. Pick one version of each part. Artwork, Templates and the hole and assembly tables are references. Check physical scale on paper templates. Slice results.csv records the primary file checks, one sample per file. Generate machine-specific G-code with your own printer profile.

@@ -1,0 +1,97 @@
+﻿Cavity ID,Route,Rows x columns,Row,Bay column from left,Shell column from left,Bay,Shell,Wire,AWG,Function
+J01.01,W1,2 x 3,Upper,1,3,Mega D22,ARM lug 1,VT,26,NOSE
+J01.02,W1,2 x 3,Upper,2,2,Mega D23,ARM lug 4,VT,26,NOSE & TAIL
+J01.03,W1,2 x 3,Upper,3,1,Mega D24,ARM lug 7,VT,26,TAIL
+J01.04,W1,2 x 3,Lower,1,3,Mega D25,ARM lug 10,VT,26,SAFE
+J01.05,W1,2 x 3,Lower,2,2,GS,ARM A,BK,26,ARM common • meter first
+J01.06,W1,2 x 3,Lower,3,1,OPEN,OPEN,,,Keep empty
+J02.01,W1,2 x 3,Upper,1,3,Mega D26,DELIVERY bit 1,VT,26,NKK weight 1
+J02.02,W1,2 x 3,Upper,2,2,Mega D27,DELIVERY bit 2,VT,26,NKK weight 2
+J02.03,W1,2 x 3,Upper,3,1,Mega D28,DELIVERY bit 4,VT,26,NKK weight 4
+J02.04,W1,2 x 3,Lower,1,3,Mega D29,DELIVERY bit 8,VT,26,NKK weight 8
+J02.05,W1,2 x 3,Lower,2,2,GS,DELIVERY C,BK,26,DELIVERY common • meter first
+J02.06,W1,2 x 3,Lower,3,1,OPEN,OPEN,,,Keep empty
+J03.01,W1,2 x 5,Upper,1,5,Mega D39,WPN SEL CW 1,VT,26,RKTS & DISP
+J03.02,W1,2 x 5,Upper,2,4,Mega D40,WPN SEL CW 2,VT,26,ARM
+J03.03,W1,2 x 5,Upper,3,3,Mega D41,WPN SEL CW 3,VT,26,TV
+J03.04,W1,2 x 5,Upper,4,2,Mega D42,WPN SEL CW 4,VT,26,C
+J03.05,W1,2 x 5,Upper,5,1,Mega D43,WPN SEL CW 5,VT,26,B
+J03.06,W1,2 x 5,Lower,1,5,Mega D44,WPN SEL CW 6,VT,26,A
+J03.07,W1,2 x 5,Lower,2,4,Mega D45,WPN SEL CW 7,VT,26,AGM-12
+J03.08,W1,2 x 5,Lower,3,3,Mega D46,WPN SEL CW 8,VT,26,BOMBS
+J03.09,W1,2 x 5,Lower,4,2,GS,WPN SEL A,BK,26,WPN SEL common • meter first
+J03.10,W1,2 x 5,Lower,5,1,OPEN,OPEN,,,Keep empty
+J04.01,W1,2 x 5,Upper,1,5,Mega D47,JETT CW 1,VT,26,OFF
+J04.02,W1,2 x 5,Upper,2,4,Mega D48,JETT CW 2,VT,26,R FWD
+J04.03,W1,2 x 5,Upper,3,3,Mega D49,JETT CW 3,VT,26,R WING
+J04.04,W1,2 x 5,Upper,4,2,Mega D50,JETT CW 4,VT,26,R AFT
+J04.05,W1,2 x 5,Upper,5,1,Mega D51,JETT CW 5,VT,26,STORES
+J04.06,W1,2 x 5,Lower,1,5,Mega D52,JETT CW 6,VT,26,L AFT
+J04.07,W1,2 x 5,Lower,2,4,Mega D53,JETT CW 7,VT,26,L WING
+J04.08,W1,2 x 5,Lower,3,3,Mega A3,JETT CW 8,VT,26,L FWD
+J04.09,W1,2 x 5,Lower,4,2,GS,JETT A,BK,26,JETT common • meter first
+J04.10,W1,2 x 5,Lower,5,1,OPEN,OPEN,,,Keep empty
+J05.01,W1,2 x 4,Upper,1,4,Mega D14,T3.1,WH,26,Red push
+J05.02,W1,2 x 4,Upper,2,3,Mega D15,T1.1,WH,26,Black lamp test
+J05.03,W1,2 x 4,Upper,3,2,Mega D16,MASTER ARM,WH,26,ARM throw
+J05.04,W1,2 x 4,Upper,4,1,Mega D17,INTLK IN,WH,26,IN throw
+J05.05,W1,2 x 4,Lower,1,4,Mega D18,MULT X10,WH,26,X10 throw
+J05.06,W1,2 x 4,Lower,2,3,Mega D19,RADAR OFF,WH,26,OFF throw
+J05.07,W1,2 x 4,Lower,3,2,Mega D20,RADAR CW ON,WH,26,CW ON throw
+J05.08,W1,2 x 4,Lower,4,1,GS,SW.G,BK,26,Ground fan-out for toggles and tacts
+J06.01,W2,2 x 3,Upper,1,3,Mega A0,FLT INST wiper,TQ,26,FLT INST • wiper 2
+J06.02,W2,2 x 3,Upper,2,2,Mega A1,DIM wiper,TQ,26,DIM • wiper 2
+J06.03,W2,2 x 3,Upper,3,1,Mega A2,INTERVAL wiper,TQ,26,INTERVAL • wiper 2
+J06.04,W2,2 x 3,Lower,1,3,B.V,P.V,OG,26,Split to all three CW ends
+J06.05,W2,2 x 3,Lower,2,2,GS,P.G,BK,26,Split to all three CCW ends
+J06.06,W2,2 x 3,Lower,3,1,OPEN,OPEN,,,Keep empty
+J07.01,W2,2 x 7,Upper,1,7,Mega A4,QTY lug 1,VT,26,P
+J07.02,W2,2 x 7,Upper,2,6,Mega A5,QTY lug 2,VT,26,S
+J07.03,W2,2 x 7,Upper,3,5,Mega A6,QTY lug 3,VT,26,C
+J07.04,W2,2 x 7,Upper,4,4,Mega A7,QTY lug 4,VT,26,18
+J07.05,W2,2 x 7,Upper,5,3,Mega A8,QTY lug 5,VT,26,12
+J07.06,W2,2 x 7,Upper,6,2,Mega A9,QTY lug 6,VT,26,9
+J07.07,W2,2 x 7,Upper,7,1,Mega A10,QTY lug 7,VT,26,6
+J07.08,W2,2 x 7,Lower,1,7,Mega A11,QTY lug 8,VT,26,5
+J07.09,W2,2 x 7,Lower,2,6,Mega A12,QTY lug 9,VT,26,4
+J07.10,W2,2 x 7,Lower,3,5,Mega A13,QTY lug 10,VT,26,3
+J07.11,W2,2 x 7,Lower,4,4,Mega A14,QTY lug 11,VT,26,2
+J07.12,W2,2 x 7,Lower,5,3,Mega A15,QTY lug 12,VT,26,1
+J07.13,W2,2 x 7,Lower,6,2,GS,QTY A,BK,26,QTY common • meter first
+J07.14,W2,2 x 7,Lower,7,1,OPEN,OPEN,,,Keep empty
+J08.01,W3,2 x 4,Upper,1,4,K1,GUN T.1,WH,26,D7 • press to ground
+J08.02,W3,2 x 4,Upper,2,3,K2,LO T.1,WH,26,D8 • press to ground
+J08.03,W3,2 x 4,Upper,3,2,K3,LI T.1,WH,26,D9 • press to ground
+J08.04,W3,2 x 4,Upper,4,1,K4,CTR T.1,WH,26,D10 • press to ground
+J08.05,W3,2 x 4,Lower,1,4,K5,RI T.1,WH,26,D11 • press to ground
+J08.06,W3,2 x 4,Lower,2,3,K6,RO T.1,WH,26,D12 • press to ground
+J08.07,W3,2 x 4,Lower,3,2,GS,KEY.G,BK,26,Ground fan-out for all six keys
+J08.08,W3,2 x 4,Lower,4,1,OPEN,OPEN,,,Keep empty
+J09.01,W3,2 x 4,Upper,1,4,U1.04,LED01 K,GN,26,GUN upper
+J09.02,W3,2 x 4,Upper,2,3,U1.05,LED02 K,GN,26,LO upper
+J09.03,W3,2 x 4,Upper,3,2,U1.06,LED03 K,GN,26,LI upper
+J09.04,W3,2 x 4,Upper,4,1,U1.07,LED04 K,GN,26,CTR upper
+J09.05,W3,2 x 4,Lower,1,4,U1.14,LED05 K,GN,26,RI upper
+J09.06,W3,2 x 4,Lower,2,3,U1.15,LED06 K,GN,26,RO upper
+J09.07,W3,2 x 4,Lower,3,2,E.L,GREEN.L,RD,22,Fused feed • Green
+J09.08,W3,2 x 4,Lower,4,1,OPEN,OPEN,,,Keep empty
+J10.01,W3,2 x 4,Upper,1,4,U2.04,LED07 K,YE,26,GUN lower
+J10.02,W3,2 x 4,Upper,2,3,U2.05,LED08 K,YE,26,LO lower
+J10.03,W3,2 x 4,Upper,3,2,U2.06,LED09 K,YE,26,LI lower
+J10.04,W3,2 x 4,Upper,4,1,U2.07,LED10 K,YE,26,CTR lower
+J10.05,W3,2 x 4,Lower,1,4,U2.14,LED11 K,YE,26,RI lower
+J10.06,W3,2 x 4,Lower,2,3,U2.15,LED12 K,YE,26,RO lower
+J10.07,W3,2 x 4,Lower,3,2,E.L,YELLOW.L,RD,22,Fused feed • Yellow
+J10.08,W3,2 x 4,Lower,4,1,OPEN,OPEN,,,Keep empty
+J11.01,W4,2 x 5,Upper,1,5,U3.04,LED13 K,BU,26,HEAT L left
+J11.02,W4,2 x 5,Upper,2,4,U3.05,LED14 K,BU,26,HEAT L right
+J11.03,W4,2 x 5,Upper,3,3,U3.06,LED15 K,BU,26,RDR L upper
+J11.04,W4,2 x 5,Upper,4,2,U3.07,LED16 K,BU,26,RDR L lower
+J11.05,W4,2 x 5,Upper,5,1,U3.14,LED17 K,BU,26,RDR R upper
+J11.06,W4,2 x 5,Lower,1,5,U3.15,LED18 K,BU,26,RDR R lower
+J11.07,W4,2 x 5,Lower,2,4,U3.16,LED19 K,BU,26,HEAT R left
+J11.08,W4,2 x 5,Lower,3,3,U3.17,LED20 K,BU,26,HEAT R right
+J11.09,W4,2 x 5,Lower,4,2,U4.04,LED21 K,BU,26,CL TK both lines
+J11.10,W4,2 x 5,Lower,5,1,E.L,BLUE.L,RD,22,Fused feed • Blue
+J12.01,W4,2 x 1,Upper,1,1,E.L,Strip +,RD,22,Optional • fused +5 V
+J12.02,W4,2 x 1,Lower,1,1,F Out,Strip −,PK,22,"Optional • switched negative, never direct GND"

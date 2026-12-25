@@ -1,0 +1,11 @@
+Digital inspection   /   P04 Driver Lab
+
+The original 80 socket pins, 24 passive terminals and 41 external ends form 145 named terminals on 57 groups including opens. Two independently constructed connection models were compared to the original panel schedule. Both preserve the grouping, counting resistors and capacitors as components between distinct nodes. The solderless bench substitutes the local Mega ground for the installed E.G return and uses a single removable lamp circuit. Its reference holes reserve individual contacts for 28 external connections. Those 28 are not simultaneous bench leads.
+
+The permanent layout has 199 distinct occupied holes before accounting for the T straps and bottom lap links. The model checks for repeated through-hole occupants. Both copper and wire routing require dry fitting. All four 20-way socket functions, open pins, 87 matched cavity pairs, 9 empty positions and top-to-bottom strip groups were checked in data. The four breadboards were modeled as 17 pairs of isolated five-hole groups each. Confirm this on the actual product.
+
+The viewer was exercised in a local Chromium browser at desktop and mobile viewport widths, through 24 diagram groups and the 12 connector assemblies. Wire arcs, component geometry and connector drawings are illustrative. The displayed separation is adjustable. The view does not validate manufacturing tolerances, bend radii, thermal limits or retention.
+
+DriverCheck compiled for arduino:avr:mega:cpu=atmega2560 with Arduino AVR Boards. It used 4058 bytes of program storage and 214 bytes of static RAM. The host test with simulated digital I/O verified single-bit masks for all 21 choices, enable-bank selection, OFF, six key inputs and invalid-command blanking. It does not prove real hardware operation. The main rig sketch retains selectorBench = false and its provisional DCS assignments.
+
+No physical shop quotation, manufacture, fit, wiring, meter, current, rig load, USB or DCS test has occurred. The budget reuses the original component estimates. Confirm actual prices, stock and assembly work before purchase. No original Panel Lab files were changed.

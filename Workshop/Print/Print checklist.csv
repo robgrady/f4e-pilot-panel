@@ -1,0 +1,46 @@
+﻿Printed,Folder,Primary file,Count,Walls,Top and bottom each,Infill,Optional single-color replacement
+,00 Fit checks,00a - Push test.3mf,1,4,6,solid,00a - Push test.stl
+,00 Fit checks,00b - Fit coupon.3mf,1,4,6,solid,00b - Fit coupon.stl
+,00 Fit checks,00c - Slot gauge.stl,1,5,6,35% gyroid,
+,00 Fit checks,08 Bore gauge.stl,1,5,5,40% gyroid,
+,00 Fit checks,E0 - Bay fit test.stl,1,5,6,35% gyroid,
+,01 Faces,B - Aircraft weapons release unit.3mf,1,4,6,solid,B - Aircraft weapons release unit.stl
+,01 Faces,L - Missile indicators.3mf,1,4,6,solid,L - Missile indicators.stl
+,01 Faces,M1 - Left.3mf,1,4,6,solid,M1 - Left.stl
+,01 Faces,M2 - Right.3mf,1,4,6,solid,M2 - Right.stl
+,01 Faces,S - 50579 station group.3mf,1,4,6,solid,S - 50579 station group.stl
+,01 Faces,U - Flight instruments and arming.3mf,1,4,6,solid,U - Flight instruments and arming.stl
+,02 Controls,B - Interval dial.3mf,1,5,5,40% gyroid,B - Interval dial.stl
+,02 Controls,B - Quantity dial.3mf,1,5,5,40% gyroid,B - Quantity dial.stl
+,02 Controls,L - HEAT well.3mf,2,4,5,solid,L - HEAT well.stl
+,02 Controls,L - RDR well.3mf,2,4,5,solid,L - RDR well.stl
+,02 Controls,L - Split diffuser.3mf,4,3,5,solid,L - Split diffuser.stl
+,02 Controls,M - CL TK diffuser.3mf,1,3,5,solid,M - CL TK diffuser.stl
+,02 Controls,M - CL TK well.3mf,1,4,5,solid,M - CL TK well.stl
+,02 Controls,M - Fixed stop.3mf,1,4,5,solid,M - Fixed stop.stl
+,02 Controls,M - Jett button.3mf,1,5,5,40% gyroid,M - Jett button.stl
+,02 Controls,M - Jett grip.3mf,1,5,5,40% gyroid,M - Jett grip.stl
+,02 Controls,M - Mode button.3mf,1,5,5,40% gyroid,M - Mode button.stl
+,02 Controls,M - Mode grip.3mf,1,5,5,40% gyroid,M - Mode grip.stl
+,02 Controls,M - Moving pin.3mf,1,4,5,solid,M - Moving pin.stl
+,02 Controls,M - Thrust ring.3mf,2,4,5,solid,M - Thrust ring.stl
+,02 Controls,M - WPN SEL.3mf,1,5,5,40% gyroid,M - WPN SEL.stl
+,02 Controls,S - Dimmer.3mf,1,5,5,40% gyroid,S - Dimmer.stl
+,02 Controls,U - Brightness.3mf,1,5,5,40% gyroid,U - Brightness.stl
+,02 Controls,U - Fuze.3mf,1,5,5,40% gyroid,U - Fuze.stl
+,03 Keys,K1 - Bezel.stl,6,4,5,solid,
+,03 Keys,K2 - Shuttle.stl,6,4,5,solid,
+,03 Keys,K3 - Socket.stl,6,4,5,solid,
+,03 Keys,K4 - Lens.stl,12,3,5,solid,
+,03 Keys,K5 - LED seat.stl,21,4,5,solid,
+,04 Carrier and rail,C1 - Upper left.stl,1,5,6,35% gyroid,
+,04 Carrier and rail,C2 - Lower left.stl,1,5,6,35% gyroid,
+,04 Carrier and rail,C3 - Right.stl,1,5,6,35% gyroid,
+,04 Carrier and rail,J - Splice.stl,4,5,6,35% gyroid,
+,04 Carrier and rail,R - Adjustable plate.stl,1,5,6,35% gyroid,
+,05 Shell,D1 - 70 mm Top left.stl,1,4,5,25% gyroid,
+,05 Shell,D2 - 70 mm Lower left.stl,1,4,5,25% gyroid,
+,05 Shell,D3 - 70 mm Top right.stl,1,4,5,25% gyroid,
+,05 Shell,D4 - 70 mm Lower right.stl,1,4,5,25% gyroid,
+,06 Bay,E1 - Electronics tray.stl,1,5,6,35% gyroid,
+,06 Bay,E2 - Insulating cover.stl,1,4,5,25% gyroid,

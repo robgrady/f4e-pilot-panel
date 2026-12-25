@@ -1,0 +1,81 @@
+driver,pin,function,connect_to,walk_step,lamp,segment,dcs_bios_id,other_end
+U1,1,NC,open,,,,,
+U1,2,VCC,LOGIC5,,,,,
+U1,3,SER IN,Mega D4,,,,,
+U1,4,DRAIN0,GUN green cathode,1,GUN,upper,PLT_WPN_GUN_SELECTED,Anode via individual 560 ohm series resistor to LAMP5.
+U1,5,DRAIN1,LO green cathode,2,LO,upper,PLT_WPN_LO_SELECTED,Anode via individual 560 ohm series resistor to LAMP5.
+U1,6,DRAIN2,LI green cathode,3,LI,upper,PLT_WPN_LI_SELECTED,Anode via individual 560 ohm series resistor to LAMP5.
+U1,7,DRAIN3,CTR green cathode,4,CTR,upper,PLT_WPN_CENTER_SELECTED,Anode via individual 560 ohm series resistor to LAMP5.
+U1,8,/SRCLR,LOGIC5,,,,,
+U1,9,/G,Mega D2,,,,,
+U1,10,GND,GND,,,,,
+U1,11,GND,GND,,,,,
+U1,12,RCK,Mega D6,,,,,
+U1,13,SRCK,Mega D5,,,,,
+U1,14,DRAIN4,RI green cathode,5,RI,upper,PLT_WPN_RI_SELECTED,Anode via individual 560 ohm series resistor to LAMP5.
+U1,15,DRAIN5,RO green cathode,6,RO,upper,PLT_WPN_RO_SELECTED,Anode via individual 560 ohm series resistor to LAMP5.
+U1,16,DRAIN6,open,,,,,
+U1,17,DRAIN7,open,,,,,
+U1,18,SER OUT,U2.3,,,,,
+U1,19,GND,GND,,,,,
+U1,20,NC,open,,,,,
+U2,1,NC,open,,,,,
+U2,2,VCC,LOGIC5,,,,,
+U2,3,SER IN,U1.18,,,,,
+U2,4,DRAIN0,GUN yellow cathode,7,GUN,lower,PLT_WPN_GUN_ARMED,Anode via individual 560 ohm series resistor to LAMP5.
+U2,5,DRAIN1,LO yellow cathode,8,LO,lower,PLT_WPN_LO_ARMED,Anode via individual 560 ohm series resistor to LAMP5.
+U2,6,DRAIN2,LI yellow cathode,9,LI,lower,PLT_WPN_LI_ARMED,Anode via individual 560 ohm series resistor to LAMP5.
+U2,7,DRAIN3,CTR yellow cathode,10,CTR,lower,PLT_WPN_CENTER_ARMED,Anode via individual 560 ohm series resistor to LAMP5.
+U2,8,/SRCLR,LOGIC5,,,,,
+U2,9,/G,Mega D2,,,,,
+U2,10,GND,GND,,,,,
+U2,11,GND,GND,,,,,
+U2,12,RCK,Mega D6,,,,,
+U2,13,SRCK,Mega D5,,,,,
+U2,14,DRAIN4,RI yellow cathode,11,RI,lower,PLT_WPN_RI_ARMED,Anode via individual 560 ohm series resistor to LAMP5.
+U2,15,DRAIN5,RO yellow cathode,12,RO,lower,PLT_WPN_RO_ARMED,Anode via individual 560 ohm series resistor to LAMP5.
+U2,16,DRAIN6,open,,,,,
+U2,17,DRAIN7,open,,,,,
+U2,18,SER OUT,U3.3,,,,,
+U2,19,GND,GND,,,,,
+U2,20,NC,open,,,,,
+U3,1,NC,open,,,,,
+U3,2,VCC,LOGIC5,,,,,
+U3,3,SER IN,U2.18,,,,,
+U3,4,DRAIN0,HEAT L left cathode,13,HEAT L,left,PLT_WPN_HEAT_LO,Anode via individual 560 ohm series resistor to LAMP5.
+U3,5,DRAIN1,HEAT L right cathode,14,HEAT L,right,PLT_WPN_HEAT_LI,Anode via individual 560 ohm series resistor to LAMP5.
+U3,6,DRAIN2,RDR L upper cathode,15,RDR L,upper,PLT_WPN_RADAR_TL,Anode via individual 560 ohm series resistor to LAMP5.
+U3,7,DRAIN3,RDR L lower cathode,16,RDR L,lower,PLT_WPN_RADAR_BL,Anode via individual 560 ohm series resistor to LAMP5.
+U3,8,/SRCLR,LOGIC5,,,,,
+U3,9,/G,Mega D3,,,,,
+U3,10,GND,GND,,,,,
+U3,11,GND,GND,,,,,
+U3,12,RCK,Mega D6,,,,,
+U3,13,SRCK,Mega D5,,,,,
+U3,14,DRAIN4,RDR R upper cathode,17,RDR R,upper,PLT_WPN_RADAR_TR,Anode via individual 560 ohm series resistor to LAMP5.
+U3,15,DRAIN5,RDR R lower cathode,18,RDR R,lower,PLT_WPN_RADAR_BR,Anode via individual 560 ohm series resistor to LAMP5.
+U3,16,DRAIN6,HEAT R left cathode,19,HEAT R,left,PLT_WPN_HEAT_RI,Anode via individual 560 ohm series resistor to LAMP5.
+U3,17,DRAIN7,HEAT R right cathode,20,HEAT R,right,PLT_WPN_HEAT_RO,Anode via individual 560 ohm series resistor to LAMP5.
+U3,18,SER OUT,U4.3,,,,,
+U3,19,GND,GND,,,,,
+U3,20,NC,open,,,,,
+U4,1,NC,open,,,,,
+U4,2,VCC,LOGIC5,,,,,
+U4,3,SER IN,U3.18,,,,,
+U4,4,DRAIN0,CL TK whole lens cathode,21,CL TK,whole lens,PLT_WPN_CL_TANK_ABOARD,Anode via individual 560 ohm series resistor to LAMP5.
+U4,5,DRAIN1,open,,,,,
+U4,6,DRAIN2,open,,,,,
+U4,7,DRAIN3,open,,,,,
+U4,8,/SRCLR,LOGIC5,,,,,
+U4,9,/G,Mega D3,,,,,
+U4,10,GND,GND,,,,,
+U4,11,GND,GND,,,,,
+U4,12,RCK,Mega D6,,,,,
+U4,13,SRCK,Mega D5,,,,,
+U4,14,DRAIN4,open,,,,,
+U4,15,DRAIN5,open,,,,,
+U4,16,DRAIN6,open,,,,,
+U4,17,DRAIN7,open,,,,,
+U4,18,SER OUT,open,,,,,
+U4,19,GND,GND,,,,,
+U4,20,NC,open,,,,,

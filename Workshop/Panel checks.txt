@@ -1,0 +1,22 @@
+P04    /    09 Value 2925    /    Digital verification
+Scope of this workshop
+
+The panel is a simulator replica based on estimated geometry and the project CAD. The hardware bodies are fit envelopes. Use the purchased parts and printed gauges to confirm actual dimensions before making the full set.
+
+Geometry
+The assembled and exploded STEP files each contain 243 solids. The mesh interference check screened bounding boxes, then checked 595 candidate pairs in the assembled state and 16 in the exploded state. No tested intersection exceeded 0.002 cubic millimetres. The rail was tessellated again from its solid for this test. This covers static endpoint geometry. Legends, wires, connector illustrations, motion paths, thread engagement, screwdriver access and real tolerances require separate checks. The plate has no tested structural rating.
+
+Printing
+All 45 primary design files produced nonempty layer stacks at 0.20 mm in OrcaSlicer. Print/Slice results.csv lists exit status, layers and SHA-256 for each. The five trials are separate from the 40 production files, which make 95 pieces at checklist quantities. Substitutes in the alternate and single-color folders were excluded from this slice pass. Check your own build volume, extrusion, orientation, bridges and first layer.
+
+Working views
+Local browser tests covered the 20 build stages, part isolation, wire filters and individual traces, at widths from 320 to 1440 pixels. The workshop contains 14 pages and the matching wiring atlas contains 19. The viewer is independent of the Mega and DCS.
+
+Connections
+All 198 route IDs and endpoint pairs were checked against the electrical checklist. The 87 occupied plug positions cross W1, W2, W3 and W4 in groups of 36, 18, 21 and 12. For every occupied position the tray trace ends inside the assigned slot, aligns with its panel trace and uses mirrored mating columns. The remaining 111 are local connections. These checks establish drawing consistency only. Follow the atlas and meter the actual housings. The viewer uses symbolic connectors and a separated view to reveal both halves. Lay out lengths with string and confirm bundle room, slack, latch access and bend radii before crimping.
+
+Firmware
+The complete-harness sketch compiled for Arduino Mega ATmega2560. The bench profile reads all three trims. No actual upload, electrical load test, printed fit check, rig test or live DCS verification was performed. Record the physical checks in Bench/Acceptance log.csv. Resolve provisional mappings in Bench/Position check.csv before enabling simulator inputs.
+
+Purchasing
+Order files are the matching project estimate from the 09 Value 2925 cost options. They have not been repriced for this workshop. Verify stock, unit pricing, crimp compatibility and mounting hardware before purchase.

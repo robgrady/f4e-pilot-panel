@@ -1,0 +1,61 @@
+Face,Feature,Type,X from left mm,Y from top mm,Diameter or width mm,Height mm,Corner R mm,Datum
+U,FLT INST,round,33,18.5,7.35,,,Overall bounding box / top left
+U,ARM,round,28,61,9.8,,,Overall bounding box / top left
+U,M1,mount,10,6,3.4,,,Overall bounding box / top left
+U,M2,mount,37,85,3.4,,,Overall bounding box / top left
+S,GUN,key,60.2,82.4,16.2,16.2,0.15,Overall bounding box / top left
+S,LO,key,15.0,105,16.2,16.2,0.15,Overall bounding box / top left
+S,LI,key,37.6,105,16.2,16.2,0.15,Overall bounding box / top left
+S,CTR,key,60.2,105,16.2,16.2,0.15,Overall bounding box / top left
+S,RI,key,82.8,105,16.2,16.2,0.15,Overall bounding box / top left
+S,RO,key,105.4,105,16.2,16.2,0.15,Overall bounding box / top left
+S,DIM,round,82.8,82.4,7.35,,,Overall bounding box / top left
+S,M1,mount,110,75,3.4,,,Overall bounding box / top left
+S,M2,mount,108,87,3.4,,,Overall bounding box / top left
+M,MASTER ARM,round,144,89,6.65,,,Overall bounding box / top left
+M,DELIVERY,round,42.5,164,6.35,,,Overall bounding box / top left
+M,SELECTOR,round,110,163,9.3,,,Overall bounding box / top left
+M,RDR MSL,round,158,182.5,6.65,,,Overall bounding box / top left
+M,CL TK,window,182,180.5,14,28,1,Overall bounding box / top left
+M,INTLK,round,202,182.5,6.65,,,Overall bounding box / top left
+M,JETT,round,193,231.5,9.3,,,Overall bounding box / top left
+M,Stop foot 1,loc,49.729907252927106,181.894648393139,3.4,,,Overall bounding box / top left
+M,Stop foot 2,loc,35.270092747072894,181.894648393139,3.4,,,Overall bounding box / top left
+M,Key 110,loc,102.5,163,2.5,,,Overall bounding box / top left
+M,Key 193,loc,185.5,231.5,2.5,,,Overall bounding box / top left
+M,T1 pin 1,lead,39.25,150.75,1.5,,,Overall bounding box / top left
+M,T1 pin 2,lead,45.75,150.75,1.5,,,Overall bounding box / top left
+M,T1 pin 3,lead,39.25,155.25,1.5,,,Overall bounding box / top left
+M,T1 pin 4,lead,45.75,155.25,1.5,,,Overall bounding box / top left
+M,T2 pin 1,lead,39.25,172.75,1.5,,,Overall bounding box / top left
+M,T2 pin 2,lead,45.75,172.75,1.5,,,Overall bounding box / top left
+M,T2 pin 3,lead,39.25,177.25,1.5,,,Overall bounding box / top left
+M,T2 pin 4,lead,45.75,177.25,1.5,,,Overall bounding box / top left
+M,T3 pin 1,lead,189.75,217.75,1.5,,,Overall bounding box / top left
+M,T3 pin 2,lead,196.25,217.75,1.5,,,Overall bounding box / top left
+M,T3 pin 3,lead,189.75,222.25,1.5,,,Overall bounding box / top left
+M,T3 pin 4,lead,196.25,222.25,1.5,,,Overall bounding box / top left
+M,T4 pin 1,lead,189.75,240.75,1.5,,,Overall bounding box / top left
+M,T4 pin 2,lead,196.25,240.75,1.5,,,Overall bounding box / top left
+M,T4 pin 3,lead,189.75,245.25,1.5,,,Overall bounding box / top left
+M,T4 pin 4,lead,196.25,245.25,1.5,,,Overall bounding box / top left
+M,M1,mount,7,135,3.4,,,Overall bounding box / top left
+M,M2,mount,7,191,3.4,,,Overall bounding box / top left
+M,M3,mount,130,191,3.4,,,Overall bounding box / top left
+M,M4,mount,224,171,3.4,,,Overall bounding box / top left
+M,M5,mount,146,213,3.4,,,Overall bounding box / top left
+M,M6,mount,159,258,3.4,,,Overall bounding box / top left
+M,M7,mount,227,258,3.4,,,Overall bounding box / top left
+B,INTERVAL,round,46,229,7.35,,,Overall bounding box / top left
+B,INTRVL,round,81,229,6.65,,,Overall bounding box / top left
+B,QTY,round,111.5,229,9.8,,,Overall bounding box / top left
+B,M1,mount,12,209,3.4,,,Overall bounding box / top left
+B,M2,mount,132,209,3.4,,,Overall bounding box / top left
+B,M3,mount,12,248,3.4,,,Overall bounding box / top left
+B,M4,mount,132,248,3.4,,,Overall bounding box / top left
+L,HEAT L,window,156.5,142.5,16.5,18.5,1.25,Overall bounding box / top left
+L,RDR L,window,176.5,142.5,16.5,18.5,1.25,Overall bounding box / top left
+L,RDR R,window,196.5,142.5,16.5,18.5,1.25,Overall bounding box / top left
+L,HEAT R,window,216.5,142.5,16.5,18.5,1.25,Overall bounding box / top left
+L,M1,mount,143.5,142.5,3.4,,,Overall bounding box / top left
+L,M2,mount,229.5,142.5,3.4,,,Overall bounding box / top left

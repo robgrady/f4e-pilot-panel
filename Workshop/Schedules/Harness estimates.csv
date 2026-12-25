@@ -1,0 +1,238 @@
+﻿ID or pads,End,AWG,Diagram code,Plan mm before 15% reserve,Stock jacket code,Tag instruction,From,To,Circuit,Route,Atlas sheet
+L001,Bay,22,RD,240,RD,,C +,E.L,Center positive lamp input. Fuse the positive lead beside C. / F1 • 500 mA,Bay,4
+L002,Bay,22,BK,90,BK,,C −,E.G,Lamp supply negative,Bay,4
+L003,Bay,26,OG,170,OG,,Mega 5V,B.V,POWER.5. USB logic rail to driver card.,Bay,4
+L004,Bay,26,BK,130,BK,,Mega GND,E.G,POWER.6. Single reference to the lamp supply return.,Bay,4
+L005,Bay,22,BK,230,BK,,E.G,B.G,Direct driver return. Keep lamp current off the Mega lead.,Bay,4
+L006,Bay,22,BK,120,BK,,E.G,GS,Switch and pot return splice. Insulate it by the Mega.,Bay,4
+L007,Bay,22,RD,90,RD,,E.L,F V+,Optional Adafruit 5648 supply,Bay,12
+L008,Bay,22,BK,120,BK,,E.G,F GND,Optional 5648 return,Bay,12
+L009,Bay,26,PK,220,BN,Mark both ends PK,Mega D13,F In,Optional strip brightness. May pulse at reset.,Bay,12
+L011,Card,26,PK,170,BN,Mark both ends PK,Mega D2,ES,Station enable,Card,17
+L012,Card,26,PK,190,BN,Mark both ends PK,Mega D3,EB,Blue enable,Card,17
+L013,Card,26,TQ,190,GY,Mark both ends TQ,Mega D4,U1.03,Serial data,Card,17
+L014,Card,26,GY,160,GY,,Mega D5,CLK,SRCK shift clock,Card,17
+L015,Card,26,BN,170,BN,,Mega D6,LAT,RCK latch,Card,17
+L019,Card,26,WH,180,WH,,Mega D7,K1,GUN input junction on B,Card,17
+L021,Card,26,WH,180,WH,,Mega D8,K2,LO input junction on B,Card,17
+L023,Card,26,WH,190,WH,,Mega D9,K3,LI input junction on B,Card,17
+L025,Card,26,WH,200,WH,,Mega D10,K4,CTR input junction on B,Card,17
+L027,Card,26,WH,210,WH,,Mega D11,K5,RI input junction on B,Card,17
+L029,Card,26,WH,210,WH,,Mega D12,K6,RO input junction on B,Card,17
+J01.01,Bay,26,VT,150,VT,,Mega D22,J01.01 socket,NOSE,W1,13
+J01.01,Shell,26,VT,350,VT,,J01.01 pin,ARM lug 1,NOSE,W1,13
+J01.02,Bay,26,VT,150,VT,,Mega D23,J01.02 socket,NOSE & TAIL,W1,13
+J01.02,Shell,26,VT,350,VT,,J01.02 pin,ARM lug 4,NOSE & TAIL,W1,13
+J01.03,Bay,26,VT,150,VT,,Mega D24,J01.03 socket,TAIL,W1,13
+J01.03,Shell,26,VT,350,VT,,J01.03 pin,ARM lug 7,TAIL,W1,13
+J01.04,Bay,26,VT,150,VT,,Mega D25,J01.04 socket,SAFE,W1,13
+J01.04,Shell,26,VT,350,VT,,J01.04 pin,ARM lug 10,SAFE,W1,13
+J01.05,Bay,26,BK,160,BK,,GS,J01.05 socket,ARM common • meter first,W1,13
+J01.05,Shell,26,BK,350,BK,,J01.05 pin,ARM A,ARM common • meter first,W1,13
+J02.01,Bay,26,VT,140,VT,,Mega D26,J02.01 socket,NKK weight 1,W1,13
+J02.01,Shell,26,VT,300,VT,,J02.01 pin,DELIVERY bit 1,NKK weight 1,W1,13
+J02.02,Bay,26,VT,140,VT,,Mega D27,J02.02 socket,NKK weight 2,W1,13
+J02.02,Shell,26,VT,300,VT,,J02.02 pin,DELIVERY bit 2,NKK weight 2,W1,13
+J02.03,Bay,26,VT,140,VT,,Mega D28,J02.03 socket,NKK weight 4,W1,13
+J02.03,Shell,26,VT,300,VT,,J02.03 pin,DELIVERY bit 4,NKK weight 4,W1,13
+J02.04,Bay,26,VT,150,VT,,Mega D29,J02.04 socket,NKK weight 8,W1,13
+J02.04,Shell,26,VT,300,VT,,J02.04 pin,DELIVERY bit 8,NKK weight 8,W1,13
+J02.05,Bay,26,BK,150,BK,,GS,J02.05 socket,DELIVERY common • meter first,W1,13
+J02.05,Shell,26,BK,300,BK,,J02.05 pin,DELIVERY C,DELIVERY common • meter first,W1,13
+J03.01,Bay,26,VT,150,YE,Mark both ends VT,Mega D39,J03.01 socket,RKTS & DISP,W1,13
+J03.01,Shell,26,VT,220,YE,Mark both ends VT,J03.01 pin,WPN SEL CW 1,RKTS & DISP,W1,13
+J03.02,Bay,26,VT,150,GN,Mark both ends VT,Mega D40,J03.02 socket,ARM,W1,13
+J03.02,Shell,26,VT,220,GN,Mark both ends VT,J03.02 pin,WPN SEL CW 2,ARM,W1,13
+J03.03,Bay,26,VT,150,BN,Mark both ends VT,Mega D41,J03.03 socket,TV,W1,13
+J03.03,Shell,26,VT,220,BN,Mark both ends VT,J03.03 pin,WPN SEL CW 3,TV,W1,13
+J03.04,Bay,26,VT,150,GY,Mark both ends VT,Mega D42,J03.04 socket,C,W1,13
+J03.04,Shell,26,VT,220,GY,Mark both ends VT,J03.04 pin,WPN SEL CW 4,C,W1,13
+J03.05,Bay,26,VT,150,YE,Mark both ends VT,Mega D43,J03.05 socket,B,W1,13
+J03.05,Shell,26,VT,220,YE,Mark both ends VT,J03.05 pin,WPN SEL CW 5,B,W1,13
+J03.06,Bay,26,VT,150,GN,Mark both ends VT,Mega D44,J03.06 socket,A,W1,13
+J03.06,Shell,26,VT,220,GN,Mark both ends VT,J03.06 pin,WPN SEL CW 6,A,W1,13
+J03.07,Bay,26,VT,150,BN,Mark both ends VT,Mega D45,J03.07 socket,AGM-12,W1,13
+J03.07,Shell,26,VT,220,BN,Mark both ends VT,J03.07 pin,WPN SEL CW 7,AGM-12,W1,13
+J03.08,Bay,26,VT,150,GY,Mark both ends VT,Mega D46,J03.08 socket,BOMBS,W1,13
+J03.08,Shell,26,VT,220,GY,Mark both ends VT,J03.08 pin,WPN SEL CW 8,BOMBS,W1,13
+J03.09,Bay,26,BK,160,BK,,GS,J03.09 socket,WPN SEL common • meter first,W1,13
+J03.09,Shell,26,BK,220,BK,,J03.09 pin,WPN SEL A,WPN SEL common • meter first,W1,13
+J04.01,Bay,26,VT,140,VT,,Mega D47,J04.01 socket,OFF,W1,14
+J04.01,Shell,26,VT,280,VT,,J04.01 pin,JETT CW 1,OFF,W1,14
+J04.02,Bay,26,VT,140,BN,Mark both ends VT,Mega D48,J04.02 socket,R FWD,W1,14
+J04.02,Shell,26,VT,280,BN,Mark both ends VT,J04.02 pin,JETT CW 2,R FWD,W1,14
+J04.03,Bay,26,VT,150,VT,,Mega D49,J04.03 socket,R WING,W1,14
+J04.03,Shell,26,VT,280,VT,,J04.03 pin,JETT CW 3,R WING,W1,14
+J04.04,Bay,26,VT,150,VT,,Mega D50,J04.04 socket,R AFT,W1,14
+J04.04,Shell,26,VT,280,VT,,J04.04 pin,JETT CW 4,R AFT,W1,14
+J04.05,Bay,26,VT,150,VT,,Mega D51,J04.05 socket,STORES,W1,14
+J04.05,Shell,26,VT,280,VT,,J04.05 pin,JETT CW 5,STORES,W1,14
+J04.06,Bay,26,VT,150,VT,,Mega D52,J04.06 socket,L AFT,W1,14
+J04.06,Shell,26,VT,280,VT,,J04.06 pin,JETT CW 6,L AFT,W1,14
+J04.07,Bay,26,VT,150,VT,,Mega D53,J04.07 socket,L WING,W1,14
+J04.07,Shell,26,VT,280,VT,,J04.07 pin,JETT CW 7,L WING,W1,14
+J04.08,Bay,26,VT,140,BN,Mark both ends VT,Mega A3,J04.08 socket,L FWD,W1,14
+J04.08,Shell,26,VT,280,BN,Mark both ends VT,J04.08 pin,JETT CW 8,L FWD,W1,14
+J04.09,Bay,26,BK,170,BK,,GS,J04.09 socket,JETT common • meter first,W1,14
+J04.09,Shell,26,BK,280,BK,,J04.09 pin,JETT A,JETT common • meter first,W1,14
+J07.01,Bay,26,VT,80,GY,Mark both ends VT,Mega A4,J07.01 socket,P,W2,15
+J07.01,Shell,26,VT,210,GY,Mark both ends VT,J07.01 pin,QTY lug 1,P,W2,15
+J07.02,Bay,26,VT,80,BN,Mark both ends VT,Mega A5,J07.02 socket,S,W2,15
+J07.02,Shell,26,VT,210,BN,Mark both ends VT,J07.02 pin,QTY lug 2,S,W2,15
+J07.03,Bay,26,VT,90,GY,Mark both ends VT,Mega A6,J07.03 socket,C,W2,15
+J07.03,Shell,26,VT,210,GY,Mark both ends VT,J07.03 pin,QTY lug 3,C,W2,15
+J07.04,Bay,26,VT,90,YE,Mark both ends VT,Mega A7,J07.04 socket,18,W2,15
+J07.04,Shell,26,VT,210,YE,Mark both ends VT,J07.04 pin,QTY lug 4,18,W2,15
+J07.05,Bay,26,VT,90,GN,Mark both ends VT,Mega A8,J07.05 socket,12,W2,15
+J07.05,Shell,26,VT,210,GN,Mark both ends VT,J07.05 pin,QTY lug 5,12,W2,15
+J07.06,Bay,26,VT,100,GY,Mark both ends VT,Mega A9,J07.06 socket,9,W2,15
+J07.06,Shell,26,VT,210,GY,Mark both ends VT,J07.06 pin,QTY lug 6,9,W2,15
+J07.07,Bay,26,VT,100,YE,Mark both ends VT,Mega A10,J07.07 socket,6,W2,15
+J07.07,Shell,26,VT,210,YE,Mark both ends VT,J07.07 pin,QTY lug 7,6,W2,15
+J07.08,Bay,26,VT,100,GN,Mark both ends VT,Mega A11,J07.08 socket,5,W2,15
+J07.08,Shell,26,VT,210,GN,Mark both ends VT,J07.08 pin,QTY lug 8,5,W2,15
+J07.09,Bay,26,VT,100,BN,Mark both ends VT,Mega A12,J07.09 socket,4,W2,15
+J07.09,Shell,26,VT,210,BN,Mark both ends VT,J07.09 pin,QTY lug 9,4,W2,15
+J07.10,Bay,26,VT,110,YE,Mark both ends VT,Mega A13,J07.10 socket,3,W2,15
+J07.10,Shell,26,VT,210,YE,Mark both ends VT,J07.10 pin,QTY lug 10,3,W2,15
+J07.11,Bay,26,VT,110,GN,Mark both ends VT,Mega A14,J07.11 socket,2,W2,15
+J07.11,Shell,26,VT,210,GN,Mark both ends VT,J07.11 pin,QTY lug 11,2,W2,15
+J07.12,Bay,26,VT,110,BN,Mark both ends VT,Mega A15,J07.12 socket,1,W2,15
+J07.12,Shell,26,VT,210,BN,Mark both ends VT,J07.12 pin,QTY lug 12,1,W2,15
+J07.13,Bay,26,BK,100,BK,,GS,J07.13 socket,QTY common • meter first,W2,15
+J07.13,Shell,26,BK,210,BK,,J07.13 pin,QTY A,QTY common • meter first,W2,15
+J05.01,Bay,26,WH,90,WH,,Mega D14,J05.01 socket,Red push,W1,14
+J05.01,Shell,26,WH,290,WH,,J05.01 pin,T3.1,Red push,W1,14
+J05.02,Bay,26,WH,90,WH,,Mega D15,J05.02 socket,Black lamp test,W1,14
+J05.02,Shell,26,WH,260,WH,,J05.02 pin,T1.1,Black lamp test,W1,14
+J05.03,Bay,26,WH,90,WH,,Mega D16,J05.03 socket,ARM throw,W1,14
+J05.03,Shell,26,WH,170,WH,,J05.03 pin,MASTER ARM,ARM throw,W1,14
+J05.04,Bay,26,WH,80,WH,,Mega D17,J05.04 socket,IN throw,W1,14
+J05.04,Shell,26,WH,250,WH,,J05.04 pin,INTLK IN,IN throw,W1,14
+J05.05,Bay,26,WH,80,WH,,Mega D18,J05.05 socket,X10 throw,W1,14
+J05.05,Shell,26,WH,290,WH,,J05.05 pin,MULT X10,X10 throw,W1,14
+J05.06,Bay,26,WH,80,WH,,Mega D19,J05.06 socket,OFF throw,W1,14
+J05.06,Shell,26,WH,210,WH,,J05.06 pin,RADAR OFF,OFF throw,W1,14
+J05.07,Bay,26,WH,90,WH,,Mega D20,J05.07 socket,CW ON throw,W1,14
+J05.07,Shell,26,WH,210,WH,,J05.07 pin,RADAR CW ON,CW ON throw,W1,14
+J05.08,Bay,26,BK,180,BK,,GS,J05.08 socket,Ground fan-out for toggles and tacts,W1,14
+J05.08,Shell,26,BK,210,BK,,J05.08 pin,SW.G,Ground fan-out for toggles and tacts,W1,14
+J06.01,Bay,26,TQ,100,GY,Mark both ends TQ,Mega A0,J06.01 socket,FLT INST • wiper 2,W2,14
+J06.01,Shell,26,TQ,460,GY,Mark both ends TQ,J06.01 pin,FLT INST wiper,FLT INST • wiper 2,W2,14
+J06.02,Bay,26,TQ,100,GY,Mark both ends TQ,Mega A1,J06.02 socket,DIM • wiper 2,W2,14
+J06.02,Shell,26,TQ,340,GY,Mark both ends TQ,J06.02 pin,DIM wiper,DIM • wiper 2,W2,14
+J06.03,Bay,26,TQ,100,GY,Mark both ends TQ,Mega A2,J06.03 socket,INTERVAL • wiper 2,W2,14
+J06.03,Shell,26,TQ,300,GY,Mark both ends TQ,J06.03 pin,INTERVAL wiper,INTERVAL • wiper 2,W2,14
+J06.04,Bay,26,OG,190,OG,,B.V,J06.04 socket,Split to all three CW ends,W2,14
+J06.04,Shell,26,OG,330,OG,,J06.04 pin,P.V,Split to all three CW ends,W2,14
+J06.05,Bay,26,BK,90,BK,,GS,J06.05 socket,Split to all three CCW ends,W2,14
+J06.05,Shell,26,BK,350,BK,,J06.05 pin,P.G,Split to all three CCW ends,W2,14
+J08.01,Bay,26,WH,120,WH,,K1,J08.01 socket,D7 • press to ground,W3,15
+J08.01,Shell,26,WH,210,WH,,J08.01 pin,GUN T.1,D7 • press to ground,W3,15
+J08.02,Bay,26,WH,120,WH,,K2,J08.02 socket,D8 • press to ground,W3,15
+J08.02,Shell,26,WH,230,WH,,J08.02 pin,LO T.1,D8 • press to ground,W3,15
+J08.03,Bay,26,WH,130,WH,,K3,J08.03 socket,D9 • press to ground,W3,15
+J08.03,Shell,26,WH,210,WH,,J08.03 pin,LI T.1,D9 • press to ground,W3,15
+J08.04,Bay,26,WH,140,WH,,K4,J08.04 socket,D10 • press to ground,W3,15
+J08.04,Shell,26,WH,190,WH,,J08.04 pin,CTR T.1,D10 • press to ground,W3,15
+J08.05,Bay,26,WH,140,WH,,K5,J08.05 socket,D11 • press to ground,W3,15
+J08.05,Shell,26,WH,170,WH,,J08.05 pin,RI T.1,D11 • press to ground,W3,15
+J08.06,Bay,26,WH,140,WH,,K6,J08.06 socket,D12 • press to ground,W3,15
+J08.06,Shell,26,WH,170,WH,,J08.06 pin,RO T.1,D12 • press to ground,W3,15
+J08.07,Bay,26,BK,220,BK,,GS,J08.07 socket,Ground fan-out for all six keys,W3,15
+J08.07,Shell,26,BK,170,BK,,J08.07 pin,KEY.G,Ground fan-out for all six keys,W3,15
+J09.01,Bay,26,GN,160,GN,,U1.04,J09.01 socket,GUN upper,W3,15
+J09.01,Shell,26,GN,190,GN,,J09.01 pin,LED01 K,GUN upper,W3,15
+J09.02,Bay,26,GN,160,GN,,U1.05,J09.02 socket,LO upper,W3,15
+J09.02,Shell,26,GN,220,GN,,J09.02 pin,LED02 K,LO upper,W3,15
+J09.03,Bay,26,GN,160,GN,,U1.06,J09.03 socket,LI upper,W3,15
+J09.03,Shell,26,GN,190,GN,,J09.03 pin,LED03 K,LI upper,W3,15
+J09.04,Bay,26,GN,170,GN,,U1.07,J09.04 socket,CTR upper,W3,15
+J09.04,Shell,26,GN,170,GN,,J09.04 pin,LED04 K,CTR upper,W3,15
+J09.05,Bay,26,GN,160,GN,,U1.14,J09.05 socket,RI upper,W3,15
+J09.05,Shell,26,GN,160,GN,,J09.05 pin,LED05 K,RI upper,W3,15
+J09.06,Bay,26,GN,150,GN,,U1.15,J09.06 socket,RO upper,W3,15
+J09.06,Shell,26,GN,190,GN,,J09.06 pin,LED06 K,RO upper,W3,15
+J10.01,Bay,26,YE,150,YE,,U2.04,J10.01 socket,GUN lower,W3,16
+J10.01,Shell,26,YE,180,YE,,J10.01 pin,LED07 K,GUN lower,W3,16
+J10.02,Bay,26,YE,150,YE,,U2.05,J10.02 socket,LO lower,W3,16
+J10.02,Shell,26,YE,200,YE,,J10.02 pin,LED08 K,LO lower,W3,16
+J10.03,Bay,26,YE,160,YE,,U2.06,J10.03 socket,LI lower,W3,16
+J10.03,Shell,26,YE,170,YE,,J10.03 pin,LED09 K,LI lower,W3,16
+J10.04,Bay,26,YE,160,YE,,U2.07,J10.04 socket,CTR lower,W3,16
+J10.04,Shell,26,YE,160,YE,,J10.04 pin,LED10 K,CTR lower,W3,16
+J10.05,Bay,26,YE,150,YE,,U2.14,J10.05 socket,RI lower,W3,16
+J10.05,Shell,26,YE,180,YE,,J10.05 pin,LED11 K,RI lower,W3,16
+J10.06,Bay,26,YE,150,YE,,U2.15,J10.06 socket,RO lower,W3,16
+J10.06,Shell,26,YE,200,YE,,J10.06 pin,LED12 K,RO lower,W3,16
+J11.01,Bay,26,BU,150,BU,,U3.04,J11.01 socket,HEAT L left,W4,16
+J11.01,Shell,26,BU,290,BU,,J11.01 pin,LED13 K,HEAT L left,W4,16
+J11.02,Bay,26,BU,150,BU,,U3.05,J11.02 socket,HEAT L right,W4,16
+J11.02,Shell,26,BU,290,BU,,J11.02 pin,LED14 K,HEAT L right,W4,16
+J11.03,Bay,26,BU,140,BU,,U3.06,J11.03 socket,RDR L upper,W4,16
+J11.03,Shell,26,BU,310,BU,,J11.03 pin,LED15 K,RDR L upper,W4,16
+J11.04,Bay,26,BU,140,BU,,U3.07,J11.04 socket,RDR L lower,W4,16
+J11.04,Shell,26,BU,310,BU,,J11.04 pin,LED16 K,RDR L lower,W4,16
+J11.05,Bay,26,BU,140,BU,,U3.14,J11.05 socket,RDR R upper,W4,16
+J11.05,Shell,26,BU,330,BU,,J11.05 pin,LED17 K,RDR R upper,W4,16
+J11.06,Bay,26,BU,150,BU,,U3.15,J11.06 socket,RDR R lower,W4,16
+J11.06,Shell,26,BU,330,BU,,J11.06 pin,LED18 K,RDR R lower,W4,16
+J11.07,Bay,26,BU,150,BU,,U3.16,J11.07 socket,HEAT R left,W4,16
+J11.07,Shell,26,BU,350,BU,,J11.07 pin,LED19 K,HEAT R left,W4,16
+J11.08,Bay,26,BU,150,BU,,U3.17,J11.08 socket,HEAT R right,W4,16
+J11.08,Shell,26,BU,350,BU,,J11.08 pin,LED20 K,HEAT R right,W4,16
+J11.09,Bay,26,BU,170,BU,,U4.04,J11.09 socket,CL TK both lines,W4,16
+J11.09,Shell,26,BU,280,BU,,J11.09 pin,LED21 K,CL TK both lines,W4,16
+J09.07,Bay,22,RD,270,RD,,E.L,J09.07 socket,Fused feed • Green,W3,15
+J09.07,Shell,22,RD,180,RD,,J09.07 pin,GREEN.L,Fused feed • Green,W3,15
+J10.07,Bay,22,RD,290,RD,,E.L,J10.07 socket,Fused feed • Yellow,W3,16
+J10.07,Shell,22,RD,170,RD,,J10.07 pin,YELLOW.L,Fused feed • Yellow,W3,16
+J11.10,Bay,22,RD,150,RD,,E.L,J11.10 socket,Fused feed • Blue,W4,16
+J11.10,Shell,22,RD,300,RD,,J11.10 pin,BLUE.L,Fused feed • Blue,W4,16
+J12.01,Bay,22,RD,180,RD,,E.L,J12.01 socket,Optional • fused +5 V,W4,16
+J12.01,Shell,22,RD,190,RD,,J12.01 pin,Strip +,Optional • fused +5 V,W4,16
+J12.02,Bay,22,PK,130,BK,Mark both ends PK,F Out,J12.02 socket,"Optional • switched negative, never direct GND",W4,16
+J12.02,Shell,22,PK,190,BK,Mark both ends PK,J12.02 pin,Strip −,"Optional • switched negative, never direct GND",W4,16
+L156,Shell,26,WH,70,WH,,T1.1,T2.1,D15 • parallel signal,Shell,8
+L157,Shell,26,BK,140,BK,,SW.G,T1.4,Parallel return,Shell,8
+L158,Shell,26,BK,140,BK,,SW.G,T2.4,Parallel return,Shell,8
+L159,Shell,26,WH,70,WH,,T3.1,T4.1,D14 • parallel signal,Shell,8
+L160,Shell,26,BK,200,BK,,SW.G,T3.4,Parallel return,Shell,8
+L161,Shell,26,BK,200,BK,,SW.G,T4.4,Parallel return,Shell,8
+L162,Shell,26,BK,180,BK,,SW.G,MASTER COM,Switch common,Shell,8
+L163,Shell,26,BK,160,BK,,SW.G,INTLK COM,Switch common,Shell,8
+L164,Shell,26,BK,140,BK,,SW.G,MULT COM,Switch common,Shell,8
+L165,Shell,26,BK,120,BK,,SW.G,RADAR COM,Switch common,Shell,8
+L166,Shell,26,OG,190,OG,,P.V,FLT INST CW,High at pilot clockwise end,Shell,8
+L167,Shell,26,BK,170,BK,,P.G,FLT INST CCW,Low at pilot counterclockwise end,Shell,8
+L168,Shell,26,OG,70,OG,,P.V,DIM CW,High at pilot clockwise end,Shell,8
+L169,Shell,26,BK,80,BK,,P.G,DIM CCW,Low at pilot counterclockwise end,Shell,8
+L170,Shell,26,OG,240,OG,,P.V,INTERVAL CW,High at pilot clockwise end,Shell,8
+L171,Shell,26,BK,220,BK,,P.G,INTERVAL CCW,Low at pilot counterclockwise end,Shell,8
+L172,Shell,26,BK,100,BK,,KEY.G,GUN T.4,Switch return,Shell,11
+L173,Shell,26,BK,120,BK,,KEY.G,LO T.4,Switch return,Shell,11
+L174,Shell,26,BK,100,BK,,KEY.G,LI T.4,Switch return,Shell,11
+L175,Shell,26,BK,80,BK,,KEY.G,CTR T.4,Switch return,Shell,11
+L176,Shell,26,BK,100,BK,,KEY.G,RI T.4,Switch return,Shell,11
+L177,Shell,26,BK,120,BK,,KEY.G,RO T.4,Switch return,Shell,11
+L178,Shell,26,RD,120,RD,,GREEN.L,LED01 A,GUN upper • anode (+) / R01 • 560 Ω,Shell,11
+L179,Shell,26,RD,100,RD,,GREEN.L,LED02 A,LO upper • anode (+) / R02 • 560 Ω,Shell,11
+L180,Shell,26,RD,80,RD,,GREEN.L,LED03 A,LI upper • anode (+) / R03 • 560 Ω,Shell,11
+L181,Shell,26,RD,100,RD,,GREEN.L,LED04 A,CTR upper • anode (+) / R04 • 560 Ω,Shell,11
+L182,Shell,26,RD,120,RD,,GREEN.L,LED05 A,RI upper • anode (+) / R05 • 560 Ω,Shell,11
+L183,Shell,26,RD,140,RD,,GREEN.L,LED06 A,RO upper • anode (+) / R06 • 560 Ω,Shell,11
+L184,Shell,26,RD,120,RD,,YELLOW.L,LED07 A,GUN lower • anode (+) / R07 • 560 Ω,Shell,11
+L185,Shell,26,RD,140,RD,,YELLOW.L,LED08 A,LO lower • anode (+) / R08 • 560 Ω,Shell,11
+L186,Shell,26,RD,120,RD,,YELLOW.L,LED09 A,LI lower • anode (+) / R09 • 560 Ω,Shell,11
+L187,Shell,26,RD,100,RD,,YELLOW.L,LED10 A,CTR lower • anode (+) / R10 • 560 Ω,Shell,11
+L188,Shell,26,RD,80,RD,,YELLOW.L,LED11 A,RI lower • anode (+) / R11 • 560 Ω,Shell,11
+L189,Shell,26,RD,100,RD,,YELLOW.L,LED12 A,RO lower • anode (+) / R12 • 560 Ω,Shell,11
+L190,Shell,26,RD,100,RD,,BLUE.L,LED13 A,HEAT L left • anode (+) / R13 • 560 Ω,Shell,12
+L191,Shell,26,RD,100,RD,,BLUE.L,LED14 A,HEAT L right • anode (+) / R14 • 560 Ω,Shell,12
+L192,Shell,26,RD,80,RD,,BLUE.L,LED15 A,RDR L upper • anode (+) / R15 • 560 Ω,Shell,12
+L193,Shell,26,RD,80,RD,,BLUE.L,LED16 A,RDR L lower • anode (+) / R16 • 560 Ω,Shell,12
+L194,Shell,26,RD,90,RD,,BLUE.L,LED17 A,RDR R upper • anode (+) / R17 • 560 Ω,Shell,12
+L195,Shell,26,RD,90,RD,,BLUE.L,LED18 A,RDR R lower • anode (+) / R18 • 560 Ω,Shell,12
+L196,Shell,26,RD,110,RD,,BLUE.L,LED19 A,HEAT R left • anode (+) / R19 • 560 Ω,Shell,12
+L197,Shell,26,RD,110,RD,,BLUE.L,LED20 A,HEAT R right • anode (+) / R20 • 560 Ω,Shell,12
+L198,Shell,26,RD,80,RD,,BLUE.L,LED21 A,CL TK both lines • anode (+) / R21 • 560 Ω,Shell,12

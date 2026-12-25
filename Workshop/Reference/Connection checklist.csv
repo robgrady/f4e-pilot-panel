@@ -1,0 +1,199 @@
+﻿Tested,ID,Area,Wire,Colour,AWG,From,Through,To,Purpose
+,L001,Bay,RD,Red,22,C +,F1 • 500 mA,E.L,Center positive lamp input. Fuse the positive lead beside C.
+,L002,Bay,BK,Black,22,C −,,E.G,Lamp supply negative
+,L003,Bay,OG,Orange,26,Mega 5V,,B.V,POWER.5. USB logic rail to driver card.
+,L004,Bay,BK,Black,26,Mega GND,,E.G,POWER.6. Single reference to the lamp supply return.
+,L005,Bay,BK,Black,22,E.G,,B.G,Direct driver return. Keep lamp current off the Mega lead.
+,L006,Bay,BK,Black,22,E.G,,GS,Switch and pot return splice. Insulate it by the Mega.
+,L007,Bay,RD,Red,22,E.L,,F V+,Optional Adafruit 5648 supply
+,L008,Bay,BK,Black,22,E.G,,F GND,Optional 5648 return
+,L009,Bay,PK,Pink,26,Mega D13,,F In,Optional strip brightness. May pulse at reset.
+,L010,Bay,WH,White,26,Mega D21,,POWER.7 GND,Removable bench jumper only. Remove for DCS.
+,L011,Card,PK,Pink,26,Mega D2,,ES,Station enable
+,L012,Card,PK,Pink,26,Mega D3,,EB,Blue enable
+,L013,Card,TQ,Turquoise,26,Mega D4,,U1.03,Serial data
+,L014,Card,GY,Gray,26,Mega D5,,CLK,SRCK shift clock
+,L015,Card,BN,Brown,26,Mega D6,,LAT,RCK latch
+,L016,Card,OG,Orange,26,B.V,RE1 • 10 kΩ,ES,Hold enables high at startup
+,L017,Card,OG,Orange,26,B.V,RE2 • 10 kΩ,EB,Hold enables high at startup
+,L018,Card,OG,Orange,26,B.V,RP1 • 3.3 kΩ,K1,GUN input pull-up
+,L019,Card,WH,White,26,Mega D7,,K1,GUN input junction on B
+,L020,Card,OG,Orange,26,B.V,RP2 • 3.3 kΩ,K2,LO input pull-up
+,L021,Card,WH,White,26,Mega D8,,K2,LO input junction on B
+,L022,Card,OG,Orange,26,B.V,RP3 • 3.3 kΩ,K3,LI input pull-up
+,L023,Card,WH,White,26,Mega D9,,K3,LI input junction on B
+,L024,Card,OG,Orange,26,B.V,RP4 • 3.3 kΩ,K4,CTR input pull-up
+,L025,Card,WH,White,26,Mega D10,,K4,CTR input junction on B
+,L026,Card,OG,Orange,26,B.V,RP5 • 3.3 kΩ,K5,RI input pull-up
+,L027,Card,WH,White,26,Mega D11,,K5,RI input junction on B
+,L028,Card,OG,Orange,26,B.V,RP6 • 3.3 kΩ,K6,RO input pull-up
+,L029,Card,WH,White,26,Mega D12,,K6,RO input junction on B
+,L030,Card,OG,Orange,26,B.V,,U1.02,Logic VCC
+,L031,Card,OG,Orange,26,B.V,,U1.08,Hold /SRCLR high
+,L032,Card,BK,Black,26,B.G,,U1.10,Ground
+,L033,Card,BK,Black,26,B.G,,U1.11,Ground
+,L034,Card,BK,Black,26,B.G,,U1.19,Ground
+,L035,Card,PK,Pink,26,ES,,U1.09,Active-low /G
+,L036,Card,BN,Brown,26,LAT,,U1.12,Latch
+,L037,Card,GY,Gray,26,CLK,,U1.13,Shift
+,L038,Card,OG,Orange,26,U1.02,C1 • 100 nF,U1.19,"Ceramic across VCC and GND, close to socket"
+,L039,Card,TQ,Turquoise,26,U1.18,,U2.03,Serial link • cross to next input
+,L040,Card,OG,Orange,26,B.V,,U2.02,Logic VCC
+,L041,Card,OG,Orange,26,B.V,,U2.08,Hold /SRCLR high
+,L042,Card,BK,Black,26,B.G,,U2.10,Ground
+,L043,Card,BK,Black,26,B.G,,U2.11,Ground
+,L044,Card,BK,Black,26,B.G,,U2.19,Ground
+,L045,Card,PK,Pink,26,ES,,U2.09,Active-low /G
+,L046,Card,BN,Brown,26,LAT,,U2.12,Latch
+,L047,Card,GY,Gray,26,CLK,,U2.13,Shift
+,L048,Card,OG,Orange,26,U2.02,C2 • 100 nF,U2.19,"Ceramic across VCC and GND, close to socket"
+,L049,Card,TQ,Turquoise,26,U2.18,,U3.03,Serial link • cross to next input
+,L050,Card,OG,Orange,26,B.V,,U3.02,Logic VCC
+,L051,Card,OG,Orange,26,B.V,,U3.08,Hold /SRCLR high
+,L052,Card,BK,Black,26,B.G,,U3.10,Ground
+,L053,Card,BK,Black,26,B.G,,U3.11,Ground
+,L054,Card,BK,Black,26,B.G,,U3.19,Ground
+,L055,Card,PK,Pink,26,EB,,U3.09,Active-low /G
+,L056,Card,BN,Brown,26,LAT,,U3.12,Latch
+,L057,Card,GY,Gray,26,CLK,,U3.13,Shift
+,L058,Card,OG,Orange,26,U3.02,C3 • 100 nF,U3.19,"Ceramic across VCC and GND, close to socket"
+,L059,Card,TQ,Turquoise,26,U3.18,,U4.03,Serial link • cross to next input
+,L060,Card,OG,Orange,26,B.V,,U4.02,Logic VCC
+,L061,Card,OG,Orange,26,B.V,,U4.08,Hold /SRCLR high
+,L062,Card,BK,Black,26,B.G,,U4.10,Ground
+,L063,Card,BK,Black,26,B.G,,U4.11,Ground
+,L064,Card,BK,Black,26,B.G,,U4.19,Ground
+,L065,Card,PK,Pink,26,EB,,U4.09,Active-low /G
+,L066,Card,BN,Brown,26,LAT,,U4.12,Latch
+,L067,Card,GY,Gray,26,CLK,,U4.13,Shift
+,L068,Card,OG,Orange,26,U4.02,C4 • 100 nF,U4.19,"Ceramic across VCC and GND, close to socket"
+,J01.01,W1,VT,Violet,26,Mega D22,J01.01,ARM lug 1,NOSE
+,J01.02,W1,VT,Violet,26,Mega D23,J01.02,ARM lug 4,NOSE & TAIL
+,J01.03,W1,VT,Violet,26,Mega D24,J01.03,ARM lug 7,TAIL
+,J01.04,W1,VT,Violet,26,Mega D25,J01.04,ARM lug 10,SAFE
+,J01.05,W1,BK,Black,26,GS,J01.05,ARM A,ARM common • meter first
+,J02.01,W1,VT,Violet,26,Mega D26,J02.01,DELIVERY bit 1,NKK weight 1
+,J02.02,W1,VT,Violet,26,Mega D27,J02.02,DELIVERY bit 2,NKK weight 2
+,J02.03,W1,VT,Violet,26,Mega D28,J02.03,DELIVERY bit 4,NKK weight 4
+,J02.04,W1,VT,Violet,26,Mega D29,J02.04,DELIVERY bit 8,NKK weight 8
+,J02.05,W1,BK,Black,26,GS,J02.05,DELIVERY C,DELIVERY common • meter first
+,J03.01,W1,VT,Violet,26,Mega D39,J03.01,WPN SEL CW 1,RKTS & DISP
+,J03.02,W1,VT,Violet,26,Mega D40,J03.02,WPN SEL CW 2,ARM
+,J03.03,W1,VT,Violet,26,Mega D41,J03.03,WPN SEL CW 3,TV
+,J03.04,W1,VT,Violet,26,Mega D42,J03.04,WPN SEL CW 4,C
+,J03.05,W1,VT,Violet,26,Mega D43,J03.05,WPN SEL CW 5,B
+,J03.06,W1,VT,Violet,26,Mega D44,J03.06,WPN SEL CW 6,A
+,J03.07,W1,VT,Violet,26,Mega D45,J03.07,WPN SEL CW 7,AGM-12
+,J03.08,W1,VT,Violet,26,Mega D46,J03.08,WPN SEL CW 8,BOMBS
+,J03.09,W1,BK,Black,26,GS,J03.09,WPN SEL A,WPN SEL common • meter first
+,J04.01,W1,VT,Violet,26,Mega D47,J04.01,JETT CW 1,OFF
+,J04.02,W1,VT,Violet,26,Mega D48,J04.02,JETT CW 2,R FWD
+,J04.03,W1,VT,Violet,26,Mega D49,J04.03,JETT CW 3,R WING
+,J04.04,W1,VT,Violet,26,Mega D50,J04.04,JETT CW 4,R AFT
+,J04.05,W1,VT,Violet,26,Mega D51,J04.05,JETT CW 5,STORES
+,J04.06,W1,VT,Violet,26,Mega D52,J04.06,JETT CW 6,L AFT
+,J04.07,W1,VT,Violet,26,Mega D53,J04.07,JETT CW 7,L WING
+,J04.08,W1,VT,Violet,26,Mega A3,J04.08,JETT CW 8,L FWD
+,J04.09,W1,BK,Black,26,GS,J04.09,JETT A,JETT common • meter first
+,J07.01,W2,VT,Violet,26,Mega A4,J07.01,QTY lug 1,P
+,J07.02,W2,VT,Violet,26,Mega A5,J07.02,QTY lug 2,S
+,J07.03,W2,VT,Violet,26,Mega A6,J07.03,QTY lug 3,C
+,J07.04,W2,VT,Violet,26,Mega A7,J07.04,QTY lug 4,18
+,J07.05,W2,VT,Violet,26,Mega A8,J07.05,QTY lug 5,12
+,J07.06,W2,VT,Violet,26,Mega A9,J07.06,QTY lug 6,9
+,J07.07,W2,VT,Violet,26,Mega A10,J07.07,QTY lug 7,6
+,J07.08,W2,VT,Violet,26,Mega A11,J07.08,QTY lug 8,5
+,J07.09,W2,VT,Violet,26,Mega A12,J07.09,QTY lug 9,4
+,J07.10,W2,VT,Violet,26,Mega A13,J07.10,QTY lug 10,3
+,J07.11,W2,VT,Violet,26,Mega A14,J07.11,QTY lug 11,2
+,J07.12,W2,VT,Violet,26,Mega A15,J07.12,QTY lug 12,1
+,J07.13,W2,BK,Black,26,GS,J07.13,QTY A,QTY common • meter first
+,J05.01,W1,WH,White,26,Mega D14,J05.01,T3.1,Red push
+,J05.02,W1,WH,White,26,Mega D15,J05.02,T1.1,Black lamp test
+,J05.03,W1,WH,White,26,Mega D16,J05.03,MASTER ARM,ARM throw
+,J05.04,W1,WH,White,26,Mega D17,J05.04,INTLK IN,IN throw
+,J05.05,W1,WH,White,26,Mega D18,J05.05,MULT X10,X10 throw
+,J05.06,W1,WH,White,26,Mega D19,J05.06,RADAR OFF,OFF throw
+,J05.07,W1,WH,White,26,Mega D20,J05.07,RADAR CW ON,CW ON throw
+,J05.08,W1,BK,Black,26,GS,J05.08,SW.G,Ground fan-out for toggles and tacts
+,J06.01,W2,TQ,Turquoise,26,Mega A0,J06.01,FLT INST wiper,FLT INST • wiper 2
+,J06.02,W2,TQ,Turquoise,26,Mega A1,J06.02,DIM wiper,DIM • wiper 2
+,J06.03,W2,TQ,Turquoise,26,Mega A2,J06.03,INTERVAL wiper,INTERVAL • wiper 2
+,J06.04,W2,OG,Orange,26,B.V,J06.04,P.V,Split to all three CW ends
+,J06.05,W2,BK,Black,26,GS,J06.05,P.G,Split to all three CCW ends
+,J08.01,W3,WH,White,26,K1,J08.01,GUN T.1,D7 • press to ground
+,J08.02,W3,WH,White,26,K2,J08.02,LO T.1,D8 • press to ground
+,J08.03,W3,WH,White,26,K3,J08.03,LI T.1,D9 • press to ground
+,J08.04,W3,WH,White,26,K4,J08.04,CTR T.1,D10 • press to ground
+,J08.05,W3,WH,White,26,K5,J08.05,RI T.1,D11 • press to ground
+,J08.06,W3,WH,White,26,K6,J08.06,RO T.1,D12 • press to ground
+,J08.07,W3,BK,Black,26,GS,J08.07,KEY.G,Ground fan-out for all six keys
+,J09.01,W3,GN,Green,26,U1.04,J09.01,LED01 K,GUN upper
+,J09.02,W3,GN,Green,26,U1.05,J09.02,LED02 K,LO upper
+,J09.03,W3,GN,Green,26,U1.06,J09.03,LED03 K,LI upper
+,J09.04,W3,GN,Green,26,U1.07,J09.04,LED04 K,CTR upper
+,J09.05,W3,GN,Green,26,U1.14,J09.05,LED05 K,RI upper
+,J09.06,W3,GN,Green,26,U1.15,J09.06,LED06 K,RO upper
+,J10.01,W3,YE,Yellow,26,U2.04,J10.01,LED07 K,GUN lower
+,J10.02,W3,YE,Yellow,26,U2.05,J10.02,LED08 K,LO lower
+,J10.03,W3,YE,Yellow,26,U2.06,J10.03,LED09 K,LI lower
+,J10.04,W3,YE,Yellow,26,U2.07,J10.04,LED10 K,CTR lower
+,J10.05,W3,YE,Yellow,26,U2.14,J10.05,LED11 K,RI lower
+,J10.06,W3,YE,Yellow,26,U2.15,J10.06,LED12 K,RO lower
+,J11.01,W4,BU,Blue,26,U3.04,J11.01,LED13 K,HEAT L left
+,J11.02,W4,BU,Blue,26,U3.05,J11.02,LED14 K,HEAT L right
+,J11.03,W4,BU,Blue,26,U3.06,J11.03,LED15 K,RDR L upper
+,J11.04,W4,BU,Blue,26,U3.07,J11.04,LED16 K,RDR L lower
+,J11.05,W4,BU,Blue,26,U3.14,J11.05,LED17 K,RDR R upper
+,J11.06,W4,BU,Blue,26,U3.15,J11.06,LED18 K,RDR R lower
+,J11.07,W4,BU,Blue,26,U3.16,J11.07,LED19 K,HEAT R left
+,J11.08,W4,BU,Blue,26,U3.17,J11.08,LED20 K,HEAT R right
+,J11.09,W4,BU,Blue,26,U4.04,J11.09,LED21 K,CL TK both lines
+,J09.07,W3,RD,Red,22,E.L,J09.07,GREEN.L,Fused feed • Green
+,J10.07,W3,RD,Red,22,E.L,J10.07,YELLOW.L,Fused feed • Yellow
+,J11.10,W4,RD,Red,22,E.L,J11.10,BLUE.L,Fused feed • Blue
+,J12.01,W4,RD,Red,22,E.L,J12.01,Strip +,Optional • fused +5 V
+,J12.02,W4,PK,Pink,22,F Out,J12.02,Strip −,"Optional • switched negative, never direct GND"
+,L156,Shell,WH,White,26,T1.1,,T2.1,D15 • parallel signal
+,L157,Shell,BK,Black,26,SW.G,,T1.4,Parallel return
+,L158,Shell,BK,Black,26,SW.G,,T2.4,Parallel return
+,L159,Shell,WH,White,26,T3.1,,T4.1,D14 • parallel signal
+,L160,Shell,BK,Black,26,SW.G,,T3.4,Parallel return
+,L161,Shell,BK,Black,26,SW.G,,T4.4,Parallel return
+,L162,Shell,BK,Black,26,SW.G,,MASTER COM,Switch common
+,L163,Shell,BK,Black,26,SW.G,,INTLK COM,Switch common
+,L164,Shell,BK,Black,26,SW.G,,MULT COM,Switch common
+,L165,Shell,BK,Black,26,SW.G,,RADAR COM,Switch common
+,L166,Shell,OG,Orange,26,P.V,,FLT INST CW,High at pilot clockwise end
+,L167,Shell,BK,Black,26,P.G,,FLT INST CCW,Low at pilot counterclockwise end
+,L168,Shell,OG,Orange,26,P.V,,DIM CW,High at pilot clockwise end
+,L169,Shell,BK,Black,26,P.G,,DIM CCW,Low at pilot counterclockwise end
+,L170,Shell,OG,Orange,26,P.V,,INTERVAL CW,High at pilot clockwise end
+,L171,Shell,BK,Black,26,P.G,,INTERVAL CCW,Low at pilot counterclockwise end
+,L172,Shell,BK,Black,26,KEY.G,,GUN T.4,Switch return
+,L173,Shell,BK,Black,26,KEY.G,,LO T.4,Switch return
+,L174,Shell,BK,Black,26,KEY.G,,LI T.4,Switch return
+,L175,Shell,BK,Black,26,KEY.G,,CTR T.4,Switch return
+,L176,Shell,BK,Black,26,KEY.G,,RI T.4,Switch return
+,L177,Shell,BK,Black,26,KEY.G,,RO T.4,Switch return
+,L178,Shell,RD,Red,26,GREEN.L,R01 • 560 Ω,LED01 A,GUN upper • anode (+)
+,L179,Shell,RD,Red,26,GREEN.L,R02 • 560 Ω,LED02 A,LO upper • anode (+)
+,L180,Shell,RD,Red,26,GREEN.L,R03 • 560 Ω,LED03 A,LI upper • anode (+)
+,L181,Shell,RD,Red,26,GREEN.L,R04 • 560 Ω,LED04 A,CTR upper • anode (+)
+,L182,Shell,RD,Red,26,GREEN.L,R05 • 560 Ω,LED05 A,RI upper • anode (+)
+,L183,Shell,RD,Red,26,GREEN.L,R06 • 560 Ω,LED06 A,RO upper • anode (+)
+,L184,Shell,RD,Red,26,YELLOW.L,R07 • 560 Ω,LED07 A,GUN lower • anode (+)
+,L185,Shell,RD,Red,26,YELLOW.L,R08 • 560 Ω,LED08 A,LO lower • anode (+)
+,L186,Shell,RD,Red,26,YELLOW.L,R09 • 560 Ω,LED09 A,LI lower • anode (+)
+,L187,Shell,RD,Red,26,YELLOW.L,R10 • 560 Ω,LED10 A,CTR lower • anode (+)
+,L188,Shell,RD,Red,26,YELLOW.L,R11 • 560 Ω,LED11 A,RI lower • anode (+)
+,L189,Shell,RD,Red,26,YELLOW.L,R12 • 560 Ω,LED12 A,RO lower • anode (+)
+,L190,Shell,RD,Red,26,BLUE.L,R13 • 560 Ω,LED13 A,HEAT L left • anode (+)
+,L191,Shell,RD,Red,26,BLUE.L,R14 • 560 Ω,LED14 A,HEAT L right • anode (+)
+,L192,Shell,RD,Red,26,BLUE.L,R15 • 560 Ω,LED15 A,RDR L upper • anode (+)
+,L193,Shell,RD,Red,26,BLUE.L,R16 • 560 Ω,LED16 A,RDR L lower • anode (+)
+,L194,Shell,RD,Red,26,BLUE.L,R17 • 560 Ω,LED17 A,RDR R upper • anode (+)
+,L195,Shell,RD,Red,26,BLUE.L,R18 • 560 Ω,LED18 A,RDR R lower • anode (+)
+,L196,Shell,RD,Red,26,BLUE.L,R19 • 560 Ω,LED19 A,HEAT R left • anode (+)
+,L197,Shell,RD,Red,26,BLUE.L,R20 • 560 Ω,LED20 A,HEAT R right • anode (+)
+,L198,Shell,RD,Red,26,BLUE.L,R21 • 560 Ω,LED21 A,CL TK both lines • anode (+)

@@ -1,0 +1,30 @@
+Panel,CAD name within section,File stem
+U,Face,U - Flight instruments and arming
+S,Face,S - 50579 station group
+M,Face,"M - Selectors, radar and jettison"
+B,Face,B - Aircraft weapons release unit
+L,Face,L - Missile indicators
+U,Brightness,U - Brightness
+S,Dimmer,S - Dimmer
+U,Fuze,U - Fuze
+B,Interval_dial,B - Interval dial
+B,Quantity_dial,B - Quantity dial
+M,WPN SEL,M - WPN SEL
+M,Moving_pin,M - Moving pin
+M,Fixed_stop,M - Fixed stop
+M,Mode_grip,M - Mode grip
+M,Mode_ring,M - Thrust ring
+M,Mode_button,M - Mode button
+M,Jett_grip,M - Jett grip
+M,Jett_ring,M - Thrust ring
+M,Jett_button,M - Jett button
+L,HEAT_L_well,L - HEAT well
+L,HEAT_L_glass,L - Split diffuser
+L,RDR_L_well,L - RDR well
+L,RDR_L_glass,L - Split diffuser
+L,RDR_R_well,L - RDR well
+L,RDR_R_glass,L - Split diffuser
+L,HEAT_R_well,L - HEAT well
+L,HEAT_R_glass,L - Split diffuser
+M,CL_TK_well,M - CL TK well
+M,CL_TK_glass,M - CL TK diffuser

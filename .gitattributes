@@ -1,0 +1,11 @@
+* -text
+*.py text eol=lf
+*.md text eol=lf
+*.cjs text eol=lf
+*.yml text eol=lf
+*.inc text eol=lf
+*.step binary
+*.3mf binary
+*.stl binary
+*.gz binary
+*.xlsx binary

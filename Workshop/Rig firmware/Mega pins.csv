@@ -1,0 +1,71 @@
+pin,digital_number,type,control,destination,connection,bench_index,dcs_bios_id
+D0,0,reserved,USB serial,No external wiring,,,
+D1,1,reserved,USB serial,No external wiring,,,
+D2,2,output,Station enable PWM,U1.9 and U2.9,One 10k pull-up to LOGIC5,,
+D3,3,output,Blue enable PWM,U3.9 and U4.9,One 10k pull-up to LOGIC5,,
+D4,4,output,Serial data,U1.3,U1 is nearest to Mega,,
+D5,5,output,Shift clock,U1-U4 pin 13,SRCK,,
+D6,6,output,Register latch,U1-U4 pin 12,RCK,,
+D7,7,input,GUN,GUN tact NO,External 3.3k to LOGIC5. Other contact to GND.,1 pressed,PLT_WPN_GUN_ARM
+D8,8,input,LO,LO tact NO,External 3.3k to LOGIC5. Other contact to GND.,1 pressed,PLT_WPN_LO_ARM
+D9,9,input,LI,LI tact NO,External 3.3k to LOGIC5. Other contact to GND.,1 pressed,PLT_WPN_LI_ARM
+D10,10,input,CTR,CTR tact NO,External 3.3k to LOGIC5. Other contact to GND.,1 pressed,PLT_WPN_CENTER_ARM
+D11,11,input,RI,RI tact NO,External 3.3k to LOGIC5. Other contact to GND.,1 pressed,PLT_WPN_RI_ARM
+D12,12,input,RO,RO tact NO,External 3.3k to LOGIC5. Other contact to GND.,1 pressed,PLT_WPN_RO_ARM
+D13,13,output,Optional backlight PWM,Adafruit 5648 In,Active high. May blink during reset.,,PLT_INT_LIGHT_WEAPON_SELECTOR
+D14,14,input,JETT red press,T3.1 and T4.1,T3.4 and T4.4 to GND. Internal pull-up.,1 pressed,PLT_WPN_JETTISON_PUSH
+D15,15,input,Black press / lamp test,T1.1 and T2.1,T1.4 and T2.4 to GND. Internal pull-up.,1 pressed,LOCAL_LAMP_TEST
+D16,16,input,MASTER ARM,Throw closed at ARM,Common to GND. Internal pull-up. Open at SAFE.,1,PLT_WPN_MASTER_ARM
+D17,17,input,INTLK,Throw closed at IN,Common to GND. Internal pull-up. Open at OUT.,1,PLT_WPN_INTERLOCK
+D18,18,input,INTRVL,Throw closed at X10,Common to GND. Internal pull-up. Open at NORM.,1,PLT_WPN_BOMB_INTERVAL_MULTIPLIER
+D19,19,input,RDR MSL,Throw closed at OFF,Common to GND. Internal pull-up. Open at STBY.,0,PLT_WPN_RADAR_MISSILE_CW
+D20,20,input,RDR MSL,Throw closed at CW ON,Common to GND. Internal pull-up. Open at STBY.,2,PLT_WPN_RADAR_MISSILE_CW
+D21,21,boot strap,Bench only,Jumper to GND before reset,Open for DCS. Never enable Wire/I2C on this harness.,,
+D22,22,input,ARM,Throw at NOSE,0 deg shaft. Common to GND. Internal pull-up.,0,PLT_WPN_FUZE_ARM
+D23,23,input,ARM,Throw at NOSE & TAIL,90 deg shaft. Common to GND. Internal pull-up.,1,PLT_WPN_FUZE_ARM
+D24,24,input,ARM,Throw at TAIL,180 deg shaft. Common to GND. Internal pull-up.,2,PLT_WPN_FUZE_ARM
+D25,25,input,ARM,Throw at SAFE,270 deg shaft. Common to GND. Internal pull-up.,3,PLT_WPN_FUZE_ARM
+D26,26,input,DELIVERY,NKK terminal 1,C to GND. Active low. Internal pull-up.,Bit weight 1,PLT_WPN_DELIVERY_MODE
+D27,27,input,DELIVERY,NKK terminal 2,C to GND. Active low. Internal pull-up.,Bit weight 2,PLT_WPN_DELIVERY_MODE
+D28,28,input,DELIVERY,NKK terminal 4,C to GND. Active low. Internal pull-up.,Bit weight 4,PLT_WPN_DELIVERY_MODE
+D29,29,input,DELIVERY,NKK terminal 8,C to GND. Active low. Internal pull-up.,Bit weight 8,PLT_WPN_DELIVERY_MODE
+D30,30,spare,Unused,No connection,Internal pull-up.,,
+D31,31,spare,Unused,No connection,Internal pull-up.,,
+D32,32,spare,Unused,No connection,Internal pull-up.,,
+D33,33,spare,Unused,No connection,Internal pull-up.,,
+D34,34,spare,Unused,No connection,Internal pull-up.,,
+D35,35,spare,Unused,No connection,Internal pull-up.,,
+D36,36,spare,Unused,No connection,Internal pull-up.,,
+D37,37,spare,Unused,No connection,Internal pull-up.,,
+D38,38,spare,Unused,No connection,Internal pull-up.,,
+D39,39,input,SELECTOR,Throw at RKTS & DISP,0 deg shaft. Common to GND. Internal pull-up.,0,PLT_WPN_WEAPON_SELECT
+D40,40,input,SELECTOR,Throw at ARM,45 deg shaft. Common to GND. Internal pull-up.,1,PLT_WPN_WEAPON_SELECT
+D41,41,input,SELECTOR,Throw at TV,90 deg shaft. Common to GND. Internal pull-up.,2,PLT_WPN_WEAPON_SELECT
+D42,42,input,SELECTOR,Throw at C,135 deg shaft. Common to GND. Internal pull-up.,3,PLT_WPN_WEAPON_SELECT
+D43,43,input,SELECTOR,Throw at B,180 deg shaft. Common to GND. Internal pull-up.,4,PLT_WPN_WEAPON_SELECT
+D44,44,input,SELECTOR,Throw at A,225 deg shaft. Common to GND. Internal pull-up.,5,PLT_WPN_WEAPON_SELECT
+D45,45,input,SELECTOR,Throw at AGM-12,270 deg shaft. Common to GND. Internal pull-up.,6,PLT_WPN_WEAPON_SELECT
+D46,46,input,SELECTOR,Throw at BOMBS,315 deg shaft. Common to GND. Internal pull-up.,7,PLT_WPN_WEAPON_SELECT
+D47,47,input,JETT,Throw at OFF,0 deg shaft. Common to GND. Internal pull-up.,0,PLT_WEAPON_JETTISON_SELECT
+D48,48,input,JETT,Throw at R FWD,45 deg shaft. Common to GND. Internal pull-up.,1,PLT_WEAPON_JETTISON_SELECT
+D49,49,input,JETT,Throw at R WING,90 deg shaft. Common to GND. Internal pull-up.,2,PLT_WEAPON_JETTISON_SELECT
+D50,50,input,JETT,Throw at R AFT,135 deg shaft. Common to GND. Internal pull-up.,3,PLT_WEAPON_JETTISON_SELECT
+D51,51,input,JETT,Throw at STORES,180 deg shaft. Common to GND. Internal pull-up.,4,PLT_WEAPON_JETTISON_SELECT
+D52,52,input,JETT,Throw at L AFT,225 deg shaft. Common to GND. Internal pull-up.,5,PLT_WEAPON_JETTISON_SELECT
+D53,53,input,JETT,Throw at L WING,270 deg shaft. Common to GND. Internal pull-up.,6,PLT_WEAPON_JETTISON_SELECT
+A0,54,analog,FLT INST,Wiper,Pot outer lugs to LOGIC5 and GND. Clockwise increases ADC.,0-1023,PLT_INT_LIGHT_INSTRUMENT_BRIGHTNESS
+A1,55,analog,DIM,Wiper,Pot outer lugs to LOGIC5 and GND. Clockwise increases ADC.,0-1023,PLT_WPN_PANEL_DIM
+A2,56,analog,INTERVAL,Wiper,Pot outer lugs to LOGIC5 and GND. Clockwise increases ADC.,0-1023,PLT_WPN_BOMB_INTERVAL
+A3,57,input,JETT,Throw at L FWD,315 deg shaft. Common to GND. Internal pull-up.,7,PLT_WEAPON_JETTISON_SELECT
+A4,58,input,QTY,Throw at P,0 deg shaft. Common to GND. Internal pull-up.,0,PLT_WPN_BOMB_QUANTITY
+A5,59,input,QTY,Throw at S,30 deg shaft. Common to GND. Internal pull-up.,1,PLT_WPN_BOMB_QUANTITY
+A6,60,input,QTY,Throw at C,60 deg shaft. Common to GND. Internal pull-up.,2,PLT_WPN_BOMB_QUANTITY
+A7,61,input,QTY,Throw at 18,90 deg shaft. Common to GND. Internal pull-up.,3,PLT_WPN_BOMB_QUANTITY
+A8,62,input,QTY,Throw at 12,120 deg shaft. Common to GND. Internal pull-up.,4,PLT_WPN_BOMB_QUANTITY
+A9,63,input,QTY,Throw at 9,150 deg shaft. Common to GND. Internal pull-up.,5,PLT_WPN_BOMB_QUANTITY
+A10,64,input,QTY,Throw at 6,180 deg shaft. Common to GND. Internal pull-up.,6,PLT_WPN_BOMB_QUANTITY
+A11,65,input,QTY,Throw at 5,210 deg shaft. Common to GND. Internal pull-up.,7,PLT_WPN_BOMB_QUANTITY
+A12,66,input,QTY,Throw at 4,240 deg shaft. Common to GND. Internal pull-up.,8,PLT_WPN_BOMB_QUANTITY
+A13,67,input,QTY,Throw at 3,270 deg shaft. Common to GND. Internal pull-up.,9,PLT_WPN_BOMB_QUANTITY
+A14,68,input,QTY,Throw at 2,300 deg shaft. Common to GND. Internal pull-up.,10,PLT_WPN_BOMB_QUANTITY
+A15,69,input,QTY,Throw at 1,330 deg shaft. Common to GND. Internal pull-up.,11,PLT_WPN_BOMB_QUANTITY

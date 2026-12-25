@@ -1,0 +1,107 @@
+﻿Tested,Net or ID,Colour,Pad,Next pad or lead,Fit,Use
+,B.V,OG,B06,F13,Insulated jumper,"U3   /   VCC, clear, C3"
+,B.V,OG,F13,F07,Insulated jumper,"U3   /   VCC, clear, C3"
+,B.V,OG,F07,F04,Insulated jumper,"U3   /   VCC, clear, C3"
+,B.V,OG,B06,P13,Insulated jumper,"U4   /   VCC, clear, C4"
+,B.V,OG,P13,P07,Insulated jumper,"U4   /   VCC, clear, C4"
+,B.V,OG,P07,P04,Insulated jumper,"U4   /   VCC, clear, C4"
+,B.V,OG,B06,F28,Insulated jumper,"U1   /   VCC, clear, C1"
+,B.V,OG,F28,F22,Insulated jumper,"U1   /   VCC, clear, C1"
+,B.V,OG,F22,F19,Insulated jumper,"U1   /   VCC, clear, C1"
+,B.V,OG,B06,P28,Insulated jumper,"U2   /   VCC, clear, C2"
+,B.V,OG,P28,P22,Insulated jumper,"U2   /   VCC, clear, C2"
+,B.V,OG,P22,P19,Insulated jumper,"U2   /   VCC, clear, C2"
+,B.V,OG,B06,K06,Insulated jumper,RP1–3
+,B.V,OG,K06,L06,Insulated jumper,RP1–3
+,B.V,OG,L06,M06,Insulated jumper,RP1–3
+,B.V,OG,B06,K12,Insulated jumper,RP4–6
+,B.V,OG,K12,L12,Insulated jumper,RP4–6
+,B.V,OG,L12,M12,Insulated jumper,RP4–6
+,B.V,OG,B06,L24,Insulated jumper,RE1 and RE2
+,B.V,OG,L24,N24,Insulated jumper,RE1 and RE2
+,B.G,BK,B10,F15,Insulated jumper,"U3   /   three GND, C3"
+,B.G,BK,F15,I15,Insulated jumper,"U3   /   three GND, C3"
+,B.G,BK,I15,I07,Insulated jumper,"U3   /   three GND, C3"
+,B.G,BK,I07,H04,Insulated jumper,"U3   /   three GND, C3"
+,B.G,BK,B10,P15,Insulated jumper,"U4   /   three GND, C4"
+,B.G,BK,P15,S15,Insulated jumper,"U4   /   three GND, C4"
+,B.G,BK,S15,S07,Insulated jumper,"U4   /   three GND, C4"
+,B.G,BK,S07,R04,Insulated jumper,"U4   /   three GND, C4"
+,B.G,BK,B10,F30,Insulated jumper,"U1   /   three GND, C1"
+,B.G,BK,F30,I30,Insulated jumper,"U1   /   three GND, C1"
+,B.G,BK,I30,I22,Insulated jumper,"U1   /   three GND, C1"
+,B.G,BK,I22,H19,Insulated jumper,"U1   /   three GND, C1"
+,B.G,BK,B10,P30,Insulated jumper,"U2   /   three GND, C2"
+,B.G,BK,P30,S30,Insulated jumper,"U2   /   three GND, C2"
+,B.G,BK,S30,S22,Insulated jumper,"U2   /   three GND, C2"
+,B.G,BK,S22,R19,Insulated jumper,"U2   /   three GND, C2"
+,CLK,GY,B14,I13,Insulated jumper,D5   /   shift
+,CLK,GY,I13,S13,Insulated jumper,D5   /   shift
+,CLK,GY,S13,S28,Insulated jumper,D5   /   shift
+,CLK,GY,S28,I28,Insulated jumper,D5   /   shift
+,LAT,BN,B18,I14,Insulated jumper,D6   /   latch
+,LAT,BN,I14,S14,Insulated jumper,D6   /   latch
+,LAT,BN,S14,S29,Insulated jumper,D6   /   latch
+,LAT,BN,S29,I29,Insulated jumper,D6   /   latch
+,ES,PK,B22,L28,Insulated jumper,D2   /   stations
+,ES,PK,L28,F29,Insulated jumper,D2   /   stations
+,ES,PK,F29,P29,Insulated jumper,D2   /   stations
+,EB,PK,B26,N28,Insulated jumper,D3   /   indicators
+,EB,PK,N28,F14,Insulated jumper,D3   /   indicators
+,EB,PK,F14,P14,Insulated jumper,D3   /   indicators
+,S1,TQ,I23,P23,Insulated jumper,U1.18 to U2.03
+,S2,TQ,S23,F08,Insulated jumper,U2.18 to U3.03
+,S3,TQ,I08,P08,Insulated jumper,U3.18 to U4.03
+,C1,,F19,H19,100 nF ceramic,Across U1 supply
+,C2,,P19,R19,100 nF ceramic,Across U2 supply
+,C3,,F04,H04,100 nF ceramic,Across U3 supply
+,C4,,P04,R04,100 nF ceramic,Across U4 supply
+,RP1,,K06,K10,3.3 kΩ,Input pull-up
+,RP2,,L06,L10,3.3 kΩ,Input pull-up
+,RP3,,M06,M10,3.3 kΩ,Input pull-up
+,RP4,,K12,K16,3.3 kΩ,Input pull-up
+,RP5,,L12,L16,3.3 kΩ,Input pull-up
+,RP6,,M12,M16,3.3 kΩ,Input pull-up
+,RE1,,L24,L28,10 kΩ,Enable pull-up
+,RE2,,N24,N28,10 kΩ,Enable pull-up
+,L003,OG,B06,Mega 5V,Off-card lead,POWER.5. USB logic rail to driver card.
+,L005,BK,B10,E.G,Off-card lead,Direct driver return. Keep lamp current off the Mega lead.
+,L011,PK,B22,Mega D2,Off-card lead,Station enable
+,L012,PK,B26,Mega D3,Off-card lead,Blue enable
+,L013,TQ,F23,Mega D4,Off-card lead,Serial data
+,L014,GY,B14,Mega D5,Off-card lead,SRCK shift clock
+,L015,BN,B18,Mega D6,Off-card lead,RCK latch
+,L019,WH,K10,Mega D7,Off-card lead,GUN input junction on B
+,L021,WH,L10,Mega D8,Off-card lead,LO input junction on B
+,L023,WH,M10,Mega D9,Off-card lead,LI input junction on B
+,L025,WH,K16,Mega D10,Off-card lead,CTR input junction on B
+,L027,WH,L16,Mega D11,Off-card lead,RI input junction on B
+,L029,WH,M16,Mega D12,Off-card lead,RO input junction on B
+,J06.04,OG,B06,J06.04,Off-card lead,Split to all three CW ends
+,J08.01,WH,K10,J08.01,Off-card lead,D7 • press to ground
+,J08.02,WH,L10,J08.02,Off-card lead,D8 • press to ground
+,J08.03,WH,M10,J08.03,Off-card lead,D9 • press to ground
+,J08.04,WH,K16,J08.04,Off-card lead,D10 • press to ground
+,J08.05,WH,L16,J08.05,Off-card lead,D11 • press to ground
+,J08.06,WH,M16,J08.06,Off-card lead,D12 • press to ground
+,J09.01,GN,F24,J09.01,Off-card lead,GUN upper
+,J09.02,GN,F25,J09.02,Off-card lead,LO upper
+,J09.03,GN,F26,J09.03,Off-card lead,LI upper
+,J09.04,GN,F27,J09.04,Off-card lead,CTR upper
+,J09.05,GN,I27,J09.05,Off-card lead,RI upper
+,J09.06,GN,I26,J09.06,Off-card lead,RO upper
+,J10.01,YE,P24,J10.01,Off-card lead,GUN lower
+,J10.02,YE,P25,J10.02,Off-card lead,LO lower
+,J10.03,YE,P26,J10.03,Off-card lead,LI lower
+,J10.04,YE,P27,J10.04,Off-card lead,CTR lower
+,J10.05,YE,S27,J10.05,Off-card lead,RI lower
+,J10.06,YE,S26,J10.06,Off-card lead,RO lower
+,J11.01,BU,F09,J11.01,Off-card lead,HEAT L left
+,J11.02,BU,F10,J11.02,Off-card lead,HEAT L right
+,J11.03,BU,F11,J11.03,Off-card lead,RDR L upper
+,J11.04,BU,F12,J11.04,Off-card lead,RDR L lower
+,J11.05,BU,I12,J11.05,Off-card lead,RDR R upper
+,J11.06,BU,I11,J11.06,Off-card lead,RDR R lower
+,J11.07,BU,I10,J11.07,Off-card lead,HEAT R left
+,J11.08,BU,I09,J11.08,Off-card lead,HEAT R right
+,J11.09,BU,P09,J11.09,Off-card lead,CL TK both lines

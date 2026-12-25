@@ -1,0 +1,24 @@
+P04    /    09 Value 2925    /    Complete harness
+
+Use Start here.pdf, page 6. The shop completes the assembly and unpowered tests. Follow the software steps below for the wired rig. The included sketch retains its F4E_P03_Detent folder name and P03 boot banner. Its Settings.h already has selectorBench = false. Skip any earlier instruction to change that setting. The full-panel profile needs A0, A1, A2 and the six station pull-ups installed. For the independent breadboard exercise use only Bench / DriverCheck.
+
+1   Disconnect lamp power and USB. Leave the serial bridge closed. Check the shop report for the unpowered socket, return and fuse tests before proceeding. Keep the USB LOGIC5 and fused LAMP5 positive rails separate. Never put lamp current through a Mega output. Wire only the low-voltage side of the external regulated supply.
+
+2   With power off ground D21 to POWER.7. Connect USB alone. Open F4E_P03_Detent/F4E_P03_Detent.ino with Settings.h and Stream.h in place. Select Arduino Mega 2560, ATmega2560 and the board port. Upload using Arduino AVR Boards. Open Serial Monitor at 115200 baud. Expect P03 BENCH Detent. D21 is sampled at reset.
+
+3   Send ? and turn each switch slowly in both directions. Record the readings, all push and release events and three pairs of trim endpoints. A stable 255 means no unique valid contact pattern. Fix wiring before changing a mapping. See Wiring.md for DELIVERY direction, QTY scale direction and trim calibration.
+
+4   Confirm the installed 500 mA fuse and separate regulated 5 V lamp supply with the shop. Start USB first, then lamp power. Send w to walk the 21 outputs at 600 ms each. Use x to stop, b for the independent backlight and x again to finish. Repeat the walk as needed and mark Acceptance log.csv. Test the black center locally. Measure current under load. Stop at heating, resets, an unexpected reading or an open fuse. Remove lamp power first and USB second before any changes.
+
+5   Keep the bridge closed. With the correct DCS-BIOS release installed per Wiring.md, use a parked, unpaused F-4E pilot mission. On the Windows DCS PC run py -3 read_panel.py from this Bench folder. Use the mouse to identify virtual control values in both directions. Record them on Position check.csv. The supplied indices are provisional. Confirm each one before using it. Use 255 for any unresolved entry as described in Wiring.md.
+
+6   The supplied enableInputs is true. For the first display-only check set enableInputs = false, rebuild and upload with the lamp supply off. Close Serial Monitor. With both supplies off, remove the D21 jumper. Boot on USB then turn on lamp power. Run connect-serial-port.cmd from the extracted DCS-BIOS v0.11.9 Arduino_Tools folder. Select the Mega port, 250000 baud, 8N1. Only the bridge should own that port. Check the displays with the mouse.
+
+7   Close the bridge and remove lamp power. After verification, save the calibrated settings, restore enableInputs = true and upload. Restart with D21 open. Match physical controls to the cockpit before moving them. Reconnect the bridge and test one input at a time in a parked pilot session. Verify released buttons, reconnect behavior and lamp states. Keep a copy of the working Settings.h. Power down lamps before USB.
+
+References
+https://docs.arduino.cc/hardware/mega-2560
+https://www.ti.com/lit/ds/symlink/tpic6b595.pdf#page=3
+https://learn.adafruit.com/adafruit-mosfet-driver/pinouts
+https://www.adafruit.com/product/5851
+https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/v0.11.9

@@ -1,0 +1,46 @@
+﻿Folder,File,Exit,Layers,SHA256
+00 Fit checks,00a - Push test.3mf,0,15,14d0040ae5dbbae7b29bf489b167be0bbdeb41e0bb36d5feb5b0b0dfd311561d
+00 Fit checks,00b - Fit coupon.3mf,0,15,9c974b08a2e4677343d1f45fd73fd4085ee76246b1b4eecad6df67cbec0f89f3
+00 Fit checks,00c - Slot gauge.stl,0,40,32e106aabc202eae25eeff46bdef1ac717990b67ed122baa28dec634432a6869
+00 Fit checks,08 Bore gauge.stl,0,20,f3eeb4d0b55e16d653089e928fc521801ed7a360f6e07dc99d3261b1a65271e3
+00 Fit checks,E0 - Bay fit test.stl,0,51,1383f44a3d6855e343cafe09a105dd6627ac2a4a7ce4a16d17c319504e346df1
+01 Faces,B - Aircraft weapons release unit.3mf,0,15,0c9233d8a761b1a6ebba53897329d80a4816ae83233ea0ab37fd25003cff98ea
+01 Faces,L - Missile indicators.3mf,0,15,86d54647bf1000d2095669109d61a812858f628a47e052ffaf8e965f466ee12c
+01 Faces,M1 - Left.3mf,0,15,b3ea9a63732f201e9935d8e271b9298b323630db036061f594b6df55a7f1203a
+01 Faces,M2 - Right.3mf,0,15,c4ca938290bb1230820921fd699cd891086c8163cf94701d619dbc39d6617624
+01 Faces,S - 50579 station group.3mf,0,15,29d117e7fa2ae1d15f5957f1f457e1ce56da823c15944e130deefad6c77d5176
+01 Faces,U - Flight instruments and arming.3mf,0,15,fee3535f23588f4a60e9debb0d8cc4251eaa437e848f43a39ffa46dc023c6014
+02 Controls,B - Interval dial.3mf,0,93,684994159b3f6bc9e9996b4ba1098f69c93e4f109175fa76d7d716521909f4b0
+02 Controls,B - Quantity dial.3mf,0,90,2a82da735875eacc97b1fc7410d4f0f16e21de3670fac48e2db948c041d1bd61
+02 Controls,L - HEAT well.3mf,0,74,cf4f7a28b066412bc426661b038908dab6a3de470fb99e82041ae7036bbde06b
+02 Controls,L - RDR well.3mf,0,74,baae139134f0b305d3669ff931b8307f281c7126b11209d4330f9b958d3b6399
+02 Controls,L - Split diffuser.3mf,0,5,5cf58a0f634fcb716f7969d0eb773331545c7a68b34a721fd1cd86a8ef6e35da
+02 Controls,M - CL TK diffuser.3mf,0,5,91db091a38ce79d806fe49e6ca8f27e5e45503a2f3389bbf4ef1be6df4b66081
+02 Controls,M - CL TK well.3mf,0,74,a0712d2e603c78577f86bdc043a51d761d76315fde291d365c1c2cc9eabf650b
+02 Controls,M - Fixed stop.3mf,0,42,810866ffeb34db1c959dd35ce506dfb70b23c833b72d99321a4e3a6e35f509ea
+02 Controls,M - Jett button.3mf,0,20,b13ea80cdf80d5ee40173ca9340bb893609d847655562983000d08d2a8a444f7
+02 Controls,M - Jett grip.3mf,0,64,8ca6dad8d2d6b8ee8fac441463373d1ce8f6e97d1b1aea59b765b0f60ad98507
+02 Controls,M - Mode button.3mf,0,20,020bc3f18a5d925d3afea74fec772febf83a1fef35caabf94752c7ae5d8112d7
+02 Controls,M - Mode grip.3mf,0,64,b433db891ea3bbbfe90e8e65a2b4acf23b6d5370ebe53369669eab2d52e07239
+02 Controls,M - Moving pin.3mf,0,40,93aab3a59c47c800521532a460f0fcacf2faaeeae5dbe317f5fc4355a66e8ed5
+02 Controls,M - Thrust ring.3mf,0,12,ac43fe141a49b323b487e6742ee14c192d81e4423c76f5b25f87fb326ef734f2
+02 Controls,M - WPN SEL.3mf,0,91,85086bd106005e1cd544bb5d57270f2d97a9534a029926e4646c31ca8246983f
+02 Controls,S - Dimmer.3mf,0,81,d8bf1955c51e0e1c8c26d5de913620efe704a7357344a5b31bf3ecc36be8166f
+02 Controls,U - Brightness.3mf,0,81,c36ed9a5d9db2987c7c36fb47550b0900ebe94ca13bdb313a9856628ee4541eb
+02 Controls,U - Fuze.3mf,0,74,a6acc447ec634ae3b1773603e75307162fa07259ed70ae2e93a780ee7fa1b0ff
+03 Keys,K1 - Bezel.stl,0,36,39cee8a4bfd1ee455bbc14a558e639f29483c14f55dff45b38aa938aa22ae559
+03 Keys,K2 - Shuttle.stl,0,24,bbb7384d805799eb26b92a6a2a1854a0cea3581c39f2a319ed57547aa46668bd
+03 Keys,K3 - Socket.stl,0,17,570b3bc236f32ee1ec4947cb257053e2e20c1e1142b0b0e86c1a20b42f7bb153
+03 Keys,K4 - Lens.stl,0,5,8187968fa5f533545bec6b54c975fe6429288e4da2085677c38c8d035695d8fd
+03 Keys,K5 - LED seat.stl,0,12,6ed880b962dd161b0af1818e14e1068edb3b3b0ad31671e00d2ea22c6e786624
+04 Carrier and rail,C1 - Upper left.stl,0,25,cb1c626f2ab8b43892fb0de24f1c7e8ef966900e3daec34f8a78e32f3b42f9c6
+04 Carrier and rail,C2 - Lower left.stl,0,25,1cb45161eed4424464701c5cbb50a6cb30d2f64d87736e3f4b2783054283b6b6
+04 Carrier and rail,C3 - Right.stl,0,25,cee531666627b627b6938eccb9e6cd5e5ced9516f857dc3d9820642e073ad7a6
+04 Carrier and rail,J - Splice.stl,0,20,b548341633dd45243fcb3cd84b8fdf02dc70b3214a72e85a00d00e7343514a98
+04 Carrier and rail,R - Adjustable plate.stl,0,40,7a1359ade12da8ae73d51646c7641a73d4f6ce92035ccddfbd0f576316ef490f
+05 Shell,D1 - 70 mm Top left.stl,0,385,0437f4a8e089e15820dbc474b54449d65b9cbe4a6af0fb2bf53f6f72e857047f
+05 Shell,D2 - 70 mm Lower left.stl,0,385,bee67673af04f107eb0e2c8f82a3b730bfdc9119a8bc44776e53fe3ffcf8d81a
+05 Shell,D3 - 70 mm Top right.stl,0,385,6cb43344d53069d90bce1da4dbf8701b573e7515037e8442d266ad3cb983a815
+05 Shell,D4 - 70 mm Lower right.stl,0,385,fc488fdbdba94351fbff8117d292800c29573d2a03c94f70fd2204b2e9c57586
+06 Bay,E1 - Electronics tray.stl,0,250,9ee0be960e2eef23d0601c9c9ef389e5e43411de70640c214b61c77779e92582
+06 Bay,E2 - Insulating cover.stl,0,12,fe440fd0f32d79ab827c420d74211327728386699648d17c8f3e5e9888872e4d

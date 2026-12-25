@@ -1,0 +1,15 @@
+P04   /   09 Value 2925   /   No soldering or crimping at home
+
+Extract the whole archive. Start here.pdf is the 10-page guide. Open Driver viewer.html in a modern browser for the interactive 3D parts, maps and plug IDs. The map controls work without WebGL. Select a component and use Find pads. Use Show group to return. The illustrations and paths show the design. Check each printed part, joint and connection on the physical prototype.
+
+For a finished rig, follow pages 1–6. Use the separate Quote request.txt and the attached reference files to request assembly. No vendor has been contacted. Confirm the shop can fit hardware through your actual printed pieces, wire the tray and supply both halves ready to connect. Ask for a revised quote if any mating or packaging constraint fails. All bare electrical work is done at the shop.
+
+Print   /   Existing split 70 mm rig files. The current model takes the shop-built 70 × 90 card. No special PCB print or new mounting adapter is required by this plan. Check the fit coupons first. Do not buy or fit electrical parts twice.
+Plug-in budget.xlsx   /   Use the Owner tab for your list. Shop is reference material for the quote. The earlier DIY tools are excluded. No shop labor or assembly price has been assumed.
+Reference   /   Mechanical extracts and supplier wiring documents. Original page numbers are retained for cross-reference. Earlier hands-on electrical steps belong to the assembly shop. Use Pad maps and Shop card build for the physical driver wiring.
+Rig firmware   /   Complete panel sketch, test records and DCS instructions.
+Bench   /   Optional independent breadboard only. Use pages 7–9 with Pad maps pages 1–11. Omit this kit if buying the finished rig only. Never attach external lamp power to this test circuit.
+
+The USB test and the installed rig use different sketches, leads and coordinates. Keep the folders separate. On any unverified electrical assembly, stop before power and obtain the supplier test record.
+
+Open Panel viewer.html for the complete installation. Downloads.html is a file index. The original Panel workshop.pdf, component workshops and Reference/Panel atlas.pdf describe the earlier DIY implementation. The shop handles permanent wiring in this edition. Start here.pdf, Pad maps.pdf, Plug-in budget.xlsx and Schedules/Shop card build.csv take priority over those earlier documents. Use the 70 mm enclosure and the Value 2925 configuration together.
