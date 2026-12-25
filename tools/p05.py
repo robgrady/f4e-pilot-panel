@@ -127,12 +127,16 @@ def publish(out):
     scene = json.loads((SOURCE / 'scene.json').read_text())
     assert all(row[0] + '.stl' in {p[1] for p in parts} for row in scene)
     data = dict(rows=check_order(), wires=wires, led=lamps, parts=parts, plates=plates,
-                inlays=inlays, scene=scene)
+                inlays=inlays, scene=scene, trial=[r[0] for r in trial],
+                trialPlates=[k for k in files if k.startswith('First build/') and k.endswith('.3mf')])
     payload = archive(files | ink)
     asset = 'p05-' + hashlib.sha256(payload).hexdigest()[:14] + '.zip'
     (out / asset).write_bytes(payload)
     code = subprocess.check_output(['node', 'build.cjs'], cwd=SOURCE, text=True)
-    template = (SOURCE / 'ui.html').read_text()
+    template = (SOURCE / 'ui.html').read_text().replace('WORKSHOP_CSS', (SOURCE / 'workshop.css').read_text())
+    for name in ('front', 'exploded'):
+        image = base64.b64encode((SOURCE / (name + '.webp')).read_bytes()).decode()
+        template = template.replace(name.upper() + '_PREVIEW', image)
     notice = '\n'.join(files['Licenses/' + f].decode() for f in ['Three.txt', 'fflate.txt'])
     template = template.replace('</head>', '<!-- ' + notice + ' --></head>')
     template = template.replace('>DATA</script>', '>' + json.dumps(data).replace('<', r'\u003c') + '</script>')
