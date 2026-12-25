@@ -1,16 +1,18 @@
 P05   /   ONE KEY AND DELIVERY   /   0.20 mm PETG
-These smaller sets are an alternative to selecting the individual models on page 2 of Build guide.pdf. All fit either printer. Use a 0.4 mm nozzle. Keep the original orientation. The guide and Electrical folder are in the main kit.
+1. Gather only the quantities in First build / Trial parts.csv. The workbook and P05 BOM.csv cover the whole panel. Keep any usable hardware for the final build. You will cut spring steel, strip wire, tap a grip and bond small parts. No soldering or crimping is required.
+2. Unzip the kit. Open Build guide.pdf and follow pages 2–6 and 8. Print just these four 3MF files in the order below on either printer. Allow about 45 g of PETG plus waste. The first file is in Plates / Trial. The other three are in First build.
+3. In Bambu Studio or Snapmaker Orca, import geometry in millimeters at 100% in its original orientation. Select your printer, PETG and a 0.4 mm nozzle. Set first and normal layer heights to 0.20 mm and line width to 0.42 mm. Keep supports out of sockets and moving parts.
 
 01    From Plates / Trial. Print in black with 4 walls, 6 top and bottom layers, solid infill. Test a spring pair with two wire ends in the middle well. Use the face sample to check shaft, key and toggle mounting.
 01B   Black PETG, 4 walls, 5 top and bottom layers, solid infill. Fit each lead type into the matching socket. Test the toggle blade only in S. Do not force the blade into the round-pin gauge.
+01D   Natural PETG, 4 walls, 5 top and bottom layers, solid infill. Fit both lenses in the key shuttle. Build the GUN key before moving to the selector.
 01C   Black PETG, 5 walls, 5 top and bottom layers, 40% gyroid. Test DELIVERY with the 01B rotor, spring, thrust ring and cap. Align the three holes before fitting the 18 mm pins. Check all 13 clicks and free button return at each click.
-01D   Natural PETG, 4 walls, 5 top and bottom layers, solid infill. Fit both lenses in the key shuttle.
 
-A passing set replaces the corresponding copies on 04, 05, 06, 07 and 16. Omit those copies in the full run or save them for spares. Use the P05 workbook for the full build.
+Only reuse parts you can remove intact. Keep fresh copies of any springs and sockets bonded to the trial face. A passing set replaces only those removable copies on 04, 05, 06, 07 and 16. Omit those copies in the full run or save them for spares. Use the P05 workbook for the full build.
 
 For the trial gather one Mega with USB cable, the 830 point board, two 2.2 kΩ resistors, one green and one yellow LED, three B3F switches, a Bourns pot, one ON-ON toggle, one M3 × 4 set screw, three 3 × 18 mm pins, spring strip, 22 AWG solid wire, insulation and tools. Test for opens and shorts with USB disconnected. Verify each terminal stays seated. Keep fingers clear when using spring steel cutters and wear eye protection.
 
-Use the P05 guide pages 3–6 and 8. The trial wire list preserves the main wire IDs. Leave other sockets and the toggle disconnected from the controller. Connect both power leads last. Check GUN on D7 and the two lights on D22 and D28. For the DELIVERY test disconnect USB before adding W084–086 and W108–111. Reconnect in bench mode with W125 fitted. Check A4 at each resting detent. Press and release the black button at every setting. Confirm the two switches act as one local test. Ignore floating inputs on unconnected channels. Do not enable simulator input for this trial.
+Use the P05 guide pages 3–6 and 8. First build / Trial wires.csv uses the full wire IDs. Wire W003–029, W030–031, W042–043, W096–097 and the W125 bench jumper before W001 and W002. Leave other sockets and the toggle disconnected from the controller. Check for shorts, then connect W001 and W002. Use USB power only. Check GUN on D7 and the two lights on D22 and D28. For the DELIVERY test disconnect USB before adding W084–086 and W108–111. Reconnect in bench mode with W125 fitted. Check A4 at each resting detent. Press and release the black button at every setting. Confirm the two switches act as one local test. Ignore floating inputs on unconnected channels. Do not enable simulator input for this trial.
 
 Included subsets
 01B Solid 1.3mf • 1 × A4 DELIVERY - Rotor / 1 × M - Wide thrust ring / 1 × M - Mode button / 1 × A4 DELIVERY - Spring / 1 × K1 - Bezel / 1 × K3 - Spring seat / 1 × K2 - Shuttle / 1 × S - Toggle socket / 2 × T - Center switch / 2 × L - LED socket / 1 × P - Pot socket

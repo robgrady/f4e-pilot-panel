@@ -157,8 +157,99 @@ tr:hover td{background:#f5f8f7}.num{text-align:right;white-space:nowrap}.line{mi
 
 #drawer #quickOptions details{border:0;margin:0;padding:3px 0 0}
 #quickOptions summary{color:var(--green);font-size:13px}
-#trialList{padding-left:17px;font-size:13px}
-#step #trialList li{font-size:13px;margin:4px 0}
-#drawer #step details{border-bottom:1px solid var(--line);font-size:13px}
 #options select{font-size:12.5px}
 #step .stepfoot button{white-space:nowrap}
+/* Keep shopping and slicing choices inside the guide. */
+.jumps,#scope,.supply,.trialPrint,.supply label{display:flex;align-items:center;gap:10px}
+.jumps{gap:9px;margin:3px 0;color:var(--green)}
+.jumps button{padding:5px 0;color:var(--green);border:0;background:none;text-decoration:underline;text-underline-offset:3px}
+#titleBar{position:sticky;top:-22px;background:var(--paper);z-index:3;padding:14px 0 10px;margin:-14px 0 6px;border-bottom:1px solid var(--line)}
+#references{width:min(96vw,1150px);font-size:14px}
+#references:has(#firstList:not([hidden])){width:min(96vw,870px)}
+#scope{margin:15px 0 12px;gap:6px}
+#scope button{padding:8px 15px}
+#trialBuy p,#intro,#printHelp,#fullNote{max-width:79ch;line-height:1.55}
+#trialBuy .muted,#fullNote{font-size:13px;color:#39545a;margin:7px 0}
+#trialBuy button:first-child,#trialLinks button:first-child{background:var(--green);color:white;border-color:var(--green)}
+#firstList h3{background:var(--mist);padding:9px 12px;border-radius:5px;margin:14px 0 0;color:#225454}
+#firstList h3:first-child{margin-top:0}
+#firstList strong,#firstList span span,.trialPrint span,.process span{display:block}
+.supply,.trialPrint{border-bottom:1px solid var(--line);padding:12px}
+.supply label,.trialPrint div:first-child{flex:1}
+.supply label{cursor:pointer}
+.supply span span,.trialPrint span,.process span{font-size:13px;color:#3a545c;margin-top:2px}
+.supply b{width:145px;font-weight:550}
+.supply>a,.supply>span{width:115px}
+.supply input{width:18px;height:18px}
+.supply:has(:checked){background:#eff6f2}
+.trialPrint div:nth-child(2){width:39%}
+.trialPrint button{min-width:108px}
+#gathered{font:600 12px var(--mono);color:var(--green)}
+.process{min-width:165px}
+#wireBack{position:sticky;bottom:-28px;background:var(--paper);padding:10px 0}
+#wireBack button{width:100%}
+#step .hint:first-of-type{font-size:13px}
+#references .line{min-width:176px}
+#references td,#references th{padding:9px}
+#references .scroll{max-height:62dvh}
+#find{max-width:100%}
+#references #tabs{flex-wrap:wrap}
+#tabs button{white-space:nowrap}
+#drawer .stepfoot{box-shadow:0 -6px 10px var(--paper)}
+#step .stepfoot button{padding-inline:8px}
+@media(max-width:920px){
+ #wireBack{bottom:0}
+ #references .scroll{max-height:none;overflow:visible;border:0;background:transparent}
+ #references .scroll table,#references .scroll tbody{display:block}
+ #references .scroll thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ #references .scroll tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 11px;margin-bottom:10px;padding:12px;border-radius:7px;background:#fff;border:1px solid var(--line)}
+ #references .scroll td{display:block;min-width:0;border:0;text-align:left;overflow-wrap:anywhere;white-space:normal;padding:0}
+ #references td:before{content:attr(data-heading);display:block;color:var(--green);font-size:11px;font-weight:600}
+ #references td:first-child,#references td:last-child,#references td.line,#references td.process{grid-column:1/-1}
+ #references td strong{font-size:14px}
+ #references td input[type=number]{max-width:100%;width:100%;text-align:left}
+ #references td a{display:inline-block;padding:5px 0}
+ #references td button{padding:9px 24px}
+ #intro{max-width:100%}
+ #references:has(#firstList:not([hidden])){width:100vw}
+}
+@media(max-width:660px){
+ #titleBar{top:-13px;margin-top:-8px;padding:9px 0;flex-wrap:nowrap}
+ #titleBar button{white-space:nowrap}
+ #references{width:100vw;padding:13px;max-width:100%}
+ .supply,.trialPrint{display:grid;gap:6px;grid-template-columns:1fr auto;padding:12px 5px}
+ .supply label,.trialPrint div:first-child{grid-column:1/-1;align-items:flex-start}
+ .supply b,.supply>a,.supply>span,.trialPrint div:nth-child(2){width:auto}
+ .supply input{margin-top:2px}
+ .supply b{padding-left:28px;font-size:13px}
+ .supply>a,.supply>span{padding:7px}
+ #find{width:100%;font-size:16px}
+ #tabs{gap:1px;padding:3px}
+ #tabs button{padding:8px 5px;font-size:11.5px}
+ header nav>*{font-size:11.5px!important;padding:7px 5px!important}
+ #shortcuts button{padding-inline:7px}
+}
+@media(max-width:374px){
+ header nav>*{font-size:10.5px!important;padding:7px 3px!important}
+ #tabs button{font-size:10.5px;padding:8px 3px}
+}
+
+#refDock{margin-top:12px}
+#references button:focus-visible{outline-offset:1px}
+#regular td.line{font-size:13px}
+@media(max-width:575px){
+ #references .actions{gap:8px}
+ #references .actions button{padding:8px 9px}
+}
+@media(max-width:575px){
+ header{position:relative}
+ header nav{gap:4px}
+ header nav>*{padding:8px 6px!important;font-size:12px!important}
+ header #feedback{position:absolute;top:13px;right:14px}
+ header h1{margin-right:80px}
+}
+@media(max-width:374px){
+ header nav>*{padding:7px 4px!important;font-size:11px!important}
+ header small{font-size:10px}
+ header h1{font-size:19px}
+}

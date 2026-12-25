@@ -1,0 +1,104 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Phantom • P05 assembly</title><style>
+@page{size:letter;margin:0}*{box-sizing:border-box}body{margin:0;font:10.65pt/1.37 "Helvetica Neue",Arial,sans-serif;color:#183747}section{width:215.9mm;height:279.35mm;padding:14mm 17mm 14mm;break-after:page;position:relative}section:last-child{break-after:auto}
+header,footer{display:flex;justify-content:space-between;letter-spacing:1.4px;font:bold 9pt 'Helvetica Neue';color:#13685e;border-bottom:1.5px solid #14695f;padding-bottom:3mm}footer{position:absolute;bottom:9mm;left:17mm;right:17mm;border:0;border-top:1px solid #b9cfca;padding:2mm 0 0}
+h1{font-size:25pt;letter-spacing:-1px;margin:5mm 0 3mm;line-height:1.12}p{margin:2.3mm 0}h2{color:#116c61;font-size:14pt;margin:4.5mm 0 1.6mm}strong,b{color:#163745}b,code{font-weight:bold}code{font-size:9.5pt}a{color:#076d62}table{border-collapse:collapse;font-size:10pt;width:100%;margin:2.4mm 0}td,th{padding:1.4mm 2.4mm;text-align:left;border-bottom:1px solid #c6dbd9}th{color:white;background:#1a4d59}tr:nth-child(odd) td{background:#f2f7f6}.notice{background:#fff0d8;border-left:3px solid #bd5e1e;padding:2.3mm 3mm;margin:3mm 0}.soft{background:#e8f3ef;padding:2mm 3.5mm}.cols{display:grid;grid-template-columns:1fr 1fr;gap:6mm}img{display:block;margin:2mm auto}.mini{font-size:9.45pt}li{margin-bottom:1.45mm}ol,ul{padding-left:5mm;margin:1.6mm 0}.big{font-size:12pt;line-height:1.36}.step{color:#ab4f21;font-weight:bold}
+</style><body>
+<section><h1>F-4E pilot panel</h1>
+<p class=big>Build a USB-powered simulator panel with five mechanically indexed selectors, six illuminated keys and an adjustable MONSTERTECH plate. Start with the two small trial pieces.</p>
+<div class=cols><div><img src="../../P05/Artwork/Front proof.svg" style="width:83mm"><p class=mini>Front layout before fitting controls. Dimensions are estimated from the replica design.</p></div><div>
+<h2>Choose one carrier</h2>
+<p><b>Bambu H2C</b> • Use plate 08. The complete 235.4 × 267.4 mm carrier fits the single-nozzle area. This is the preferred route.</p>
+<p><b>Snapmaker U1</b> • Use plates 09 and 10 with the four J links. Center on the 270 × 270 mm bed. Do not add plate 08.</p>
+<p><b>Both printers</b> • Use the H2C carrier and assign any shared plate to either machine. Use the same brand of PETG for mating parts.</p>
+<h2>What changed</h2>
+<p>Five printed click rings give the selector shafts physical detents. Three trims stay smooth. The Mega reads the absolute shaft positions. Its pins control 21 low-current LEDs through individual resistors.</p></div></div>
+<div class=notice><b>Prototype.</b> The spring clips, switch fit, light output, printed detents, wiring and rail mount need physical trials. Use only the P05 wiring and firmware. Do not connect a P04 lamp supply, TPIC driver or Micro-Fit harness.</div>
+<h2>Start with one working station</h2>
+<p>Open <b>First build / Trial parts.csv</b> for the small quantities and tools. The Excel workbook covers the full panel. Follow 01 and 01B for fit, 01D for the key, then 01C for DELIVERY. Test them on pages 6 and 8 before buying the remaining parts.</p>
+<p class=mini><b>Shopping.</b> Prices cover a single materials order, including two black spools. Tools, freight, tax, electricity, the rig extrusion and optional colored spools are separate. Some prices are allowances. Verify stock and shipping before ordering.</p>
+</section>
+<section><h1>Print the trial first</h1>
+<p>Open the 3MF files as geometry in Bambu Studio or Snapmaker Orca. Apply the actual machine, a 0.4 mm nozzle and its PETG profile. Keep millimeters, 100% scale, native orientation and 0.20 mm initial and normal layers. Set 0.42 mm line width. Review bridges before slicing.</p>
+<h2>1   Check the small hardware</h2>
+<ol><li>From <b>Plates / Trial</b>, load plate 01. It contains a 97 × 54 mm face sample and the spring gauge. Check the M7 shaft bushing, toggle, K1 opening and two T slots. Verify the gauge on page 3.</li>
+<li>Open <b>First build</b> for the rest of the test. Print 01B like 05, 01C like 04 and 01D like 06. These three mini plates provide the actual sockets, key parts, lenses, DELIVERY grip, push cap, thrust ring and detents. Mark the undersides before removal.</li>
+<li>Test the key and all 13 clicks. Only skip duplicates that transfer intact. Print fresh copies for any sockets or spring feet bonded to the trial face. Keep the hardware for the final panel.</li></ol>
+<h2>2   Choose the remaining plates</h2>
+<table><tr><th>3MF plates</th><th>Parts</th><th>Walls</th><th>Top / base</th><th>Infill</th></tr>
+<tr><td>01–03</td><td>Trials and faces</td><td>4</td><td>6 / 6</td><td>Solid</td></tr>
+<tr><td>04</td><td>Knobs and dials</td><td>5</td><td>5 / 5</td><td>40% gyroid</td></tr>
+<tr><td>05–07, 16</td><td>Keys, optics, clicks, sockets</td><td>4</td><td>5 / 5</td><td>Solid</td></tr>
+<tr><td>08 or 09–10</td><td>Carrier and split links</td><td>5</td><td>6 / 6</td><td>35% gyroid</td></tr>
+<tr><td>11–12</td><td>Rear plate, collars and E5</td><td>5</td><td>6 / 6</td><td>35% gyroid</td></tr>
+<tr><td>13–15</td><td>70 mm housing</td><td>4</td><td>5 / 5</td><td>25% gyroid</td></tr></table>
+<p>Print 06 in clear or natural PETG. Use black elsewhere. Paint-fill lettering and the red JETT button. The geometry-only plates include all copies. Individual STL files and the matching <b>Optional inlays</b> are substitutes. Do not print three sets.</p>
+<p class=soft>For multicolor text, remove the matching single-color part, import its inlay 3MF as <b>one object with multiple aligned parts</b>, and assign compatible white and black PETG. Use red for the JETT cap body. Allow room for the purge tower, moving other models to a new plate as needed.</p>
+<p class=mini>Print sockets with contact wells open upward. Keep supports out of the wells, legends and moving parts. Check the side USB bridge over the D1 opening and support its roof locally if needed. Add a small brim to tall collars for adhesion. These settings are starting points. No machine G-code is supplied.</p>
+</section>
+<section><h1>Make a two-contact spring</h1>
+<p>Inside each holder, one piece of metal grips a component lead and a wire. This is a custom socket. Test it before making the rest. <b>Unplug USB for every wiring change.</b></p>
+<img src="../../P05/Artwork/Spring contacts.svg">
+<h2>3   Prove a pair on the gauge</h2>
+<ol><li>Use eye protection and a cutter rated for hard spring steel. Contain the offcut. Separate one five-finger segment of <a href="https://www.adafruit.com/product/6107">Adafruit 6107</a>. Cut through the base web between fingers 2 and 3, and 4 and 5. Never cut a spring jaw. Discard the fifth finger. Keep two independent pairs.</li>
+<li>Deburr the base ends, including the outside bridge remnants. Center the two jaws on 2.54 mm pitch. Target a base length of 5.0–5.1 mm. Keep steel away from the printer and electronics. The three wells are 2.12, 2.22 and 2.32 mm wide in dot order. All production wells use the middle width and 5.22 mm length.</li>
+<li>From the wide rear recess insert the pair, <b>jaws first</b>, toward the small openings. Seat the folded base below the rim. Close the back with insulating tape. Insert 22 AWG solid copper through the other side. Start at 5 mm stripped and trim until no bare metal is exposed.</li>
+<li>Test with two wires first. Check stable low resistance with a gentle tug and isolation from other wells. Use the actual 01B sockets for each lead type. Use L for LEDs, K3 or T for tactiles, P for pot pins and <b>only S for toggle blades</b>. Discard clips that lose tension.</li></ol>
+<div class=notice><b>Stop if the middle well fails.</b> Do not force a blade, file the spring jaws or rely on tape to make electrical contact. Check actual metal thickness, clip location and first-layer spread before printing more. The 0.8 mm toggle blade is the tightest test.</div>
+<p class=mini>Production uses 118 pairs from 59 five-finger rows. Allocate 40 for ten tactiles, 42 for LEDs, 24 for pots and 12 for toggles. Keep each pair separate. Secure wire slack to the tray so normal motion cannot extract a pin.</p>
+</section>
+<section><h1>Fit the keys and selectors</h1>
+<h2>4   Build a station key on the trial face</h2>
+<ol><li>Seat K1 from the front. Press the translucent K4 lenses into the two K2 windows. Insert K2 from behind K1 with the small front cap facing the pilot. Confirm the shoulder stops it falling out.</li>
+<li>Load four isolated pairs in K3. Pre-bend two insulated tails out through the side grooves. With a meter find two diagonally opposite B3F pins open at rest and closed when pressed. Push the tact into the pin holes, button facing K2. Align K1 wire reliefs with the two tails.</li>
+<li>Feed the green LED through the upper K3 port from behind, yellow through the lower. Retain each flange with a small spot of compatible adhesive. Keep insulated leads apart. The nine K5 seats belong to the indicator wells only.</li>
+<li>Gently spread each LED’s leads to 2.8 mm pitch. Stagger L sockets behind the switch, leaving enough lead to clear K3. Insulate exposed portions. Fit wires before inserting long anode and short cathode into separate pairs. Label both. Test before bonding the K3 rim to K1. The plunger must spring back without a permanent press.</li></ol>
+<h2>5   Fit controls to the face sections</h2>
+<p>Mount eight PDB181 pots and four toggles from the back. Align the pot locating tab with its pocket. Orient the pins <b>down</b> on FLT INST, ARM, INTERVAL and QTY, <b>right</b> on DIM, <b>up</b> on WPN SEL, and <b>left</b> on DELIVERY and JETT. Directions assume the pilot’s view.</p>
+<p>Each P pod uses 5.8 mm pitch. Support each terminal at its root and offset just the two outer tips outward 0.8 mm once. Pre-bend the three wires away from the body. Verify the 0.5 mm blade dimension runs across the jaw opening. Identify the wiper and both ends by meter. Never bend a pin against the pot body.</p>
+<p>For each S socket align its three rows to the 4.7 mm lug pitch. The blade’s 2 mm edge runs parallel to the metal strip. Meter the common and active throws. Leave unused throws isolated. Install pods after passing the bodies through the carrier, where access permits.</p>
+<h2>6   Assemble the two push centers</h2>
+<p>Fit four T sockets like K3. Set their component faces flush with the panel front in the long slots. Route the two tails through the end gaps. Bond at the short top and bottom lands. T1 and T2 are the upper and lower switches under DELIVERY. T3 and T4 sit under JETT. The black button tests lamps locally. The red button operates the simulated jettison push.</p>
+<p class=mini>Use a dry jig first. Slide three Ø3 × 18 mm pins through each grip and seat the ends in the cap and wide ring. Keep the guide holes clean. With the grip at its specified height the ring underside should rest near 4.4 mm above the face. Check that pressing at any shaft angle operates a switch and returns cleanly.</p>
+</section>
+<section><h1>Index the five shafts</h1>
+<img src="../../P05/Artwork/Detent alignment.svg">
+<p>Center the pot’s available travel on the middle of its labeled sweep. Set the pointer to the reference. Align the blue ring’s slot beneath the pointer, or beneath P on the QTY scale. Bond the ring concentrically to the grip underside. Keep the screw bore clear. Fit the orange spring tip in its reference notch and mark the anchor location.</p>
+<p>Bond only the raised foot to the panel. Keep the beam free over the face. With the grip off the shaft, tap the pilot through to its bore. Set the gap and fit the M3 × 4 screw. Use a long-reach tap and hex key for the two deep grips. Count every resting position in both directions without using the pot stops as clicks. If the pawl binds, drags on the panel or slips at rest, stop and correct the fit before calibration.</p>
+</section>
+<section><h1>Wire the USB panel</h1>
+<p>Wire with USB unplugged. Use the wire IDs for reference. Connect W001 and W002 last. Bare labels such as A1 and D31 are breadboard holes. Controller labels always include “Mega” in the wire schedule. Find row 1 and the A–J markings before starting.</p>
+<img src="../../P05/Artwork/Board.svg">
+<h2>7   First power check</h2>
+<ol><li>With USB disconnected, verify continuity across A–E and F–J separately within a numbered row. Check the trench and adjacent rows are isolated. Ignore both long side rails. Add the 5 V links B1 to A2 through B20 to A21. Separately link B24 to A25 through B30 to A31 for ground. <b>Leave rows 22 and 23 blank.</b></li>
+<li>Start with two resistors. Seat one 2.2 kΩ resistor across E1–F1 and another across E7–F7. Confirm their values with a meter before insertion. J1 goes to GUN green long leg, short leg to Mega D22. J7 goes to GUN yellow long leg, short leg to Mega D28.</li>
+<li>For the trial use <b>First build / Trial wires.csv</b>. W096–W097 connect the GUN switch. Add the removable D21 bench strap. Check the two buses have no short before connecting Mega 5V to A1 and Mega GND to A24. Do not use VIN, the barrel jack or an external LED supply.</li>
+<li>Test GUN on page 8. Unplug USB, add W084–086 and W108–111, then retest DELIVERY. Stop here for the trial. Unplug before further wiring. <b>Lamp rows.csv</b> lists the resistor and pin for every segment. Install the HEAT and RDR wells with dividers aligned to their images. Fit the K5 recess over each flange. Use the film masks and check light separation.</li></ol>
+<p class=soft>The Mega sinks each LED separately. At 5 V a 2.2 kΩ resistor gives a theoretical upper bound of 2.28 mA before LED drop at nominal values. Brightness needs a physical check. Do not substitute the P04 resistor values. <a href="https://docs.arduino.cc/resources/pinouts/A000067-full-pinout.pdf">Mega pinout</a></p>
+</section>
+<section><h1>Close the 70 mm box</h1>
+<p>Use bench power only after the continuity checks. Keep the front loose until the assembled wiring passes. The rail and mount are for a home simulator. Avoid supporting your weight on the panel.</p>
+<h2>8   Mount E5 and dress the leads</h2>
+<p>With the controller side facing you, the shallow locating stops are at the upper left. Mount the Mega on insulating foam with USB toward the open left end. Place the breadboard along the lower edge. Keep the metallic underside of the controller clear of the tray and hardware. Use the slots for strain relief and ties. Insert the USB cable through D1 before closing.</p>
+<p>Keep lamp wiring together along the lower edge. Bring the three-pot and five-selector groups to A0–A7 in a separate bundle. Bring key and toggle leads to the D7–D20 side, D43 and D44. Route the cathodes together to D22–D42. Label the same wire at both ends and bend solid copper only during initial fitting. Keep service loops relaxed, away from the J links, shaft hardware, screw holes and rim.</p>
+<h2>9   Fit the adjustable rail plate</h2>
+<p>Check the rail with 00c before attaching anything. The four mounting slots suit two parallel slot centers 40 mm apart. Choose the slot pattern across or along the rail. The two 40 mm patterns are alternatives. Use four M8 fasteners, washers and matching T-nuts. Trial the 18 mm length through the 8 mm plate, checking engagement and bottoming on your actual profile.</p>
+<p>Fit R to the rig before closing the box. The four corner holes must remain accessible from behind. If the profile covers them, change the orientation or location. Verify the M5 ends and locknuts have clearance.</p>
+<table><tr><th>From pilot to rail</th><th>Thickness</th><th>What to install</th></tr>
+<tr><td>C carrier</td><td>5 mm</td><td>M5 × 100 heads flush on the front</td></tr><tr><td>Front collars</td><td>54 mm</td><td>Four tall posts</td></tr><tr><td>E5 tray</td><td>4 mm</td><td>Electronics face forward</td></tr><tr><td>Rear collars</td><td>12 mm</td><td>Four short posts</td></tr><tr><td>D1–D4 rear web</td><td>3 mm</td><td>One corner per shell section</td></tr><tr><td>R plate</td><td>8 mm</td><td>Flat washers and locknuts behind</td></tr></table>
+<p class=mini>For the U1 carrier join the three pieces first with four J links behind and eight countersunk M4 sets. Insert all four M5 bolts before covering the carrier with the M3-mounted panels. Hold the bolt heads flush as you assemble. Dry-fit the 86 mm stack before wiring. Keep E5 accessible through the bench checks on page 8. Unplug USB and remove W125 before closing. Tighten evenly by hand without crushing PETG. Recheck for creeping or loosening after the first session.</p>
+</section>
+<section><h1>Bench test and connect DCS</h1>
+<h2>10   Prove the electronics</h2>
+<ol><li>Open <b>Electrical / F4E_P05 / F4E_P05.ino</b> in Arduino IDE with all three headers. Select Mega 2560, ATmega2560. The sketch starts with DCS commands disabled. Upload on USB with the bridge closed. With power off install the W125 jumper, breadboard D31 to Mega D21. Reconnect and open Serial Monitor at 115200.</li>
+<li>Send <b>?</b> for positions, <b>w</b> for a 21-lamp walk, <b>b</b> for a fade and <b>x</b> to stop. During the two-lamp test, only steps 1 and 7 should illuminate. Push GUN to observe 1 and release for 0. Ignore readings on disconnected analog inputs during this isolated test. Test the LED path and toggles while gently moving each wire at its retainer.</li>
+<li>Turn all five selectors slowly in each direction. Record each resting reading in <b>ADC calibration.csv</b>. In Settings.h replace each nominal ADC table with the measured centers in clockwise shaft order. Check that each table is strictly monotonic with at least 24 counts between neighbors. Record both endpoints for A0–A2. Upload again and check all 45 readings, both center buttons and every lamp.</li></ol>
+<h2>11   Confirm the simulator mapping</h2>
+<p>Use the installed <a href="https://github.com/DCS-Skunkworks/dcs-bios/releases/tag/v0.11.9">DCS-BIOS v0.11.9</a> definition as the reference. The supplied mapping expects the F-4E-45MC pilot seat. For another version compare the control identifiers, masks and addresses before enabling inputs. On the DCS PC, use <code>py -3 read_panel.py</code> in Electrical to observe exports in a parked, unpaused session. Compare both directions against Position check.csv.</p>
+<p>Close Serial Monitor. Unplug USB and remove W125 before closing the case. Reconnect USB and use the DCS-BIOS serial bridge on the Mega port at 250000 baud, 8N1. With inputs still disabled, use the cockpit mouse to check station and missile lamps. Adjust the provisional switch maps as needed. Disconnect the bridge before each upload.</p>
+<p class=notice>Only after the checks, set <code>enableInputs = true</code> in Settings.h and upload again. Match physical and simulator positions before moving a control. Test one at a time. Confirm a clean release and correct behavior after reconnect. Stop if a light is unstable, USB resets or any component warms unexpectedly.</p>
+<h2>What has been checked</h2>
+<p class=mini>Digital checks cover printable meshes, plate grouping, static clearances for the modeled parts, the Mega build and simulated pin behavior. Spring retention, shaft alignment, repeated motion, rail fit, actual LED brightness and operation in DCS remain unverified. This edition has illuminated indicators and keys. The legend faces are paint-filled or printed in color.</p>
+</section>
+<script>
+document.querySelectorAll('section').forEach((s,i)=>{s.insertAdjacentHTML('afterbegin','<header><span>PHANTOM &nbsp; / &nbsp; PILOT CONTROLS</span><span>P05 &nbsp; / &nbsp; 0.20 MM</span></header>');s.insertAdjacentHTML('beforeend','<footer><span>F-4E &nbsp; / &nbsp; SIMULATOR PROTOTYPE</span><span>0'+(i+1)+' &nbsp; / &nbsp; 08</span></footer>')})
+</script></body></html>

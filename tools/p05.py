@@ -101,7 +101,15 @@ def publish(out):
     lamps = rows('Electrical/Lamp rows.csv')
     trial = rows('First build/Trial wires.csv')
     assert len(wires) == 125 and len({p for row in wires for p in row[3:5]}) == 250
-    assert trial and all(row in wires for row in trial)
+    assert len(trial) == len({row[0] for row in trial}) == 43 and all(row in wires for row in trial)
+    trial_parts = rows('First build/Trial parts.csv')
+    parts_by_name = {r[1]: r for r in rows('P05 BOM.csv')}
+    for _, _, name, _, supplier, url in trial_parts:
+        assert parts_by_name[name][9:11] == [supplier, url], name
+    assert len(trial_parts) == len({r[2] for r in trial_parts}) == 24
+    settings = {r[1]: r[3:7] for folder in ('Plates', 'First build')
+                for r in rows(folder + '/Slice checks.csv')}
+    assert len(settings) == 19
     assert len(lamps) == 21
     for _, _, _, _, ohms, terminal, name, pin in lamps:
         assert ohms == '2200 ohm'
@@ -127,7 +135,8 @@ def publish(out):
     scene = json.loads((SOURCE / 'scene.json').read_text())
     assert all(row[0] + '.stl' in {p[1] for p in parts} for row in scene)
     data = dict(rows=check_order(), wires=wires, led=lamps, parts=parts, plates=plates,
-                inlays=inlays, scene=scene, trial=[r[0] for r in trial],
+                inlays=inlays, scene=scene, settings=settings, trialParts=trial_parts,
+                trial=[r[0] for r in trial],
                 trialPlates=[k for k in files if k.startswith('First build/') and k.endswith('.3mf')])
     payload = archive(files | ink)
     asset = 'p05-' + hashlib.sha256(payload).hexdigest()[:14] + '.zip'
@@ -161,7 +170,8 @@ def publish(out):
 
     trial_files = {k: v for k, v in files.items() if k.startswith(('First build/', 'Plates/Trial/',
                    'Electrical/', 'Artwork/')) or k in ('Build guide.pdf', 'P05 BOM.csv', WORKBOOK)}
-    assert sum(k.endswith('.3mf') for k in trial_files) == 4
+    trial_files['START HERE.txt'] = trial_files['First build/Print sequence.txt']
+    assert {Path(k).name.split()[0] for k in trial_files if k.endswith('.3mf')} == {'01', '01B', '01C', '01D'}
     (out / 'P05-Trial.zip').write_bytes(archive(trial_files))
     printing = {k: v for k, v in files.items() if k.startswith(('Print/', 'Plates/', 'Artwork/',
                 'First build/', 'Optional inlays/')) or k in ('Build guide.pdf', 'Verification.txt')}

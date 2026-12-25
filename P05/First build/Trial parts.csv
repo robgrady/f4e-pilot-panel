@@ -1,0 +1,25 @@
+﻿Stage,Trial quantity,Part,Use,Supplier,URL
+Fit,About 45 g total,"Black PETG, 1.75 mm","For black plates 01, 01B and 01C. Allow extra for setup and waste.",ELEGOO,https://us.elegoo.com/collections/materials/products/petg-pro-filament-1-75mm-colored-1kg
+Fit,Small offcut,Natural PETG sample,For both clear lenses on 01D.,Atomic,https://atomicfilament.com/products/sample-coil-crystal-clear-petg-pro
+Fit,1,Bourns PDB181-K420K-103B,M7 bushing for the DELIVERY shaft. Keep the nut and washer.,DigiKey,https://www.digikey.com/en/products/detail/bourns-inc/PDB181-K420K-103B/2564744
+Fit,1,A-4567 SPDT ON-ON,ON-ON sample for the hole and S socket. Leave it disconnected for the trial.,Tayda,https://www.taydaelectronics.com/mini-toggle-switch-spdt-on-on.html
+Fit,12 rows plus spares,Adafruit 6107 spring strips,One bag covers the trial and panel. Each five-finger row makes two pairs.,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/6107/25981343
+Fit,About 3.3 m plus slack,"Red solid 22 AWG, 100 ft",Use solid 22 AWG for signals and supply. Roll sizes are for the complete build.,Jameco,https://www.jameco.com/z/782201-RD005-JVP-Jameco-ValuePro-22-AWG-Red-Solid-Tinned-Copper-Hook-Up-Wire-100-Feet_36856.html
+Fit,About 1.5 m plus slack,"Black solid 22 AWG, 100 ft",Use solid 22 AWG for returns. Label both ends.,Jameco,https://www.jameco.com/z/782201-BK005-JVP-Jameco-ValuePro-22-AWG-Black-Solid-Tinned-Copper-Hook-Up-Wire-100-Feet_36792.html
+Fit,1 set,Insulating tape and wire labels,Close socket backs and label the tails.,Local,
+Key and selector,3,B3F-1000,One switch for the GUN key and two under the black push cap.,DigiKey,https://www.digikey.com/en/products/detail/aratas-america-llc/B3F-1000/33150
+Key and selector,1,Kingbright WP710A10SGD,"Green, above the switch.",DigiKey,https://www.digikey.com/en/products/detail/kingbright/WP710A10SGD/3084199
+Key and selector,1,Kingbright WP710A10YD,"Yellow, below the switch.",DigiKey,https://www.digikey.com/en/products/detail/kingbright/WP710A10YD/2769824
+Key and selector,3,Ø3 × 18 mm smooth pins,Sliding rods under the black cap.,Local,
+Key and selector,1,M3 × 4 mm cup point screws,Retains the grip on the shaft.,Local,
+Key and selector,1 kit,PETG-compatible two-part adhesive,Use only at fixed contact surfaces. Print fresh copies of parts bonded to the trial face.,Local,
+Bench test,1,Mega 2560 R3 with USB cable,USB cable required. Load the P05 sketch with inputs disabled.,ZYLtech,https://www.zyltech.com/zyltech-mega-2560-r3-board-atmega16u2-atmega2560-for-arduino-w-free-usb-cable/
+Bench test,1,830 point solderless board,Use the numbered matrix only.,Tayda,https://www.taydaelectronics.com/hardware-tools/breadboards/830-point-solder-less-plug-in-breadboard.html
+Bench test,2,Stackpole CF14JT2K20,"Two 2.2 kΩ resistors, one for each LED.",DigiKey,https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT2K20/1741321
+Tools,1,Caliper,Check the print before fitting components.,Local,
+Tools,1 pair,Safety glasses,Wear when cutting or deburring metal.,Local,
+Tools,1 pair,Hard-wire cutters,Must be rated for hard spring steel.,Local,
+Tools,1,22 AWG wire stripper,Use the solid-wire setting.,Local,
+Tools,1,Meter with probe leads,"Check resistance, polarity and isolation.",Local,
+Tools,1 set,"M3 tap, holder and deburring file",Use a long-reach tap for the grip. File the cut bases only.,Local,
+Tools,1 set,"Small pliers, hex and nut drivers",Include a long-reach hex key for the set screw.,Local,

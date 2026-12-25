@@ -13,7 +13,7 @@
   <div><small>F-4E &nbsp; / &nbsp; P05 &nbsp; • &nbsp; DCS simulator</small><h1>Pilot panel workshop</h1></div>
   <nav aria-label="Workshop">
     <a class="btn" id="pdf" href="P05/Build guide.pdf" download>Build guide</a>
-    <button data-sheet="Plates">Print files</button><button data-sheet="Parts">BOM</button>
+    <button data-sheet="Parts" data-start>What to buy</button><button data-sheet="Plates" data-start>Print files</button>
     <a class="btn" href="Downloads.html">Downloads</a>
     <button id="feedback">Feedback</button>
   </nav>
@@ -42,14 +42,15 @@
   </div>
 </section>
 <aside aria-label="Workshop instructions" id="instructions">
-  <div id="sections"><button data-area="build" aria-pressed="true">Build</button><button data-area="parts">Parts</button><button data-area="wires">Wiring</button></div>
+  <div id="sections"><button data-area="build" aria-pressed="true">Build</button><button data-area="parts">3D parts</button><button data-area="wires">Wiring</button></div>
   <div id="drawer">
     <section id="build">
       <div id="start">
         <small>No-solder prototype &nbsp; / &nbsp; 0.20 mm</small>
         <h2>Build the pilot panel</h2>
-        <p>Try one illuminated key and the DELIVERY selector before printing the full enclosure.</p>
+        <p>Build one illuminated key and one selector first. Test both before buying the rest.</p>
         <div class="actions"><button class="primary" id="begin">Start building →</button><a href="P05-Trial.zip" id="starter" download>Trial kit · 45 g ↓</a></div>
+        <div class="jumps"><button data-sheet="Parts" data-trial-only>Trial parts list</button><span>·</span><button data-sheet="Plates" data-trial-only>4 trial prints</button></div>
         <div id="quickOptions"></div>
         <div class="between"><h3>Build sequence</h3><span class="counter" id="progress"></span></div>
         <div id="sequence"></div>
@@ -66,12 +67,13 @@
     </section>
     <section id="wires" hidden>
       <small>USB only &nbsp; / &nbsp; Mega 2560</small><h2>Follow a wire</h2>
-      <p>Unplug USB before changing wires. Connect W001 and W002 last. A bare label such as A1 is a breadboard hole. Controller pins begin with “Mega”.</p>
+      <p>Unplug USB before changing wires. Check both buses for shorts before W001 and W002. A bare label such as A1 is a breadboard hole. Controller pins begin with “Mega”.</p>
       <div class="actions"><button data-art="Board">Board diagram</button><button data-art="Spring contacts">Sockets</button></div>
       <label class="block">Wire list<select id="wireSet"><option>Trial only</option><option>Full panel</option><option>All lamps</option></select></label>
       <input type="search" id="wireFind" placeholder="Find W096, GUN or D22" aria-label="Search connections">
       <div id="wireProgress" class="between"></div><div id="wireList"></div>
       <button data-sheet="Wiring">Open full wiring table</button>
+      <div id="wireBack" hidden><button class="primary" id="returnStep"></button></div>
     </section>
     <details id="settings"><summary>Printer &amp; mount</summary><div id="dock">
       <div id="setup">
@@ -88,7 +90,7 @@
       <label class="block">Four toggles<select id="toggles"><option value="base">Standard · Tayda</option><option value="gold">Gold · C&amp;K 7000 series</option></select></label>
       <p id="toggleInfo"></p>
       <p class="hint">Test a sample before buying a set. Gold applies to the internal contacts. Fit, spring retention and wear still need bench tests. The custom CSV uses your choices. The Excel workbook lists standard parts.</p>
-      <div class="actions"><button data-sheet="Parts" id="costLink">Compare costs in BOM</button><button id="saveOptions">Save hardware notes</button></div>
+      <div class="actions"><button data-sheet="Parts" id="costLink">Full parts &amp; costs</button><button id="saveOptions">Save hardware notes</button></div>
       <p><a href="https://components.omron.com/us-en/datasheet_pdf/A070-E1.pdf" target="_blank" rel="noopener">Button drawing</a> · <a href="https://edg.uchicago.edu/~bogdan/cratesum/doc/parts/7000series.pdf" target="_blank" rel="noopener">Toggle drawing</a></p>
     </div></div></details>
     <details id="versions"><summary>Other versions &amp; files</summary>
@@ -100,20 +102,34 @@
 </aside>
 </main>
 <dialog id="references" aria-labelledby="refTitle">
-  <div class="between"><h2 id="refTitle">Workshop files</h2><button data-close>Back to model ×</button></div>
-  <div id="tabs"><button data-tab="Parts">BOM</button><button data-tab="Plates">Plates</button><button data-tab="STLs">STLs</button><button data-tab="Wiring">Wiring</button><button data-tab="Lamps">Lamps</button></div>
+  <div class="between" id="titleBar"><h2 id="refTitle">Workshop files</h2><button data-close>Back ×</button></div>
+  <div id="tabs"><button data-tab="Parts">Parts list</button><button data-tab="Plates">Print files</button><button data-tab="STLs">STLs</button><button data-tab="Wiring">Wiring</button><button data-tab="Lamps">Lamps</button></div>
+  <div id="scope" role="group" aria-label="Build size">
+    <button id="justTrial">Trial only</button><button id="wholeBuild">Full panel</button>
+  </div>
+  <div id="trialBuy" hidden>
+    <p>Gather these for one GUN key and one DELIVERY selector. Start with the fit samples. Check off what you have, then save the list for the bench.</p>
+    <div class="actions"><button id="trialCsv">My trial list · CSV ↓</button><button data-trial>Trial kit ↓</button><button data-sheet="Plates" data-trial-only>See 4 prints →</button></div>
+    <p class="muted">Quantities are for the trial. Suppliers may sell larger packs. Keep reusable hardware for the full panel. The Excel BOM covers the whole build.</p>
+  </div>
+  <div id="printHelp" hidden>
+    <p>In Bambu Studio or Snapmaker Orca, import each 3MF as geometry at 100% in millimeters. Keep its orientation. Select PETG and a 0.4 mm nozzle. Use <strong>0.20 mm</strong> first and normal layers with 0.42 mm lines. Slice for your machine.</p>
+  </div>
   <div id="refDock"></div>
   <details id="refUpgrades"><summary>Optional buttons &amp; switches</summary><div id="refOptions"></div></details>
   <div id="pricing">
+    <p id="fullNote">These are full-panel quantities, including the trial hardware. Enter usable stock in “On hand” using the purchase units below. Count partial packs separately before ordering.</p>
     <div class="actions"><strong>Materials <b id="cost"></b></strong><span>With extras <b id="total"></b></span><span aria-live="polite" id="saving"></span></div>
     <div class="actions"><label><input type="checkbox" id="tools"> Include tools</label><label>Tax + shipping $ <input type="number" id="extras" min="0" step=".01" value="0"></label><button id="clear">Reset costs</button></div>
     <p id="detail"></p>
     <div class="actions"><a id="xls" href="P05/P05 No-solder BOM.xlsx" download>Standard Excel BOM ↓</a><button id="csv">My BOM · CSV ↓</button><a href="P05/P05 BOM.csv" download>Default CSV ↓</a></div>
     <p class="muted">USD estimates exclude electricity, labor, printers and the rig. Your CSV and selected build reflect edits. The workbook keeps its own defaults. Prices and stock reset on reload.</p>
   </div>
-  <div class="actions" id="printLinks"><a href="P05-Print.zip" download>All print files ↓</a><a href="P05-Workshop.zip" download>Offline workshop ↓</a><button data-trial>Trial kit ↓</button></div>
-  <div class="between"><p id="intro"></p><input id="find" type="search" placeholder="Filter the list" aria-label="Filter current table"></div>
-  <div class="scroll"><table><thead id="thead"></thead><tbody id="rows"></tbody></table></div>
+  <div class="actions" id="trialLinks" hidden><button data-trial>Trial kit ↓</button><button data-sheet="Parts" data-trial-only>Trial parts list</button><button id="goTrial">Start step 1 →</button></div>
+  <div class="actions" id="printLinks"><button id="gauge">00c rail gauge · STL ↓</button><a href="P05-Print.zip" download>Both printers · ZIP ↓</a><a href="P05-Workshop.zip" download>Offline workshop ↓</a></div>
+  <div class="between"><p id="intro"></p><strong id="gathered" aria-live="polite" hidden></strong><input id="find" type="search" placeholder="Filter the list" aria-label="Filter current table"></div>
+  <div id="firstList" hidden></div>
+  <div id="regular" class="scroll"><table><thead id="thead"></thead><tbody id="rows"></tbody></table></div>
 </dialog>
 <dialog id="drawing" aria-labelledby="artTitle"><div class="between"><h2 id="artTitle"></h2><button data-close>Close ×</button></div><div class="scroll"><img id="art" alt=""></div><button id="saveArt">Save diagram</button></dialog>
 <dialog id="fb" aria-label="Panel feedback"><div class="between"><h2>Panel feedback</h2><button id="close">Close ×</button></div>

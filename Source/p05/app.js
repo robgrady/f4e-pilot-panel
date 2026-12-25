@@ -15,6 +15,7 @@ async function loadFiles(){
 }
 const usd=n=>'$'+(n/100).toFixed(2), number=x=>Math.max(0,Number(x)||0), cents=n=>Math.round(100*n+.0000001)
 const split=()=>$('printer').value==='U1', exclude=()=>split()?'H2C':'U1',filtered=a=>a.filter(r=>r[0]!==exclude())
+let trialOnly=false
 const items=d.rows.map((r,i)=>({...r,i,unitPrice:r.price,owned:0}))
 let view=matchMedia('(max-width:575px)').matches?'Front':'Exploded',tab='Parts',lit=true,show=()=>{},render=()=>{},budget
 function count(r){
@@ -48,9 +49,19 @@ function one(file){
  const a=document.createElement('a')
  a.href='P05/'+file;a.download=file.split('/').pop();a.click()
 }
-if(offline)$('starter').onclick=e=>{
+let pendingTrial=false
+const customTrial=()=>$('tactile').value==='gold'||$('toggles').value==='gold'
+$('starter').onclick=e=>{
+ if(!offline&&!customTrial())return
  e.preventDefault()
+ if(!files['First build/Trial parts.csv']){
+  // Keep the selected list with the matching plates even if the user clicks during initial loading.
+  if(!offline){pendingTrial=true;txt('starter','Preparing trial…')}
+  return
+ }
  const pack=Object.fromEntries(Object.entries(files).filter(([k])=>/^(First build\/|Plates\/Trial\/|Electrical\/|Artwork\/|Build guide.pdf|P05 BOM.csv|P05 No-solder BOM.xlsx)/.test(k)))
+ pack['START HERE.txt']=pack['First build/Print sequence.txt']
+ if(customTrial())pack['First build/Trial parts.csv']=strToU8(trialCSV(false))
  save(zipSync(pack,{level:3}),'F-4E P05 Trial.zip','application/zip')
 }
 function order(){
@@ -75,6 +86,7 @@ $('kit').onclick=async()=>{
   if(/^(Print|Plates)\/.*\.csv$/.test(k))pack[k]=strToU8(strFromU8(v).split('\n').filter(s=>!s.startsWith(exclude()+',')).join('\n'))
   else pack[k]=v
  }
+ if(customTrial())pack['First build/Trial parts.csv']=strToU8(trialCSV(false))
  save(zipSync(pack,{level:3}),'F-4E P05 '+$('printer').value+($('rail').selectedIndex?' vertical':' horizontal')+'.zip','application/zip')
  }finally{$('kit').disabled=false;txt('kit','Download selected build')}
 }
@@ -82,15 +94,30 @@ function element(parent,tag,t,cls){
  const e=document.createElement(tag);if(cls)e.className=cls;if(t!==undefined)e.textContent=t;parent.appendChild(e);return e
 }
 function highlight(id,val){for(const b of $(id).children)b.setAttribute('aria-pressed',(b.dataset.tab||b.textContent)===val)}
+// Keep the two supply leads last. The trial adds DELIVERY after the first lamp test.
+function orderedWires(which){
+ const filters=[r=>d.trial.includes(r[0]),()=>true,r=>/^LED sink$|^Limited \+$/.test(r[2])]
+ const phase=([id])=>['W001','W002'].includes(id)?1:which===0&&/^W(08[4-6]|10[89]|11[01])$/.test(id)?2:0
+ return d.wires.filter(filters[which]).sort((a,b)=>phase(a)-phase(b))
+}
 function table(){
  const tbody=$('rows'),q=$('find').value.trim().toLowerCase()
  const plate=tab==='Plates'
+ const trialView=trialOnly&&(plate||tab==='Parts')
+ $('regular').hidden=trialView
+ $('firstList').hidden=!trialView
+ $('gathered').hidden=!trialView||plate
+ if(trialView){
+  highlight('tabs',tab)
+  tbody.replaceChildren()
+  return firstBuild(q)
+ }
  const [headers,desc,list]=({
- Parts:[['Component','Need','On hand','Needed','USD each','Estimate','Source','Fit and selection'],'Quantities include spares. Test spring retention before buying multiples. Check current prices and stock.',items.filter(r=>r.group!=='Tool'||$('tools').checked)],
- Plates:[['Print group','Pieces','Size in mm','Contents','File'],'Complete grouped sets for your carrier. Each plate runs once. Import as geometry and use the settings in the guide.',filtered(d.plates)],
+ Parts:[['Component','Total qty','On hand','To buy','USD each','Estimate','Source','Fit and selection'],'Quantities include spares. Check stock and pack sizes. Verify the trial before buying multiples.',items.filter(r=>r.group!=='Tool'||$('tools').checked)],
+ Plates:[['Plate','Pieces','Size in mm','Slicer settings','Contents','File'],'Print each selected plate once. Skip 01 after a completed trial. Keep spare copies or omit parts you can reuse. Individual STLs are alternatives.',filtered(d.plates)],
  STLs:[['Individual part','Copies','Process','Material','Size in mm','Total g','Files'],'Individual parts are alternatives to grouped plates. A matching inlay file replaces its plain STL for two-color printing.',filtered(d.parts)],
- Wiring:[['ID','Use','Bus or signal','From','To','Cut mm'],'125 point-to-point cuts. Confirm lengths in the open case before cutting. See the board and socket diagrams in the kit.',d.wires],
- Lamps:[['Row','Resistor','Leg 1','Leg 2','Resistance','Long lead','Lamp','Short lead'],'E and F are the two resistor ends. J connects to the long LED lead. The short lead runs to the digital pin. Each LED has its own series resistor.',d.led]
+ Wiring:[['ID','Use','Bus or signal','From','To','Cut mm'],trialOnly?'43 trial connections. With USB unplugged, check isolation before W001 and W002. Test GUN, then unplug USB again for W084–086 and W108–111.':'125 connections. Confirm lengths in the open case. Check isolation before connecting W001 and W002.',orderedWires(trialOnly?0:1)],
+ Lamps:[['Row','Resistor','Leg 1','Leg 2','Resistance','Long lead','Lamp','Short lead'],'E and F are the two resistor ends. J connects to the long LED lead. The short lead runs to the digital pin. Each LED has its own series resistor.',trialOnly?d.led.filter(r=>['1','7'].includes(r[0])):d.led]
  })[tab]
  txt('intro',desc);highlight('tabs',tab);tbody.replaceChildren();$('thead').replaceChildren()
  const hr=element($('thead'),'tr')
@@ -98,7 +125,11 @@ function table(){
  tbody.parentElement.className=['Lamps','Wiring'].includes(tab)?'wire':''
  for(const r of list){
   if(q&&!Object.values(r).join(' ').toLowerCase().includes(q))continue
-  const tr=element(tbody,'tr'),cell=(v,cls)=>element(tr,'td',v,cls)
+  const tr=element(tbody,'tr'),cell=(v,cls)=>{
+   const t=element(tr,'td',v,cls)
+   t.dataset.heading=headers[t.cellIndex]
+   return t
+  }
   if(tab==='Parts'){
    const {need,buy,cost}=count(r),c=cell()
    element(c,'strong',r.part);element(c,'small',r.group+' · '+r.unit)
@@ -120,7 +151,12 @@ function table(){
    cell(r[2],'num')
    if(!plate){cell(r[3]);cell(r[4])}
    cell((plate?r.slice(3,6):r.slice(5,8)).join(' × '))
-   if(plate)cell(r[6],'line');else cell(r[9].toFixed(1),'num')
+   if(plate){
+    const process=cell(undefined,'process')
+    element(process,'strong',material(r[1]))
+    element(process,'span',settings(r[1]))
+    cell(r[6],'line')
+   }else cell(r[9].toFixed(1),'num')
    const target=cell(),button=(s,f)=>{element(target,'button',s,'download').onclick=()=>one(f)}
    button(plate?'3MF':'STL',(plate?'Plates/':'Print/')+r[0]+'/'+r[1])
    const ink='Optional inlays/'+r[1].slice(0,-4)+'.3mf'
@@ -132,10 +168,11 @@ function table(){
 }
 
 const setupKey='f4e-p05-workshop-v1'
-const progress={steps:[],wires:[],last:-1}
+const progress={steps:[],wires:[],gathered:[],last:-1}
 let local=true,step=-1,area='build',original=null,cameraState=()=>null,applyCamera=()=>{}
 try{
  const data=JSON.parse(localStorage.getItem(setupKey)||'{}')
+ if(Array.isArray(data.gathered))progress.gathered=data.gathered.filter(x=>typeof x==='string')
  if(Array.isArray(data.steps))progress.steps=steps.map((_,i)=>data.steps[i]===true)
  if(Array.isArray(data.wires))progress.wires=data.wires.filter(w=>d.wires.some(r=>r[0]===w))
  if(steps[data.last])progress.last=data.last
@@ -158,25 +195,77 @@ const replacements=[
 })
 const switches=()=>replacements.map(({standard})=>items[standard.i])
 function trialParts(){
- const [key,sw]=switches()
- const line=(qty,term)=>[qty,items.find(r=>r.part.startsWith(term))]
- return [['3',key],['1',sw],line('1','Bourns'),line('1','Mega 2560'),line('1','830 point'),
-  line('1 green','Kingbright WP710A10SGD'),line('1 yellow','Kingbright WP710A10YD'),
-  line('2 × 2.2 kΩ','Stackpole'),line('12 rows from one bag','Adafruit 6107'),
-  line('3','Ø3'),line('1','M3 × 4'),line('1 set','Insulating tape'),line('1 kit','PETG-compatible')]
+ return d.trialParts.map(([stage,qty,base,note])=>{
+  const part=items[d.rows.findIndex(r=>r.part===base)]
+  return {stage,qty,part,note:part.part===base?note:note+' '+part.note}
+ })
 }
+function trialCSV(checks){
+ const rows=[['Stage','Trial quantity','Part','Use','Supplier','URL',...(checks?['Gathered']:[])]]
+ for(const {stage,qty,part:r,note} of trialParts())rows.push([stage,qty,r.part,note,r.source,r.url,
+  ...(checks?[progress.gathered.includes(r.part)?'Yes':'No']:[])])
+ return '\ufeff'+rows.map(r=>r.map(v=>'"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n'
+}
+$('trialCsv').onclick=()=>save(trialCSV(true),'P05 trial parts.csv','text/csv')
 function refreshSamples(){
  const [a,b]=switches()
- if($('sampleChoice'))txt('sampleChoice',step===2?'Use one '+a.part+'.':'Trial parts · 3 × '+a.part+' and 1 × '+b.part+'.')
- if(!$('trialList'))return
- $('trialList').replaceChildren()
- for(const [qty,r] of trialParts()){
-  const li=element($('trialList'),'li',qty+' · ')
-  if(r.url){
-   const a=element(li,'a',r.part)
-   a.href=r.url;a.target='_blank';a.rel='noopener'
-  }else element(li,'span',r.part)
+ if($('sampleChoice'))txt('sampleChoice',step===2?'Use one '+a.part+'.':step===0?'Fit sample · '+b.part+'.':'Trial parts · 3 × '+a.part+' and 1 × '+b.part+'.')
+}
+function platePath(code){
+ const plate=d.plates.find(r=>r[1].startsWith(code+' '))
+ return plate?'Plates/'+plate[0]+'/'+plate[1]:d.trialPlates.find(k=>k.startsWith('First build/'+code+' '))
+}
+function settings(name){
+ const [,walls,top,infill]=d.settings[name]
+ return walls+' walls · '+top+' top / '+top+' bottom · '+infill+(infill==='100%'?' solid':' gyroid')
+}
+const material=name=>/^(01D|06) /.test(name)?'Natural PETG':'Black PETG'
+function firstBuild(query){
+ const parent=$('firstList')
+ parent.replaceChildren()
+ const match=(...terms)=>terms.join(' ').toLowerCase().includes(query)
+ if(tab==='Parts'){
+  const parts=trialParts()
+  const tally=()=>txt('gathered',parts.filter(({part})=>progress.gathered.includes(part.part)).length+' / '+parts.length+' gathered')
+  tally()
+  txt('intro',local?'Checks stay in this browser.':'Save the CSV to keep your checks.')
+  let last
+  for(const {stage,qty,part:r,note} of parts){
+   if(!match(stage,qty,r.part,note,r.source))continue
+   if(last!==stage)element(parent,'h3',stage)
+   last=stage
+   const row=element(parent,'div',undefined,'supply')
+   const label=element(row,'label'),check=element(label,'input')
+   check.type='checkbox';check.checked=progress.gathered.includes(r.part)
+   check.onchange=()=>{
+    progress.gathered=progress.gathered.filter(x=>x!==r.part)
+    if(check.checked)progress.gathered.push(r.part)
+    storeProgress();tally()
+   }
+   const desc=element(label,'span')
+   element(desc,'strong',r.part);element(desc,'span',note)
+   element(row,'b',qty)
+   if(r.url){
+    const a=element(row,'a',r.source+' ↗')
+    a.href=r.url;a.target='_blank';a.rel='noopener'
+    a.setAttribute('aria-label',r.part+' at '+r.source)
+   }else element(row,'span','Local')
+  }
+ }else{
+  txt('intro','Both printers use these files. Print 01D before 01C so you can finish the key first.')
+  for(const [i,s] of steps.entries())for(const code of s.files||[]){
+   const path=platePath(code),file=path.split('/').pop()
+   if(!match(path,s.name,material(file),settings(file)))continue
+   const row=element(parent,'div',undefined,'trialPrint')
+   const info=element(row,'div')
+   element(info,'strong','Step '+(i+1)+' · '+s.name)
+   element(info,'span',path)
+   const spec=element(row,'div')
+   element(spec,'strong',material(file));element(spec,'span',settings(file))
+   action(row,code+' · 3MF ↓',()=>one(path))
+  }
  }
+ if(!parent.children.length)element(parent,'p','No matches. Clear the filter to see everything.')
 }
 function selectHardware(){
  for(const {standard,gold,field} of replacements)items[standard.i]=$(field).value==='gold'?gold:standard
@@ -199,24 +288,36 @@ function hardwareNotes(){
  'The selected CSV covers the chosen contacts. The standard workbook and default BOM remain available for comparison.'].join('\n\n')
 }
 $('saveOptions').onclick=()=>save(hardwareNotes(),'P05 selected controls.txt','text/plain')
-function showSheet(key,filter=''){
- tab=key;$('find').value=filter
- const costing=tab==='Parts',printing=['STLs','Plates'].includes(tab)
- $('pricing').hidden=$('refUpgrades').hidden=!costing
- $('printLinks').hidden=!printing
- $('refDock').hidden=!costing&&!printing
+function showSheet(key,trial=false){
+ tab=key;trialOnly=trial;$('find').value=''
+ const buying=tab==='Parts',plates=tab==='Plates',printing=plates||tab==='STLs'
+ const small=trial&&(buying||plates)
+ $('scope').hidden=tab==='STLs'
+ $('justTrial').setAttribute('aria-pressed',trial)
+ $('wholeBuild').setAttribute('aria-pressed',!trial)
+ $('pricing').hidden=!buying||small
+ $('refUpgrades').hidden=!buying
+ $('trialBuy').hidden=!buying||!small
+ $('trialLinks').hidden=!plates||!small
+ $('printHelp').hidden=!plates
+ $('printLinks').hidden=!printing||small
+ $('refDock').hidden=small||(!buying&&!printing)
  $('refDock').append($('setup'));$('refOptions').append($('options'))
  $('costLink').hidden=true
- txt('refTitle',({Parts:'Materials and costs',STLs:'Individual parts',Plates:'Print plates',Wiring:'Wire schedule',Lamps:'Lamp connections'})[tab])
+ txt('refTitle',({Parts:small?'What to buy for the trial':'Full panel parts & costs',STLs:'Individual parts',Plates:small?'Four trial prints':'Full panel prints',Wiring:trial?'Trial wiring':'Full wire schedule',Lamps:trial?'GUN lamp test':'All 21 lamps'})[tab])
  table()
  if(!$('references').open)$('references').showModal()
  $('references').scrollTop=0
 }
+$('justTrial').onclick=()=>showSheet(tab,true)
+$('wholeBuild').onclick=()=>showSheet(tab,false)
+$('gauge').onclick=()=>one('Print/Rig/00c - Slot gauge.stl')
+$('goTrial').onclick=()=>{$('references').close();instruction(0)}
 $('references').onclose=()=>{
  $('dock').append($('setup'));$('optionsDock').append($('options'));$('costLink').hidden=false
 }
 for(const b of document.querySelectorAll('[data-close]'))b.onclick=()=>b.closest('dialog').close()
-for(const b of $('tabs').children)b.onclick=()=>showSheet(b.dataset.tab)
+for(const b of $('tabs').children)b.onclick=()=>showSheet(b.dataset.tab,trialOnly)
 $('find').oninput=table
 $('clear').onclick=()=>{
  for(const r of [...items,...replacements.flatMap(({standard,gold})=>[standard,gold])]){r.owned=0;r.unitPrice=r.price}
@@ -238,6 +339,8 @@ function chooseArea(next){
  if(home)$('quickOptions').append($('upgrades'))
  else $('versions').before($('upgrades'))
  $('upgrades').open=false
+ $('wireBack').hidden=area!=='wires'||step<0
+ if(step>=0)txt('returnStep','← Back to step '+(step+1))
  $('drawer').scrollTop=0
 }
 for(const b of $('sections').children)b.onclick=()=>chooseArea(b.dataset.area)
@@ -297,8 +400,12 @@ function openSettings(id){
  box.querySelector('select')?.focus({preventScroll:true})
 }
 function trialDownload(){
- if(offline)$('starter').click()
- else location.href=$('starter').href
+ $('starter').click()
+}
+function downloadMonitor(){
+ const entries=['read_panel.py','DCS-BIOS map.csv','Position check.csv'].map(k=>'Electrical/'+k)
+ if(!entries.every(k=>files[k])){trialDownload();return}
+ save(zipSync(Object.fromEntries(entries.map(k=>[k,files[k]]))),'P05 DCS monitor.zip','application/zip')
 }
 function downloadFirmware(){
  const pack=Object.fromEntries(Object.entries(files).filter(([k])=>k.startsWith('Electrical/F4E_P05/')))
@@ -307,6 +414,11 @@ function downloadFirmware(){
 }
 const actions={
  trial:['Trial kit ↓',trialDownload],
+ supplies:['What to buy',()=>showSheet('Parts',true)],
+ firstPlates:['4 trial prints',()=>showSheet('Plates',true)],
+ materials:['Full parts list',()=>showSheet('Parts')],
+ railGauge:['00c gauge ↓',()=>one('Print/Rig/00c - Slot gauge.stl')],
+ stack:['Dry fit',()=>{chooseView('Exploded');toModel()}],
  options:['Switch options',()=>openSettings('upgrades')],
  trialWires:['Trial wires',()=>openWires(0)],
  wires:['Wire checklist',()=>openWires(1)],
@@ -317,13 +429,18 @@ const actions={
  lamps:['Lamp table',()=>showSheet('Lamps')],
  calibration:['ADC sheet ↓',()=>one('Electrical/ADC calibration.csv')],
  positions:['Check sheet ↓',()=>one('Electrical/Position check.csv')],
- monitor:['Read monitor ↓',()=>one('Electrical/read_panel.py')]
+ monitor:['DCS monitor ZIP ↓',downloadMonitor]
 }
 function instruction(i,move=true){
  const panel=$('step')
  step=i;$('start').hidden=i>=0;panel.hidden=i<0;panel.replaceChildren()
  chooseArea('build')
- if(i<0){overview();if(original)$('backView').click();return}
+ if(i<0){
+  overview()
+  if(original)$('backView').click()
+  if(move&&matchMedia('(max-width:920px)').matches)$('sections').scrollIntoView({block:'start'})
+  return
+ }
  const s=steps[i]
  if(move){
   progress.last=i;storeProgress()
@@ -333,22 +450,13 @@ function instruction(i,move=true){
  action(top,'‹ All steps',()=>instruction(-1))
  element(top,'small','Step '+(i+1)+' / '+steps.length)
  element(panel,'h2',s.name)
+ if(i===0)element(panel,'p','Steps 1–5 use only the trial kit. Wait to buy the remaining parts until both controls pass.','hint')
  element(panel,'p',s.need)
  if(i<3)element(panel,'p').id='sampleChoice'
- if(i===0){
-  const sample=element(panel,'details')
-  element(sample,'summary','What to gather for the trial')
-  element(sample,'p','Use these quantities for one key and one selector. The BOM covers the whole panel.')
-  element(sample,'ul').id='trialList'
-  element(sample,'p','Add black and natural PETG, solid 22 AWG wire, safety glasses, spring-steel cutters, a stripper, a meter, a file, an M3 tap, pliers, hex keys and a caliper.')
- }
  refreshSamples()
  const tools=element(panel,'div',undefined,'actions')
- for(const code of s.files||[]){
-  const plate=d.plates.find(r=>r[1].startsWith(code+' '))
-  const file=plate?'Plates/'+plate[0]+'/'+plate[1]:d.trialPlates.find(k=>k.startsWith('First build/'+code+' '))
-  action(tools,code+' · 3MF ↓',()=>one(file))
- }
+ if(i===0)action(tools,...actions.supplies)
+ for(const code of s.files||[])action(tools,code+' · 3MF ↓',()=>one(platePath(code)))
  for(const a of s.actions||[])action(tools,...actions[a])
  if(s.art)action(tools,'View diagram',()=>drawing(s.art))
  const guide=element(tools,'a','Guide p. '+s.page+' ↗','btn')
@@ -368,21 +476,24 @@ function instruction(i,move=true){
  action(controls,'Show part',()=>{chooseView(s.view);toModel()})
  action(controls,i===steps.length-1?'Review steps':'Next →',()=>instruction(i+1===steps.length?-1:i+1),'primary')
 }
+$('returnStep').onclick=()=>{
+ chooseArea('build')
+ if(matchMedia('(max-width:920px)').matches)$('step').scrollIntoView({block:'start'})
+}
 function openWires(index){
  $('wireSet').selectedIndex=index;$('wireFind').value='';listWires();chooseArea('wires')
+ if(matchMedia('(max-width:920px)').matches)$('sections').scrollIntoView({block:'start'})
 }
 function listWires(){
  const which=$('wireSet').selectedIndex,query=$('wireFind').value.trim().toLowerCase()
- const subsets=[r=>d.trial.includes(r[0]),()=>true,r=>/^LED sink$|^Limited \+$/.test(r[2])]
- const data=d.wires.filter(subsets[which])
- const phase=([id])=>['W001','W002'].includes(id)?1:which===0&&/^W(08[4-6]|10[89]|11[01])$/.test(id)?2:0
- data.sort((a,b)=>phase(a)-phase(b))
+ const data=orderedWires(which)
  const list=$('wireList')
  list.replaceChildren()
  function countWires(){txt('wireProgress',data.filter(r=>progress.wires.includes(r[0])).length+' / '+data.length+' connections checked')}
  for(const r of data.filter(r=>r.join(' ').toLowerCase().includes(query))){
   const [id,name,role,a,b,mm]=r
   if(!query&&id==='W001')element(list,'h3','After checking isolation, connect power leads')
+  if(!query&&which===0&&id==='W030')element(list,'h3','First fit 2.2 kΩ resistors across E1–F1 and E7–F7')
   if(!query&&which===0&&id==='W084')element(list,'h3','After testing GUN, unplug USB to add DELIVERY')
   const label=element(list,'label',undefined,'check'),tick=element(label,'input')
   tick.type='checkbox';tick.checked=progress.wires.includes(id)
@@ -409,7 +520,10 @@ function drawing(name){
 document.addEventListener('click',e=>{
  const b=e.target.closest('button')
  if(!b)return
- if(b.dataset.sheet)showSheet(b.dataset.sheet)
+ if(b.dataset.sheet){
+  const starting=step<0?!progress.steps[4]:step<5
+  showSheet(b.dataset.sheet,b.hasAttribute('data-trial-only')||(b.hasAttribute('data-start')&&starting))
+ }
  if(b.dataset.art)drawing(b.dataset.art)
  if(b.dataset.view)chooseView(b.dataset.view)
  if(b.hasAttribute('data-trial'))trialDownload()
@@ -445,7 +559,7 @@ function restore(){
  chooseView(modes.includes(name)?name:steps[step]?.view??view,state.has('separation')?Math.min(100,number(state.get('separation'))):undefined,false)
  incomingPose=state.get('camera')?.split(',').map(Number)
  applyCamera(incomingPose)
- if(!state.has('area')&&state.has('tab'))showSheet(tab)
+ if(!state.has('area')&&state.has('tab'))showSheet(tab,state.get('trial')==='1')
  if(state.get('options')==='1')openSettings('upgrades')
 }
 
@@ -827,12 +941,16 @@ async function start(){
   txt('loading','3D unavailable · Reload to retry')
   txt('status','The BOM, trial kit and individual print files remain available.')
   txt('kit','Selected build unavailable')
+  $('starter').onclick=null
+  if(pendingTrial)trialDownload()
+  txt('starter','Standard trial ZIP ↓')
   for(const id of ['views','zoom','shortcuts','switches'])$(id).hidden=true
   $('explode').parentElement.hidden=true
   return
  }
  bundle.remove();$('loading').remove();$('poster').remove()
  $('kit').disabled=false
+ if(pendingTrial){txt('starter','Trial kit · 45 g ↓');trialDownload()}
  try{viewer()}catch(err){
  console.warn('3D unavailable',err)
  const img=new Image();img.alt='P05 front proof';img.src=URL.createObjectURL(new Blob([files['Artwork/Front proof.svg']],{type:'image/svg+xml'}))
