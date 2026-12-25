@@ -1,0 +1,44 @@
+﻿ID,Circuit,Role,End 1,End 2,Rough length mm incl loop
+W001,Logic feed,5V,Mega 5V,A1,170
+W002,Returns,GND,Mega GND,A24,200
+W003,Bus link,5V,B1,A2,24
+W004,Bus link,5V,B2,A3,24
+W005,Bus link,5V,B3,A4,24
+W006,Bus link,5V,B4,A5,24
+W007,Bus link,5V,B5,A6,24
+W008,Bus link,5V,B6,A7,24
+W009,Bus link,5V,B7,A8,24
+W010,Bus link,5V,B8,A9,24
+W011,Bus link,5V,B9,A10,24
+W012,Bus link,5V,B10,A11,24
+W013,Bus link,5V,B11,A12,24
+W014,Bus link,5V,B12,A13,24
+W015,Bus link,5V,B13,A14,24
+W016,Bus link,5V,B14,A15,24
+W017,Bus link,5V,B15,A16,24
+W018,Bus link,5V,B16,A17,24
+W019,Bus link,5V,B17,A18,24
+W020,Bus link,5V,B18,A19,24
+W021,Bus link,5V,B19,A20,24
+W022,Bus link,5V,B20,A21,24
+W023,Bus link,GND,B24,A25,24
+W024,Bus link,GND,B25,A26,24
+W025,Bus link,GND,B26,A27,24
+W026,Bus link,GND,B27,A28,24
+W027,Bus link,GND,B28,A29,24
+W028,Bus link,GND,B29,A30,24
+W029,Bus link,GND,B30,A31,24
+W030,GUN green,LED sink,GUN green short leg,Mega D22,270
+W031,GUN green,Limited +,J1,GUN green long leg,270
+W042,GUN yellow,LED sink,GUN yellow short leg,Mega D28,270
+W043,GUN yellow,Limited +,J7,GUN yellow long leg,270
+W084,DELIVERY,ADC,DELIVERY wiper,Mega A4,250
+W085,DELIVERY,5V,C5,DELIVERY CW end,250
+W086,DELIVERY,GND,DELIVERY CCW end,D25,250
+W096,GUN,Push NO,GUN diagonal A,Mega D7,275
+W097,GUN,GND,GUN diagonal B,E26,275
+W108,T1 black top,Push NO,T1 black top diagonal A,Mega D15,300
+W109,T1 black top,GND,T1 black top diagonal B,E28,300
+W110,T2 black bottom,Push NO,T2 black bottom diagonal A,Mega D44,300
+W111,T2 black bottom,GND,T2 black bottom diagonal B,C29,300
+W125,Remove for DCS,Bench only,D31,Mega D21,180

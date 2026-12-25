@@ -1,0 +1,17 @@
+﻿Printer,File,Pieces,Width mm,Depth mm,Height mm,Contents
+Trial,01 Trial 1.3mf,2,126.0,54.0,8.4,1 × 00 - Mode and key trial / 1 × 00 - Spring gauge
+Shared,02 Face 1.3mf,2,233.0,231.0,3.0,1 × M - No-solder main / 1 × L - Missile indicators
+Shared,03 Face 2.3mf,3,192.0,149.0,3.0,1 × U - Flight instruments and arming / 1 × B - Aircraft weapons release unit / 1 × S - 50579 station group
+Shared,04 Knob 1.3mf,8,232.16,72.04,18.6,1 × M - Jett grip / 1 × M - Mode grip / 1 × B - Interval dial / 1 × B - Quantity dial / 1 × M - WPN SEL / 1 × U - Brightness / 1 × S - Dimmer / 1 × U - Fuze
+Shared,05 Small solid 1.3mf,30,241.8,77.85,14.8,1 × M - CL TK well / 2 × M - Wide thrust ring / 1 × M - Mode button / 1 × M - Jett button / 2 × L - HEAT well / 2 × L - RDR well / 9 × K5 - LED seat / 6 × K1 - Bezel / 6 × K2 - Shuttle
+Shared,06 Clear 1.3mf,17,242.94,40.33,1.0,1 × M - CL TK diffuser / 4 × L - Split diffuser / 12 × K4 - Lens
+Shared,07 Detents 1.3mf,10,230.74,66.13,4.6,1 × A4 DELIVERY - Rotor / 1 × A6 JETT - Rotor / 1 × A5 WPN SEL - Rotor / 1 × A7 QTY - Rotor / 1 × A3 ARM - Spring / 1 × A4 DELIVERY - Spring / 1 × A6 JETT - Spring / 1 × A3 ARM - Rotor / 1 × A5 WPN SEL - Spring / 1 × A7 QTY - Spring
+H2C,08 Structural 1.3mf,1,235.4,267.4,5.0,1 × C - One-piece carrier P05
+U1,09 Structural 1.3mf,6,241.4,221.4,5.0,1 × C3 - Right P05 / 1 × C1 - Upper left P05 / 4 × J - Splice
+U1,10 Structural 2.3mf,1,123.2,114.2,5.0,1 × C2 - Lower left P05
+Shared,11 Structural 1.3mf,10,237.0,156.8,54.0,1 × R - Adjustable plate / 1 × 00c - Slot gauge / 4 × E5 - 12 mm collar / 4 × E5 - 54 mm collar
+Shared,12 Structural 2.3mf,1,200.0,134.0,7.0,1 × E5 - USB tray
+Shared,13 Shell 1.3mf,1,121.72,178.7,76.95,1 × D1 - 70 mm Top left P05
+Shared,14 Shell 2.3mf,2,120.7,215.43,76.95,1 × D3 - 70 mm Top right P05 / 1 × D4 - 70 mm Lower right P05
+Shared,15 Shell 3.3mf,1,121.71,86.72,76.95,1 × D2 - 70 mm Lower left P05
+Shared,16 Sockets 1.3mf,43,243.45,41.78,9.0,6 × K3 - Spring seat / 4 × S - Toggle socket / 4 × T - Center switch / 21 × L - LED socket / 8 × P - Pot socket

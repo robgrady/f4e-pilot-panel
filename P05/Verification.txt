@@ -1,0 +1,14 @@
+F-4E pilot controls   /   P05   /   Simulator prototype
+
+Digital checks
+- All 56 individual STL meshes are closed positive-volume single bodies. Grouped 3MF files use millimeters. The 16 main plates include two alternative carrier routes. The three First build plates are optional subsets.
+- OrcaSlicer 2.4.2 produced toolpaths at 0.20 mm for the 56 individual files, 16 main plates and three trial subsets using test profiles. See Slice checks.csv in the three directories for settings, hashes and estimated material. The estimates use PETG at 1.27 g/cm3 without purge or waste. The optional two-color inlays require nozzle and purge settings from the actual printer and are separate from this test.
+- The nominal static assembly check included 135 objects across both carrier variants. The two carrier choices were excluded from comparisons with each other. No interference over 0.001 cubic millimeters appeared among 358 candidate pairs. The model uses approximations for boards, switch and potentiometer bodies, shaft hardware, push rods and locating tabs. Wiring, connectors on the board, fitted leads, fasteners, adhesive, extrusion, material flex and manufacturing tolerances are outside the check. The viewer uses illustrative colors and simplified hardware.
+- Each printed detent rotor was checked at its indexed angles against its stationary spring. Printed flex force, wear, real clearance and torque require tests. Complete the first build before printing the enclosure.
+- The Mega 2560 sketch compiled with simulator inputs disabled. Simulation of the controller code also exercised input handling with it enabled. Checks included 45 positions, 40 adjacent boundaries, reconnects, 21 lamps, and early push handling. These tests used simulated pin readings and messages.
+- The budget uses estimated USD purchase-unit prices. Multiple suppliers can put delivered cost over $200. Assign actual stock, prices and shipping before purchase.
+
+Outstanding physical and simulator checks
+- Test cut spring segments and contact force in each actual socket, especially the toggle blade. Use USB disconnected and a meter before power-up. No socket or switch retention has been proven on a physical print.
+- Check clearances, shaft travel, LED brightness, wire bends, USB access, rail fasteners and static support on the actual rig. Check after repeated operation.
+- Compare exported positions and lamps with the installed DCS-BIOS implementation. Validate the observed maps and calibrate before enabling input transmission. No live DCS session, H2C or U1 print, or physical rig test has been performed.

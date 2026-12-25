@@ -1,4 +1,4 @@
-feedback('panel','./',()=>{
+feedback('panel','Panel viewer.html',()=>{
  const desc=tab==='wires' ? [zone,wire,side].filter(Boolean).join(' / ') :
             tab==='build' ? 'Step '+(step+1)+' · '+steps[step][1] : plans[mode].title
  return {label:'Pilot panel',details:desc+($('spread').disabled?'':' · '+Math.round(phase*100)+'% separated'),

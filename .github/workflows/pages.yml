@@ -22,7 +22,9 @@ jobs:
         run: |
           g++ -std=c++17 -ISource/test -IWorkshop/Bench/DriverCheck Source/test/qa.cpp -o "$RUNNER_TEMP/testfirm"
           "$RUNNER_TEMP/testfirm"
-      - name: Check links and print files, then assemble workshop downloads
+      - name: Install locked viewer build dependencies
+        run: npm --prefix Source ci --ignore-scripts --no-audit --no-fund
+      - name: Check links, P05 orders and print files, then assemble workshop downloads
         run: python3 tools/site.py
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         with:

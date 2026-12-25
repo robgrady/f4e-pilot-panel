@@ -1,0 +1,126 @@
+﻿ID,Circuit,Role,End 1,End 2,Rough length mm incl loop
+W001,Logic feed,5V,Mega 5V,A1,170
+W002,Returns,GND,Mega GND,A24,200
+W003,Bus link,5V,B1,A2,24
+W004,Bus link,5V,B2,A3,24
+W005,Bus link,5V,B3,A4,24
+W006,Bus link,5V,B4,A5,24
+W007,Bus link,5V,B5,A6,24
+W008,Bus link,5V,B6,A7,24
+W009,Bus link,5V,B7,A8,24
+W010,Bus link,5V,B8,A9,24
+W011,Bus link,5V,B9,A10,24
+W012,Bus link,5V,B10,A11,24
+W013,Bus link,5V,B11,A12,24
+W014,Bus link,5V,B12,A13,24
+W015,Bus link,5V,B13,A14,24
+W016,Bus link,5V,B14,A15,24
+W017,Bus link,5V,B15,A16,24
+W018,Bus link,5V,B16,A17,24
+W019,Bus link,5V,B17,A18,24
+W020,Bus link,5V,B18,A19,24
+W021,Bus link,5V,B19,A20,24
+W022,Bus link,5V,B20,A21,24
+W023,Bus link,GND,B24,A25,24
+W024,Bus link,GND,B25,A26,24
+W025,Bus link,GND,B26,A27,24
+W026,Bus link,GND,B27,A28,24
+W027,Bus link,GND,B28,A29,24
+W028,Bus link,GND,B29,A30,24
+W029,Bus link,GND,B30,A31,24
+W030,GUN green,LED sink,GUN green short leg,Mega D22,270
+W031,GUN green,Limited +,J1,GUN green long leg,270
+W032,LO green,LED sink,LO green short leg,Mega D23,270
+W033,LO green,Limited +,J2,LO green long leg,270
+W034,LI green,LED sink,LI green short leg,Mega D24,270
+W035,LI green,Limited +,J3,LI green long leg,270
+W036,CTR green,LED sink,CTR green short leg,Mega D25,270
+W037,CTR green,Limited +,J4,CTR green long leg,270
+W038,RI green,LED sink,RI green short leg,Mega D26,270
+W039,RI green,Limited +,J5,RI green long leg,270
+W040,RO green,LED sink,RO green short leg,Mega D27,270
+W041,RO green,Limited +,J6,RO green long leg,270
+W042,GUN yellow,LED sink,GUN yellow short leg,Mega D28,270
+W043,GUN yellow,Limited +,J7,GUN yellow long leg,270
+W044,LO yellow,LED sink,LO yellow short leg,Mega D29,270
+W045,LO yellow,Limited +,J8,LO yellow long leg,270
+W046,LI yellow,LED sink,LI yellow short leg,Mega D30,270
+W047,LI yellow,Limited +,J9,LI yellow long leg,270
+W048,CTR yellow,LED sink,CTR yellow short leg,Mega D31,270
+W049,CTR yellow,Limited +,J10,CTR yellow long leg,270
+W050,RI yellow,LED sink,RI yellow short leg,Mega D32,270
+W051,RI yellow,Limited +,J11,RI yellow long leg,270
+W052,RO yellow,LED sink,RO yellow short leg,Mega D33,270
+W053,RO yellow,Limited +,J12,RO yellow long leg,270
+W054,HEAT L left,LED sink,HEAT L left short leg,Mega D34,300
+W055,HEAT L left,Limited +,J13,HEAT L left long leg,300
+W056,HEAT L right,LED sink,HEAT L right short leg,Mega D35,300
+W057,HEAT L right,Limited +,J14,HEAT L right long leg,300
+W058,RDR L upper,LED sink,RDR L upper short leg,Mega D36,300
+W059,RDR L upper,Limited +,J15,RDR L upper long leg,300
+W060,RDR L lower,LED sink,RDR L lower short leg,Mega D37,300
+W061,RDR L lower,Limited +,J16,RDR L lower long leg,300
+W062,RDR R upper,LED sink,RDR R upper short leg,Mega D38,300
+W063,RDR R upper,Limited +,J17,RDR R upper long leg,300
+W064,RDR R lower,LED sink,RDR R lower short leg,Mega D39,300
+W065,RDR R lower,Limited +,J18,RDR R lower long leg,300
+W066,HEAT R left,LED sink,HEAT R left short leg,Mega D40,300
+W067,HEAT R left,Limited +,J19,HEAT R left long leg,300
+W068,HEAT R right,LED sink,HEAT R right short leg,Mega D41,300
+W069,HEAT R right,Limited +,J20,HEAT R right long leg,300
+W070,CL TK whole lens,LED sink,CL TK whole lens short leg,Mega D42,300
+W071,CL TK whole lens,Limited +,J21,CL TK whole lens long leg,300
+W072,FLT INST,ADC,FLT INST wiper,Mega A0,370
+W073,FLT INST,5V,C1,FLT INST CW end,370
+W074,FLT INST,GND,FLT INST CCW end,C24,370
+W075,DIM,ADC,DIM wiper,Mega A1,250
+W076,DIM,5V,C2,DIM CW end,250
+W077,DIM,GND,DIM CCW end,D24,250
+W078,INTRVL trim,ADC,INTRVL trim wiper,Mega A2,250
+W079,INTRVL trim,5V,C3,INTRVL trim CW end,250
+W080,INTRVL trim,GND,INTRVL trim CCW end,E24,250
+W081,ARM,ADC,ARM wiper,Mega A3,315
+W082,ARM,5V,C4,ARM CW end,315
+W083,ARM,GND,ARM CCW end,C25,315
+W084,DELIVERY,ADC,DELIVERY wiper,Mega A4,250
+W085,DELIVERY,5V,C5,DELIVERY CW end,250
+W086,DELIVERY,GND,DELIVERY CCW end,D25,250
+W087,WPN SEL,ADC,WPN SEL wiper,Mega A5,250
+W088,WPN SEL,5V,C6,WPN SEL CW end,250
+W089,WPN SEL,GND,WPN SEL CCW end,E25,250
+W090,JETT,ADC,JETT wiper,Mega A6,315
+W091,JETT,5V,C7,JETT CW end,315
+W092,JETT,GND,JETT CCW end,C26,315
+W093,QTY,ADC,QTY wiper,Mega A7,250
+W094,QTY,5V,C8,QTY CW end,250
+W095,QTY,GND,QTY CCW end,D26,250
+W096,GUN,Push NO,GUN diagonal A,Mega D7,275
+W097,GUN,GND,GUN diagonal B,E26,275
+W098,LO,Push NO,LO diagonal A,Mega D8,275
+W099,LO,GND,LO diagonal B,C27,275
+W100,LI,Push NO,LI diagonal A,Mega D9,275
+W101,LI,GND,LI diagonal B,D27,275
+W102,CTR,Push NO,CTR diagonal A,Mega D10,275
+W103,CTR,GND,CTR diagonal B,E27,275
+W104,RI,Push NO,RI diagonal A,Mega D11,275
+W105,RI,GND,RI diagonal B,C28,275
+W106,RO,Push NO,RO diagonal A,Mega D12,275
+W107,RO,GND,RO diagonal B,D28,275
+W108,T1 black top,Push NO,T1 black top diagonal A,Mega D15,300
+W109,T1 black top,GND,T1 black top diagonal B,E28,300
+W110,T2 black bottom,Push NO,T2 black bottom diagonal A,Mega D44,300
+W111,T2 black bottom,GND,T2 black bottom diagonal B,C29,300
+W112,T3 red top,Push NO,T3 red top diagonal A,Mega D14,300
+W113,T3 red top,GND,T3 red top diagonal B,D29,300
+W114,T4 red bottom,Push NO,T4 red bottom diagonal A,Mega D43,300
+W115,T4 red bottom,GND,T4 red bottom diagonal B,E29,300
+W116,MASTER,GND,MASTER common,C30,285
+W117,MASTER,Toggle,MASTER ARM,Mega D16,285
+W118,INTLK,GND,INTLK common,D30,285
+W119,INTLK,Toggle,INTLK IN,Mega D17,285
+W120,Multiplier,GND,Multiplier common,E30,285
+W121,Multiplier,Toggle,Multiplier X10,Mega D18,285
+W122,Radar,GND,Radar common,C31,285
+W123,Radar,Toggle,Radar OFF,Mega D19,285
+W124,Radar,Toggle,Radar CW ON,Mega D20,285
+W125,Remove for DCS,Bench only,D31,Mega D21,180

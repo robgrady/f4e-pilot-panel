@@ -1,0 +1,48 @@
+﻿Pin,Role,Control,Destination,DCS-BIOS ID
+5V,Supply,USB power,A1,
+GND,Return,Logic common,A24,
+A0,ADC,FLT INST,FLT INST wiper,PLT_INT_LIGHT_INSTRUMENT_BRIGHTNESS
+A1,ADC,DIM,DIM wiper,PLT_WPN_PANEL_DIM
+A2,ADC,INTRVL trim,INTRVL trim wiper,PLT_WPN_BOMB_INTERVAL
+A3,ADC,ARM,ARM wiper,PLT_WPN_FUZE_ARM
+A4,ADC,DELIVERY,DELIVERY wiper,PLT_WPN_DELIVERY_MODE
+A5,ADC,WPN SEL,WPN SEL wiper,PLT_WPN_WEAPON_SELECT
+A6,ADC,JETT,JETT wiper,PLT_WEAPON_JETTISON_SELECT
+A7,ADC,QTY,QTY wiper,PLT_WPN_BOMB_QUANTITY
+D7,Push NO,GUN,GUN diagonal A,PLT_WPN_GUN_ARM
+D8,Push NO,LO,LO diagonal A,PLT_WPN_LO_ARM
+D9,Push NO,LI,LI diagonal A,PLT_WPN_LI_ARM
+D10,Push NO,CTR,CTR diagonal A,PLT_WPN_CENTER_ARM
+D11,Push NO,RI,RI diagonal A,PLT_WPN_RI_ARM
+D12,Push NO,RO,RO diagonal A,PLT_WPN_RO_ARM
+D14,Push NO,T3 red top,T3 red top diagonal A,PLT_WPN_JETTISON_PUSH
+D15,Push NO,T1 black top,T1 black top diagonal A,LOCAL_LAMP_TEST
+D16,Toggle,MASTER,MASTER ARM,PLT_WPN_MASTER_ARM
+D17,Toggle,INTLK,INTLK IN,PLT_WPN_INTERLOCK
+D18,Toggle,Multiplier,Multiplier X10,PLT_WPN_BOMB_INTERVAL_MULTIPLIER
+D19,Toggle,Radar,Radar OFF,PLT_WPN_RADAR_MISSILE_CW
+D20,Toggle,Radar,Radar CW ON,PLT_WPN_RADAR_MISSILE_CW
+D21,Bench only,Remove for DCS,D31,
+D22,LED sink,GUN green,GUN green short leg,PLT_WPN_GUN_SELECTED
+D23,LED sink,LO green,LO green short leg,PLT_WPN_LO_SELECTED
+D24,LED sink,LI green,LI green short leg,PLT_WPN_LI_SELECTED
+D25,LED sink,CTR green,CTR green short leg,PLT_WPN_CENTER_SELECTED
+D26,LED sink,RI green,RI green short leg,PLT_WPN_RI_SELECTED
+D27,LED sink,RO green,RO green short leg,PLT_WPN_RO_SELECTED
+D28,LED sink,GUN yellow,GUN yellow short leg,PLT_WPN_GUN_ARMED
+D29,LED sink,LO yellow,LO yellow short leg,PLT_WPN_LO_ARMED
+D30,LED sink,LI yellow,LI yellow short leg,PLT_WPN_LI_ARMED
+D31,LED sink,CTR yellow,CTR yellow short leg,PLT_WPN_CENTER_ARMED
+D32,LED sink,RI yellow,RI yellow short leg,PLT_WPN_RI_ARMED
+D33,LED sink,RO yellow,RO yellow short leg,PLT_WPN_RO_ARMED
+D34,LED sink,HEAT L left,HEAT L left short leg,PLT_WPN_HEAT_LO
+D35,LED sink,HEAT L right,HEAT L right short leg,PLT_WPN_HEAT_LI
+D36,LED sink,RDR L upper,RDR L upper short leg,PLT_WPN_RADAR_TL
+D37,LED sink,RDR L lower,RDR L lower short leg,PLT_WPN_RADAR_BL
+D38,LED sink,RDR R upper,RDR R upper short leg,PLT_WPN_RADAR_TR
+D39,LED sink,RDR R lower,RDR R lower short leg,PLT_WPN_RADAR_BR
+D40,LED sink,HEAT R left,HEAT R left short leg,PLT_WPN_HEAT_RI
+D41,LED sink,HEAT R right,HEAT R right short leg,PLT_WPN_HEAT_RO
+D42,LED sink,CL TK whole lens,CL TK whole lens short leg,PLT_WPN_CL_TANK_ABOARD
+D43,Push NO,T4 red bottom,T4 red bottom diagonal A,PLT_WPN_JETTISON_PUSH
+D44,Push NO,T2 black bottom,T2 black bottom diagonal A,LOCAL_LAMP_TEST

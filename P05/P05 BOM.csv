@@ -1,0 +1,39 @@
+﻿Group,Part,Unit,H2C qty,U1 qty,USD per unit,H2C USD,U1 USD,Basis,Source,Link,Notes
+Print,"Black PETG, 1.75 mm",1 kg,2,2,13.99,27.98,27.98,Listing,ELEGOO,https://us.elegoo.com/collections/materials/products/petg-pro-filament-1-75mm-colored-1kg,Two 1 kg spools allow for tests and waste.
+Print,Natural PETG sample,50 g,1,1,3.69,3.69,3.69,Listing,Atomic,https://atomicfilament.com/products/sample-coil-crystal-clear-petg-pro,K4 lenses and diffusers. Check sample stock.
+Control,Mega 2560 R3 with USB cable,each,1,1,19.95,19.95,19.95,Listing,ZYLtech,https://www.zyltech.com/zyltech-mega-2560-r3-board-atmega16u2-atmega2560-for-arduino-w-free-usb-cable/,"ATmega2560, 5 V, USB-B. Check the included 20 inch cable reaches."
+Control,Bourns PDB181-K420K-103B,each,8,8,2.08,16.64,16.64,Listing,DigiKey,https://www.digikey.com/en/products/detail/bourns-inc/PDB181-K420K-103B/2564744,Three trims plus five rotary sensors. P sockets fit PC pins. Nut and washer supplied.
+Control,B3F-1000,each,10,10,0.299,2.99,2.99,Listing,DigiKey,https://www.digikey.com/en/products/detail/aratas-america-llc/B3F-1000/33150,6 station keys and 4 center switches. Ten-piece rate.
+Control,A-4567 SPDT ON-ON,each,3,3,0.47,1.41,1.41,Listing,Tayda,https://www.taydaelectronics.com/mini-toggle-switch-spdt-on-on.html,"Master, interlock, multiplier. Check M6 nuts included."
+Control,A-5108 SPDT ON-OFF-ON,each,1,1,0.47,0.47,0.47,Listing,Tayda,https://www.taydaelectronics.com/mini-toggle-switch-spdt-on-off-on.html,Radar only. Maintained center off.
+Lamps,Kingbright WP710A10SGD,each,6,6,0.27,1.62,1.62,P04 estimate,DigiKey,https://www.digikey.com/en/products/detail/kingbright/WP710A10SGD/3084199,"Green, station upper. 3 mm diffused."
+Lamps,Kingbright WP710A10YD,each,6,6,0.26,1.56,1.56,P04 estimate,DigiKey,https://www.digikey.com/en/products/detail/kingbright/WP710A10YD/2769824,"Yellow, station lower. 3 mm diffused."
+Lamps,Kingbright WP710A10QBD/D,each,9,9,0.45,4.05,4.05,P04 estimate,DigiKey,https://www.digikey.com/en/products/detail/kingbright/WP710A10QBD-D/20381499,"Blue, HEAT, RDR and center tank. 3 mm diffused."
+Lamps,Stackpole CF14JT2K20,each,25,25,0.027,0.68,0.68,Listing,DigiKey,https://www.digikey.com/en/products/detail/stackpole-electronics-inc/CF14JT2K20/1741321,"21 fitted plus 4 spares. 2.2 kΩ axial, 1/4 W, 5%."
+Wiring,830 point solderless board,each,1,1,2.49,2.49,2.49,Listing,Tayda,https://www.taydaelectronics.com/hardware-tools/breadboards/830-point-solder-less-plug-in-breadboard.html,165 × 55 mm. Use numbered matrix only.
+Wiring,Adafruit 6107 spring strips,bag,1,1,2.95,2.95,2.95,Listing,DigiKey,https://www.digikey.com/en/products/detail/adafruit-industries-llc/6107/25981343,100 five-contact rows. Cut 59 rows into 118 isolated two-contact pairs.
+Wiring,"Red solid 22 AWG, 100 ft",roll,1,1,10.95,10.95,10.95,Listing,Jameco,https://www.jameco.com/z/782201-RD005-JVP-Jameco-ValuePro-22-AWG-Red-Solid-Tinned-Copper-Hook-Up-Wire-100-Feet_36856.html,Solid tinned copper. Label both ends before fitting.
+Wiring,"Black solid 22 AWG, 100 ft",roll,1,1,10.95,10.95,10.95,Listing,Jameco,https://www.jameco.com/z/782201-BK005-JVP-Jameco-ValuePro-22-AWG-Black-Solid-Tinned-Copper-Hook-Up-Wire-100-Feet_36792.html,Solid tinned copper. Label both ends before fitting.
+Hardware,Ø3 × 18 mm smooth pins,each,6,6,1,6.0,6.0,Allowance,Local,,Three per center button. Check sliding fit.
+Hardware,M3 × 4 mm cup point screws,each,8,8,0.5,4.0,4.0,Allowance,Local,,Thread each knob pilot with an M3 tap.
+Hardware,M3 × 12 pan head screws,each,17,17,0.22,3.74,3.74,Allowance,Local,,Face sections to carrier. Use small heads.
+Hardware,M3 compact hex nuts,each,17,17,0.15,2.55,2.55,Allowance,Local,,Rear of carrier.
+Mount,"M5 × 100 flat socket, 90°",each,4,4,2.2,8.8,8.8,Listing,Bolt Depot,https://boltdepot.com/Product-Details?Category=Socket_screws&Drive_type=Allen&F_Grade=Class_12.9&F_Length=100mm&F_Material=Alloy_steel&F_Thread_pitch=0.8mm&Head_style=Flat&Knurled=&Plating=&Units=Metric,"Item 19027. Check 100 mm overall length, counterbore fit and thread reach."
+Mount,M5 locknut and flat washer,pair,4,4,0.55,2.2,2.2,Allowance,Local,,Rear of R. Use 4 washers and 4 nuts.
+Mount,"M8 self-aligning T-nuts, series 40 slot 8 I-type",each,4,4,3.0,12.0,12.0,P04 estimate,MONSTERTECH,https://www.monster.tech/en/product/t-slot-nut/,"Series 40, slot 8 I-type. Confirm profile with gauge."
+Mount,"M8 socket head, trial length 18 mm",each,4,4,0.95,3.8,3.8,P04 estimate,MONSTERTECH,https://www.monster.tech/manuals/mtsim_winwing_airline_combat_panel_holder_manual_2.pdf#page=9,Trial length only. Confirm reach before tightening.
+Mount,"M8 washer, OD 16 mm",each,4,4,0.3,1.2,1.2,Allowance,Local,,One under each M8 head.
+Mount,"M4 × 16 flat screw, nut and washer",set,0,8,0.72,0.0,5.76,Allowance,Local,,"Split carrier only. Four J links, two fasteners each."
+Finish,Insulating tape and wire labels,set,1,1,5,5.0,5.0,Allowance,Local,,Close all dry socket backs and label 125 runs.
+Finish,Insulated foam mounting tape,roll,1,1,3,3.0,3.0,Allowance,Local,,Mega underlay and breadboard retention.
+Finish,Small cable ties,50 ties,1,1,3,3.0,3.0,Allowance,Local,,Cable restraint at the tray and USB port.
+Finish,PETG-compatible two-part adhesive,kit,1,1,6,6.0,6.0,Allowance,Local,,Use on fixed lands only. Keep away from contacts.
+Finish,"White and red paint, film",set,1,1,7,7.0,7.0,Allowance,Local,,Recess fill and lens masks. No extra spools required.
+Tool,Hard-wire cutters,each,1,1,19,19.0,19.0,Allowance,Local,,Rated for spring steel. Keep separate from electronics snips.
+Tool,22 AWG wire stripper,each,1,1,10,10.0,10.0,Allowance,Local,,For 0.64 mm solid core.
+Tool,Meter with probe leads,each,1,1,20,20.0,20.0,Allowance,Local,,"Resistance, voltage, diode and continuity checks."
+Tool,Safety glasses,each,1,1,4,4.0,4.0,Allowance,Local,,Wear for all cutting and deburring.
+Tool,"M3 tap, holder and deburring file",each,1,1,12,12.0,12.0,Allowance,Local,,Use a long-reach tap and hex key for deep grips. Test on an offcut.
+Tool,"Small pliers, hex and nut drivers",each,1,1,15,15.0,15.0,Allowance,Local,,For bends and metric assembly.
+Tool,Caliper,each,1,1,12,12.0,12.0,Allowance,Local,,"Check spring cuts, printed wells and clearances."
+Materials,Tools excluded,,,,,176.67,182.43

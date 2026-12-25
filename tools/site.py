@@ -1,4 +1,4 @@
-"""Validate workshop links and make the static Pages site with two downloads."""
+"""Validate the P04 and P05 workshops and assemble the static Pages site."""
 import csv
 import hashlib
 from html.parser import HTMLParser
@@ -7,12 +7,15 @@ import shutil
 from urllib.parse import unquote, urlsplit
 import zipfile
 
+import p05
+
 root = Path(__file__).resolve().parents[1]
 src = root / "Workshop"
 out = root / "dist"
 
 
 class Links(HTMLParser):
+    base = src
     def handle_starttag(self, tag, attrs):
         for key, value in attrs:
             if key not in ("href", "src") or not value:
@@ -21,7 +24,7 @@ class Links(HTMLParser):
             if url.scheme or not url.path:
                 continue
             p = (page.parent / unquote(url.path)).resolve()
-            assert p.is_relative_to(src) and p.is_file(), (page, value)
+            assert p.is_relative_to(self.base) and p.is_file(), (page, value)
 
 
 for page in src.rglob("*.html"):
@@ -39,7 +42,6 @@ if out.exists():
     raise SystemExit("Use a clean build folder. Move the existing dist folder before running again.")
 shutil.copytree(src, out, ignore=shutil.ignore_patterns(".*", "__pycache__", "*.pyc"))
 paths = sorted(f.relative_to(out) for f in out.rglob("*") if f.is_file())
-shutil.copyfile(out / "Panel viewer.html", out / "index.html")
 shop = [f for f in paths if f.parts[0] in {
     "Print", "Reference", "Rig firmware", "Schedules", "Start here.pdf", "Pad maps.pdf",
     "Quote request.txt", "Verification.txt"
@@ -54,3 +56,13 @@ for name, files in [("P04-Workshop", paths), ("P04-Shop", shop)]:
         assert not z.testzip() and len(z.namelist()) == len(files)
     print(archive.name, len(files), "files")
 
+
+p05.publish(out)
+
+# Accept public links in the offline P04 archive and resolve these locally on Pages.
+downloads = out / "Downloads.html"
+downloads.write_text(downloads.read_text().replace('href="' + p05.PUBLIC + '"', 'href="index.html"')
+                     .replace('href="' + p05.PUBLIC, 'href="'))
+Links.base = out
+for page in [out / "index.html", downloads, out / "Previous builds.html"]:
+    Links().feed(page.read_text(encoding="utf-8"))
