@@ -242,11 +242,9 @@ tr:hover td{background:#f5f8f7}.num{text-align:right;white-space:nowrap}.line{mi
  #references .actions button{padding:8px 9px}
 }
 @media(max-width:575px){
- header{position:relative}
- header nav{gap:4px}
+ header nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+ header nav a{text-align:center}
  header nav>*{padding:8px 6px!important;font-size:12px!important}
- header #feedback{position:absolute;top:13px;right:14px}
- header h1{margin-right:80px}
 }
 @media(max-width:374px){
  header nav>*{padding:7px 4px!important;font-size:11px!important}

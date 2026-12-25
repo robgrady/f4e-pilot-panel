@@ -543,6 +543,10 @@ function viewLink(){
 }
 let incomingPose
 function restore(){
+ if(location.hash==='#feedback'){
+  $('feedback').click()
+  return
+ }
  const state=new URLSearchParams(location.hash.slice(1))
  if(state.get('p05')!=='1')return
  original=null

@@ -64,5 +64,5 @@ downloads = out / "Downloads.html"
 downloads.write_text(downloads.read_text().replace('href="' + p05.PUBLIC + '"', 'href="index.html"')
                      .replace('href="' + p05.PUBLIC, 'href="'))
 Links.base = out
-for page in [out / "index.html", downloads, out / "Previous builds.html"]:
+for page in [out / "index.html", out / "contributors.html", downloads, out / "Previous builds.html"]:
     Links().feed(page.read_text(encoding="utf-8"))

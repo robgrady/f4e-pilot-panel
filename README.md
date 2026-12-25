@@ -28,6 +28,14 @@ Test a sample with USB disconnected before ordering a set. Gold applies to the i
 
 Extract the complete archive and open `F-4E Configurator.html`. The **Feedback** button creates a draft with a link to your current setup. Prices and inventory stay out of that link. Printed fit, spring retention, rail strength and operation in DCS still need physical or live testing.
 
+## [Contributors](https://robgrady.github.io/f4e-pilot-panel/contributors.html)
+
+- Des
+- Brian Aulbaugh
+- Rob Grady
+
+Spotted a mistake or found a way to make the build easier? [Send us your feedback](https://robgrady.github.io/f4e-pilot-panel/#feedback) to help the next builder. To join this list, include the name you’d like us to publish.
+
 ## P04 · Shop-assembled workshop
 
 [Open the interactive 3D panel](https://robgrady.github.io/f4e-pilot-panel/Panel%20viewer.html) · [Explore the LED driver](https://robgrady.github.io/f4e-pilot-panel/Driver%20viewer.html) · [Downloads](https://robgrady.github.io/f4e-pilot-panel/Downloads.html)

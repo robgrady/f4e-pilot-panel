@@ -143,9 +143,11 @@ def publish(out):
     (out / asset).write_bytes(payload)
     code = subprocess.check_output(['node', 'build.cjs'], cwd=SOURCE, text=True)
     template = (SOURCE / 'ui.html').read_text().replace('WORKSHOP_CSS', (SOURCE / 'workshop.css').read_text())
+    credits = (SOURCE / 'contributors.html').read_text()
     for name in ('front', 'exploded'):
         image = base64.b64encode((SOURCE / (name + '.webp')).read_bytes()).decode()
         template = template.replace(name.upper() + '_PREVIEW', image)
+        credits = credits.replace(f'src="{name}.webp"', f'src="data:image/webp;base64,{image}"')
     notice = '\n'.join(files['Licenses/' + f].decode() for f in ['Three.txt', 'fflate.txt'])
     template = template.replace('</head>', '<!-- ' + notice + ' --></head>')
     template = template.replace('>DATA</script>', '>' + json.dumps(data).replace('<', r'\u003c') + '</script>')
@@ -158,6 +160,7 @@ def publish(out):
     live = live.replace('>CODE</script>', '>' + code + '</script>')
     (out / 'index.html').write_text(live)
     (out / 'F-4E Configurator.html').write_text(live)
+    (out / 'contributors.html').write_text(credits)
 
     offline = template.replace('ASSET_URL', '').replace('>BINARY<', '>' + base64.b64encode(payload).decode() + '<')
     for filename in ('Panel viewer.html', 'Downloads.html', 'P05-Print.zip', 'P05-Workshop.zip'):
@@ -176,7 +179,8 @@ def publish(out):
     printing = {k: v for k, v in files.items() if k.startswith(('Print/', 'Plates/', 'Artwork/',
                 'First build/', 'Optional inlays/')) or k in ('Build guide.pdf', 'Verification.txt')}
     (out / 'P05-Print.zip').write_bytes(archive(printing))
-    workshop = files | {'Previous builds.html': previous, 'F-4E Configurator.html': offline.encode()}
+    workshop = files | {'Previous builds.html': previous, 'F-4E Configurator.html': offline.encode(),
+                        'contributors.html': credits.replace('href="index.html', 'href="F-4E Configurator.html').encode()}
     (out / 'P05-Workshop.zip').write_bytes(archive({'P05/' + k: v for k, v in workshop.items()}))
     print('P05 ZIP files verified. Trial, print and workshop member counts:',
           len(trial_files), len(printing), len(workshop))
