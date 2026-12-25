@@ -1,0 +1,37 @@
+#give{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex-shrink:0;border:1px solid #73c6ae;border-radius:8px;background:#a2efd5;color:#092e2b;cursor:pointer;font:650 13px/1.25 system-ui;padding:9px 12px;white-space:nowrap}
+#give svg{position:static;width:17px;height:17px}
+#give:hover{background:#bcffe7}
+.review-panel #give,.review-button #give,.review-selector #give{margin-left:auto;order:3}
+.review-panel nav,.review-button .actions,.review-selector .actions{margin-left:auto}
+.review-panel #give,.review-button #give,.review-selector #give{margin-left:0}
+#feedback{margin:auto;position:fixed;padding:23px;max-height:92dvh;width:min(516px,94vw);border:0;border-radius:15px;box-sizing:border-box;background:#fff;color:#193437;font:15px/1.44 system-ui;box-shadow:0 12px 60px #03262950;text-align:left}
+#feedback::backdrop{background:#031e2abd;backdrop-filter:blur(3px)}
+body:has(#feedback[open]){overflow:hidden}
+#feedback .fb-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;color:#176458;font-weight:650}
+#feedback #close{border:1px solid #c9d8d7;background:#fff;border-radius:50%;font:22px/1 Arial;width:32px;height:32px;padding:0;cursor:pointer}
+#feedback h2{font:700 clamp(20px,4vw,25px)/1.2 system-ui;color:#143841;letter-spacing:-.4px;margin:10px 0 16px}
+#feedback #attached{background:#e4f4ed;color:#164a40;border-left:3px solid #228174;padding:11px;font-size:14px;overflow-wrap:anywhere;margin:0 0 14px}
+#feedback #count{font:12px system-ui;color:#526578}
+#feedback textarea{display:block;box-sizing:border-box;background:#fff;color:#153341;font:16px/1.4 system-ui;padding:11px;border-radius:7px;border:1px solid #bccacb;width:100%;max-width:100%;margin:6px 0 12px;resize:vertical;min-height:90px}
+#feedback #reviewInfo,#feedback #hint{font:13px/1.48 system-ui;margin:9px 0 14px;color:#425a65}
+#feedback .fb-routes{display:flex;gap:8px;flex-wrap:wrap}
+#feedback .fb-routes a{flex:1 0 auto;background:white;color:#135c53;border:1px solid #b0cdc8;font:650 14px/1.4 system-ui;border-radius:7px;text-align:center;text-decoration:none;padding:11px 13px}
+#feedback #issue{background:#086858;color:white;border-color:#086858}
+#feedback .fb-more{border-top:1px solid #d9e4e1;padding-top:13px;flex-wrap:wrap}
+#feedback .fb-more>*{padding:5px 0;background:none;border:0;font:600 13px/1.4 system-ui;color:#026352;text-decoration:underline;cursor:pointer}
+#feedback :focus-visible,#give:focus-visible{outline:3px solid #a76300;outline-offset:3px}
+#feedback #hint:not(:empty){color:#126453}
+@media(max-width:1060px){.review-selector #give,.review-button #give,.review-panel #give{padding:8px;font-size:12px;gap:4px}.review-selector #give svg,.review-button #give svg{display:none}}
+@media(max-width:930px){header.review-selector,header.review-button,header.review-panel{height:auto;display:flex;justify-content:space-between;flex-wrap:wrap;padding:10px 14px;gap:10px}.review-selector .actions,.review-button .actions,.review-panel nav{margin:0;width:100%;order:4;justify-content:flex-start}.review-selector .toggle{order:5}.review-selector #give,.review-panel #give,.review-button #give{margin:0}.review-selector h1,.review-button h1,.review-panel h1{font-size:19px}header.review-driver{flex-wrap:wrap}}
+@media(max-width:620px){header.review-driver{gap:8px;padding:10px 12px}header.review-driver b{min-width:135px}header.review-driver a{order:4;font-size:13px;padding:2px 6px}header.review-driver #give{font-size:12px;padding:7px 10px}header.review-driver a[href="Start here.pdf"]{display:block}#feedback{padding:16px}.review-panel #give svg,.review-driver #give svg{display:none}}
+@media(max-width:405px){header.review-panel,header.review-button,header.review-selector{padding:9px;gap:6px}.review-panel h1,.review-button h1,.review-selector h1{font-size:16px}.review-panel small,.review-button small,.review-selector small{font-size:9px}.review-panel #give,.review-button #give,.review-selector #give{font-size:11px;padding:8px 6px}}
+@media(max-width:620px){
+ header.review-driver{display:grid;grid-template-columns:repeat(4,1fr);gap:7px 3px}
+ header.review-driver b{grid-column:1/3;min-width:0}
+ header.review-driver #give{grid-column:3/5;justify-self:end}
+ header.review-driver a{padding:3px 0;text-align:center;font-size:12px}
+ .review-downloads nav{display:grid;grid-template-columns:auto auto 1fr;gap:8px 16px}
+ .review-downloads nav b{grid-column:1/3}
+ .review-downloads #give{grid-row:1;grid-column:3;justify-self:end;font-size:12px}
+ .review-downloads nav a:last-of-type{justify-self:end}
+}

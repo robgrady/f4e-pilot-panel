@@ -8,6 +8,10 @@ This DCS home cockpit prototype combines a printed pilot control panel with an A
 
 [![Exploded view of the F-4E pilot controls, enclosure, electronics and rail mount](Workshop/Panel%20overview.png)](https://robgrady.github.io/f4e-pilot-panel/)
 
+## Give feedback
+
+Choose **Give feedback** in any of the four viewers or the downloads page. Use **Copy view link** to share the selected part, wire or connector. The link leaves out your note, search text, local path and checkmarks. You can copy the full draft, review it in your email app, or continue to a public GitHub issue. Posting and sending are separate actions. GitHub issues require sign-in.
+
 ## Start here
 
 1. In the [panel viewer](https://robgrady.github.io/f4e-pilot-panel/), try **Inside**. Open **Wiring**, search for `J09.01`, then use **Through** to follow the green station lamp lead.
@@ -29,7 +33,7 @@ The original panel guide and subassembly tutorials remain as mechanical and shop
 
 ## Source and checks
 
-The [viewer source](Source/) includes the panel mesh, contact data and both interactive applications. The editable STEP assemblies and printable models are under Workshop. Use Node.js with npm to rebuild the two standalone HTML files. Run the checks from the repository root with Python 3.10+ and a C++17 compiler.
+The [viewer source](Source/) includes the panel mesh, contact data and the interactive applications. The editable STEP assemblies and printable models are under Workshop. Use Node.js with npm to rebuild all five standalone HTML pages. Run the checks from the repository root with Python 3.10+ and a C++17 compiler.
 
 ```sh
 npm --prefix Source ci --ignore-scripts

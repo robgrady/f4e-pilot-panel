@@ -2,7 +2,86 @@
 <title>F-4E pilot panel • Workshop files</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font:16px/1.52 system-ui,sans-serif;color:#193541;background:#f5f7f5}main,nav{width:min(1100px,93%);margin:auto}nav{display:flex;align-items:center;gap:18px;padding:18px 0;flex-wrap:wrap}nav b{margin-right:auto}a{color:#00655a;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#a74810}header{background:white;border-bottom:1px solid #d6dddb}.hero{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;padding:32px 0}.hero img{width:100%;display:block;border-radius:8px}h1{font-size:clamp(29px,4vw,48px);line-height:1.05;letter-spacing:-.04em;margin:14px 0}small{font:700 12px monospace;color:#05655a;letter-spacing:1px}.action{display:inline-block;padding:11px 15px;border-radius:7px;margin:6px 4px 0 0;color:white;background:#076a5b;font-size:15px;text-decoration:none;font-weight:600}.action.alt{background:#22404e}.action:hover{background:#065045;color:white}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}article{border:1px solid #d1dcd7;border-radius:10px;background:white;padding:22px}article a{display:block;padding:8px 0;border-top:1px solid #e1e9e7}h2{font-size:19px;margin:0 0 15px}footer{margin:24px auto 44px;font-size:14px;color:#3b5b61}@media(max-width:760px){.grid,.hero{grid-template-columns:1fr}.hero img{display:none}nav{font-size:14px;gap:12px}}
-</style>
+#give{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex-shrink:0;border:1px solid #73c6ae;border-radius:8px;background:#a2efd5;color:#092e2b;cursor:pointer;font:650 13px/1.25 system-ui;padding:9px 12px;white-space:nowrap}
+#give svg{position:static;width:17px;height:17px}
+#give:hover{background:#bcffe7}
+.review-panel #give,.review-button #give,.review-selector #give{margin-left:auto;order:3}
+.review-panel nav,.review-button .actions,.review-selector .actions{margin-left:auto}
+.review-panel #give,.review-button #give,.review-selector #give{margin-left:0}
+#feedback{margin:auto;position:fixed;padding:23px;max-height:92dvh;width:min(516px,94vw);border:0;border-radius:15px;box-sizing:border-box;background:#fff;color:#193437;font:15px/1.44 system-ui;box-shadow:0 12px 60px #03262950;text-align:left}
+#feedback::backdrop{background:#031e2abd;backdrop-filter:blur(3px)}
+body:has(#feedback[open]){overflow:hidden}
+#feedback .fb-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;color:#176458;font-weight:650}
+#feedback #close{border:1px solid #c9d8d7;background:#fff;border-radius:50%;font:22px/1 Arial;width:32px;height:32px;padding:0;cursor:pointer}
+#feedback h2{font:700 clamp(20px,4vw,25px)/1.2 system-ui;color:#143841;letter-spacing:-.4px;margin:10px 0 16px}
+#feedback #attached{background:#e4f4ed;color:#164a40;border-left:3px solid #228174;padding:11px;font-size:14px;overflow-wrap:anywhere;margin:0 0 14px}
+#feedback #count{font:12px system-ui;color:#526578}
+#feedback textarea{display:block;box-sizing:border-box;background:#fff;color:#153341;font:16px/1.4 system-ui;padding:11px;border-radius:7px;border:1px solid #bccacb;width:100%;max-width:100%;margin:6px 0 12px;resize:vertical;min-height:90px}
+#feedback #reviewInfo,#feedback #hint{font:13px/1.48 system-ui;margin:9px 0 14px;color:#425a65}
+#feedback .fb-routes{display:flex;gap:8px;flex-wrap:wrap}
+#feedback .fb-routes a{flex:1 0 auto;background:white;color:#135c53;border:1px solid #b0cdc8;font:650 14px/1.4 system-ui;border-radius:7px;text-align:center;text-decoration:none;padding:11px 13px}
+#feedback #issue{background:#086858;color:white;border-color:#086858}
+#feedback .fb-more{border-top:1px solid #d9e4e1;padding-top:13px;flex-wrap:wrap}
+#feedback .fb-more>*{padding:5px 0;background:none;border:0;font:600 13px/1.4 system-ui;color:#026352;text-decoration:underline;cursor:pointer}
+#feedback :focus-visible,#give:focus-visible{outline:3px solid #a76300;outline-offset:3px}
+#feedback #hint:not(:empty){color:#126453}
+@media(max-width:1060px){.review-selector #give,.review-button #give,.review-panel #give{padding:8px;font-size:12px;gap:4px}.review-selector #give svg,.review-button #give svg{display:none}}
+@media(max-width:930px){header.review-selector,header.review-button,header.review-panel{height:auto;display:flex;justify-content:space-between;flex-wrap:wrap;padding:10px 14px;gap:10px}.review-selector .actions,.review-button .actions,.review-panel nav{margin:0;width:100%;order:4;justify-content:flex-start}.review-selector .toggle{order:5}.review-selector #give,.review-panel #give,.review-button #give{margin:0}.review-selector h1,.review-button h1,.review-panel h1{font-size:19px}header.review-driver{flex-wrap:wrap}}
+@media(max-width:620px){header.review-driver{gap:8px;padding:10px 12px}header.review-driver b{min-width:135px}header.review-driver a{order:4;font-size:13px;padding:2px 6px}header.review-driver #give{font-size:12px;padding:7px 10px}header.review-driver a[href="Start here.pdf"]{display:block}#feedback{padding:16px}.review-panel #give svg,.review-driver #give svg{display:none}}
+@media(max-width:405px){header.review-panel,header.review-button,header.review-selector{padding:9px;gap:6px}.review-panel h1,.review-button h1,.review-selector h1{font-size:16px}.review-panel small,.review-button small,.review-selector small{font-size:9px}.review-panel #give,.review-button #give,.review-selector #give{font-size:11px;padding:8px 6px}}
+@media(max-width:620px){
+ header.review-driver{display:grid;grid-template-columns:repeat(4,1fr);gap:7px 3px}
+ header.review-driver b{grid-column:1/3;min-width:0}
+ header.review-driver #give{grid-column:3/5;justify-self:end}
+ header.review-driver a{padding:3px 0;text-align:center;font-size:12px}
+ .review-downloads nav{display:grid;grid-template-columns:auto auto 1fr;gap:8px 16px}
+ .review-downloads nav b{grid-column:1/3}
+ .review-downloads #give{grid-row:1;grid-column:3;justify-self:end;font-size:12px}
+ .review-downloads nav a:last-of-type{justify-self:end}
+}
+</style><!-- The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+MIT License
+
+Copyright (c) 2026 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE. -->
 <header><nav><b>F-4E　/　P04</b><a href="Panel viewer.html">Panel</a><a href="Driver viewer.html">Driver</a><a href="https://github.com/robgrady/f4e-pilot-panel">GitHub ↗</a></nav></header>
 <main><div class="hero"><div><small>09 VALUE 2925　 /　 70 MM SHELL　 /　 RAIL 80</small><h1>Workshop files</h1>
 <p>Use the <a href="Start here.pdf">plug-in guide</a> for the finished rig. The shop supplies two wired assemblies. At home, match the 12 connector pairs with power off.</p>
@@ -11,4 +90,19 @@
 <article><h2>Plan the build</h2><a href="Start here.pdf">Plug-in guide</a><a href="Plug-in budget.xlsx">Budget and supplier links</a><a href="Quote request.txt">Shop quote request</a><a href="Print/Print checklist.csv">Print checklist</a><a href="CAD/Assembled.step">Assembled STEP</a><a href="CAD/Exploded.step">Exploded STEP</a></article>
 <article><h2>Inspect the hardware</h2><a href="Driver viewer.html">LED driver and plug IDs</a><a href="Pad maps.pdf">31 driver pad maps</a><a href="Reference/Button viewer.html">Illuminated station key</a><a href="Reference/Selector viewer.html">Push-center selectors</a><a href="Panel workshop.pdf">Original panel guide</a><a href="Reference/Panel atlas.pdf">Original wiring atlas</a></article>
 <article><h2>Check the assembly</h2><a href="Schedules/Shop card build.csv">Current card connections</a><a href="Schedules/Plug checks.csv">Plug checklist</a><a href="Rig firmware/Panel startup.txt">Mega startup and DCS</a><a href="Rig firmware/Acceptance log.csv">Acceptance log</a><a href="Bench/Lamp check.csv">Optional USB test</a><a href="Verification.txt">What has been verified</a></article>
-</div><footer>Simulator prototype. The original panel and subassembly references show shop procedures. Use the current pad maps and shop schedule for final card wiring. Physical fit, load, cost and in-simulator operation still need verification. The complete workshop includes the print files and both sketches. Keep the bench sketch separate from the installed rig.</footer></main></html>
+</div><footer>Simulator prototype. The original panel and subassembly references show shop procedures. Use the current pad maps and shop schedule for final card wiring. Physical fit, load, cost and in-simulator operation still need verification. The complete workshop includes the print files and both sketches. Keep the bench sketch separate from the installed rig.</footer></main><script>(()=>{var y="https://github.com/robgrady/f4e-pilot-panel/issues",C="https://robgrady.github.io/f4e-pilot-panel/",t=a=>document.getElementById(a);function v(a,k,x,c){let r=document.querySelector("header");r.classList.add("review-"+a);let o=document.createElement("button");o.type="button",o.id="give",o.innerHTML='<svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M2 3h16v11H9l-5 4v-4H2zM6 7h8M6 10h5" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>Give feedback',a==="downloads"?r.querySelector("nav").append(o):a==="driver"?r.append(o):r.firstElementChild.after(o),document.body.insertAdjacentHTML("beforeend",`
+    <dialog id="feedback" aria-labelledby="feedTitle" aria-describedby="attached reviewInfo">
+      <div class="fb-bar">F-4E &nbsp; / &nbsp; P04 <button id="close" aria-label="Close feedback">\xD7</button></div>
+      <h2 id="feedTitle">What would you change?</h2>
+      <p id="attached"></p>
+      <div class="fb-bar"><label for="note">Your feedback</label><span id="count"></span></div>
+      <textarea rows="5" id="note" maxlength="500" placeholder="Tell Rob what you noticed and what would work better." autofocus></textarea>
+      <p id="reviewInfo">Your draft includes a link to this view. GitHub issues are public and require sign-in. Email goes directly to Rob. Review your draft before posting or sending.</p>
+      <div class="fb-routes"><a id="issue" target="_blank" rel="noopener noreferrer">Continue on GitHub \u2197</a><a id="email">Open email draft</a></div>
+      <p id="hint" role="status" aria-live="polite"></p>
+      <div class="fb-bar fb-more"><button id="copyNote">Copy feedback</button><button id="copyView">Copy view link</button><a id="existing" href="${y}" target="_blank" rel="noopener noreferrer">Existing issues \u2197</a></div>
+    </dialog>`);let u=t("feedback"),d=t("note"),b=t("hint"),n,s,l;function h(){t("count").textContent=d.value.length+" / 500";let e="F-4E P04 \xB7 "+n.label;s=[d.value.trim()||"What would you change?",e+`
+`+n.details,l].join(`
+
+`);let i=new URL(y+"/new");i.searchParams.set("title",e),i.searchParams.set("body",s),t("issue").href=i.href;let m=w=>encodeURIComponent(w.toWellFormed?.()??w).replaceAll("%0A","%0D%0A"),g="mailto:rob@robgrady.com?subject="+m(e)+"&body="+m(s);t("email").href=g,b.textContent=Math.max(g.length,i.href.length)>1950?"Long draft. Copy feedback first in case your app shortens it.":""}async function p(e,i){try{await navigator.clipboard.writeText(e),b.textContent=i+" copied."}catch{window.prompt("Select and copy this text",e)}}o.onclick=()=>{n=x();let e=new URL(k,C);n.state&&(e.hash=new URLSearchParams({v:1,...n.state}).toString()),l=e.href,t("attached").textContent=n.label+" \xB7 "+n.details,h(),u.showModal()},d.oninput=h,t("close").onclick=()=>u.close(),t("copyNote").onclick=()=>p(s,"Feedback and view link"),t("copyView").onclick=()=>p(l,"View link");function f(){if(!c||location.hash.length>1200)return;let e=new URLSearchParams(location.hash.slice(1));e.get("v")==="1"&&c(Object.fromEntries(e))}requestAnimationFrame(()=>requestAnimationFrame(f)),window.addEventListener("hashchange",f)}v("downloads","Downloads.html",()=>({label:"Downloads",details:"Workshop files"}));})();
+</script></html>
